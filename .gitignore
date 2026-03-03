@@ -1,0 +1,52 @@
+# ROS / colcon 构建产物
+build/
+log/
+install/
+
+# 包内可能存在的次级 workspace 产物（防止误建在子目录）
+**/build/
+**/log/
+**/install/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# 虚拟环境 / Conda / venv
+.venv/
+venv/
+env/
+*.env
+.conda/
+*.conda
+*.ipynb_checkpoints
+
+# VSCode / IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 输出数据、临时结果（根据你当前项目）
+# tools 输出的检测结果、可视化图
+tools/output/
+output/
+images/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.raw
+
+# 日志文件
+*.log
+
+# 系统 & 杂项
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.orig
