@@ -1,0 +1,453 @@
+[0.067s] Invoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node -- -j8 -l8
+[0.195s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.042s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[1.188s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.203s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.235s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.289s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.360s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.538s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.545s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.024s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.344s] [0mbuild platform X5[0m
+[2.344s] [0mPREFIX_PATH is libdnn[0m
+[2.345s] [0mSYS_ROOT is [0m
+[2.371s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[2.377s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[2.399s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.877s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.906s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.908s] -- Configured cppcheck include dirs: /home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn;/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/util;$<BUILD_INTERFACE:/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include>
+[2.909s] -- Configured cppcheck exclude dirs and/or files: 
+[2.932s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.932s] -- Configured cpplint exclude dirs and/or files: 
+[2.942s] -- Added test 'lint_cmake' to check CMake code style
+[2.968s] -- Added test 'uncrustify' to check C / C++ code style
+[2.969s] -- Configured uncrustify additional arguments: 
+[2.972s] -- Added test 'xmllint' to check XML markup files
+[2.986s] -- Configuring done
+[3.145s] -- Generating done
+[3.203s] -- Build files have been written to: /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node
+[3.384s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[3.385s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[3.411s] gmake[2]: Warning: File '/opt/ros/humble/src/gtest_vendor/src/gtest_main.cc' has modification time 775318980 s in the future
+[3.415s] gmake[2]: Warning: File '/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc' has modification time 775318980 s in the future
+[3.445s] [  3%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[3.451s] [  6%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[3.470s] [35m[1mConsolidate compiler generated dependencies of target dnn_node[0m
+[3.843s] gmake[2]: Warning: File '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/dnn_node.cpp' has modification time 813753440 s in the future
+[3.886s] [ 10%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/dnn_node_impl.cpp.o[0m
+[3.890s] [ 13%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/image_proc.cpp.o[0m
+[3.895s] [ 16%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/input_process.cpp.o[0m
+[3.896s] [ 20%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/dnn_node.cpp.o[0m
+[3.897s] [ 23%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/model.cpp.o[0m
+[3.912s] [ 26%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/utils.cpp.o[0m
+[7.908s] [ 30%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[8.034s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[8.080s] [ 30%] Built target gtest_main
+[8.122s] [ 33%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/model_infer_task.cpp.o[0m
+[8.862s] [ 36%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/model_roi_infer_task.cpp.o[0m
+[25.945s] [ 40%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/task.cpp.o[0m
+[26.508s] [ 43%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/threads/threadpool.cpp.o[0m
+[26.815s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:[m[K In static member function ‘[01m[Kstatic std::shared_ptr<hobot::easy_dnn::NV12PyramidInput> hobot::dnn_node::ImageProc::GetNV12PyramidFromNV12Img(const char*, const int&, const int&, const int&, const int&, int&, int&, int&, int&)[m[K’:
+[26.820s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:129:16:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kunsigned int[m[K’ and ‘[01m[Kconst int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[26.824s]   129 |   if ([01;35m[Kw_stride > in_img_width[m[K) {
+[26.828s]       |       [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[26.846s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:162:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kconst int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[26.850s]   162 |   for (uint32_t h = 0; [01;35m[Kh < in_img_height[m[K; ++h) {
+[26.854s]       |                        [01;35m[K~~^~~~~~~~~~~~~~~[m[K
+[26.858s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:169:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[26.861s]   169 |   for (uint32_t h = 0; [01;35m[Kh < in_img_height / 2[m[K; ++h) {
+[26.865s]       |                        [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[26.869s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:[m[K In static member function ‘[01m[Kstatic std::shared_ptr<hobot::easy_dnn::DNNTensor> hobot::dnn_node::ImageProc::GetNV12TensorFromNV12(const string&, int, int)[m[K’:
+[26.873s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:411:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Koriginal_img_height[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[26.877s]   411 |   int [01;35m[Koriginal_img_height[m[K = bgr_mat.rows;
+[26.881s]       |       [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[26.891s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:412:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Koriginal_img_width[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[26.895s]   412 |   int [01;35m[Koriginal_img_width[m[K = bgr_mat.cols;
+[26.899s]       |       [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[26.906s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:[m[K In static member function ‘[01m[Kstatic std::shared_ptr<hobot::easy_dnn::DNNTensor> hobot::dnn_node::ImageProc::GetBGRTensorFromBGRImg(const cv::Mat&, int, int, hbDNNTensorProperties&, float&, hobot::dnn_node::ImageType, bool, bool, bool)[m[K’:
+[26.915s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:586:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kis_pad[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[26.921s]   586 |                                                     [01;35m[Kbool is_pad[m[K,
+[26.925s]       |                                                     [01;35m[K~~~~~^~~~~~[m[K
+[26.928s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:587:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kis_center_crop[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[26.933s]   587 |                                                     [01;35m[Kbool is_center_crop[m[K,
+[26.937s]       |                                                     [01;35m[K~~~~~^~~~~~~~~~~~~~[m[K
+[26.980s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_infer_task.cpp:[m[K In lambda function:
+[26.984s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_infer_task.cpp:144:39:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktensor[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[26.988s]   144 |             []([01;35m[KDNNTensor const *const tensor[m[K) {});
+[26.992s]       |                [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[27.251s] [ 46%] [32m[1mLinking CXX static library libgtest.a[0m
+[27.650s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[27.693s] [ 46%] Built target gtest
+[27.751s] [ 50%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/nms.cpp.o[0m
+[27.773s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_roi_infer_task.cpp:[m[K In lambda function:
+[27.778s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_roi_infer_task.cpp:120:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktensor[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[27.788s]   120 |               []([01;35m[KDNNTensor *const tensor[m[K) {});
+[27.792s]       |                  [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[27.835s] [ 53%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp.o[0m
+[32.059s] [ 56%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo2_output_parser.cpp.o[0m
+[32.296s] [ 60%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolov5x_output_parser.cpp.o[0m
+[32.730s] [ 63%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo8_output_parser.cpp.o[0m
+[35.147s] [ 66%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo10_output_parser.cpp.o[0m
+[35.364s] [ 70%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/fasterrcnn_output_parser.cpp.o[0m
+[35.672s] [ 73%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_ssd_output_parser.cpp.o[0m
+[47.883s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:111:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov3::PTQYolo3DarknetConfig::output_order[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[47.884s]   111 |      "hair drier",    "toothbrush"}[01;35m[K}[m[K;
+[47.885s]       |                                    [01;35m[K^[m[K
+[47.957s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[47.961s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[47.967s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[47.971s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[47.975s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[47.980s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[47.996s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[48.001s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[48.005s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[48.009s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[48.013s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[48.017s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[48.033s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolo3_darknet_output_parser.h:26[m[K,
+[48.037s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:15[m[K:
+[48.042s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_yolov3::InitAnchorsTables(const std::vector<std::vector<std::vector<double, std::allocator<double> > > >&, const int&)[m[K’:
+[48.046s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:200:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[48.050s]   200 |                   [01;35m[K"anchors_tables[%d] size is not equal to 3"[m[K, [32m[Ki[m[K);
+[48.054s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[48.058s]       |                                                                [32m[K|[m[K
+[48.062s]       |                                                                [32m[Ksize_t {aka long unsigned int}[m[K
+[48.066s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:200:36:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[48.070s]   200 |                   "anchors_tables[[01;36m[K%d[m[K] size is not equal to 3", i);
+[48.074s]       |                                   [01;36m[K~^[m[K
+[48.078s]       |                                    [01;36m[K|[m[K
+[48.082s]       |                                    [01;36m[Kint[m[K
+[48.086s]       |                                   [32m[K%ld[m[K
+[48.090s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[48.094s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[48.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[48.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[48.106s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[48.110s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[48.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[48.118s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[48.124s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[48.128s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[48.132s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[48.137s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[48.141s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolo3_darknet_output_parser.h:26[m[K,
+[48.147s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:15[m[K:
+[48.151s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:21:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[48.156s]   207 |                     [01;35m[K"anchors_tables[%d][%d] size is not equal to 2"[m[K, [32m[Ki[m[K, j);
+[48.160s]       |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[48.164s]       |                                                                      [32m[K|[m[K
+[48.168s]       |                                                                      [32m[Ksize_t {aka long unsigned int}[m[K
+[48.172s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:38:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[48.176s]   207 |                     "anchors_tables[[01;36m[K%d[m[K][%d] size is not equal to 2", i, j);
+[48.181s]       |                                     [01;36m[K~^[m[K
+[48.185s]       |                                      [01;36m[K|[m[K
+[48.189s]       |                                      [01;36m[Kint[m[K
+[48.194s]       |                                     [32m[K%ld[m[K
+[48.198s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[48.202s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[48.206s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[48.210s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[48.215s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[48.217s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[48.218s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[48.220s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[48.234s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[48.244s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[48.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[48.247s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[48.248s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolo3_darknet_output_parser.h:26[m[K,
+[48.249s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:15[m[K:
+[48.250s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:21:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[48.257s]   207 |                     [01;35m[K"anchors_tables[%d][%d] size is not equal to 2"[m[K, i, [32m[Kj[m[K);
+[48.259s]       |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K     [32m[K~[m[K
+[48.260s]       |                                                                         [32m[K|[m[K
+[48.261s]       |                                                                         [32m[Ksize_t {aka long unsigned int}[m[K
+[48.262s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:42:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[48.263s]   207 |                     "anchors_tables[%d][[01;36m[K%d[m[K] size is not equal to 2", i, j);
+[48.264s]       |                                         [01;36m[K~^[m[K
+[48.265s]       |                                          [01;36m[K|[m[K
+[48.266s]       |                                          [01;36m[Kint[m[K
+[48.267s]       |                                         [32m[K%ld[m[K
+[48.268s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov3::PostProcessNCHW(std::shared_ptr<hobot::easy_dnn::DNNTensor>, int, std::vector<hobot::dnn_node::output_parser::Detection>&)[m[K’:
+[48.269s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:443:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kchannel_aligned[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[48.270s]   443 |   int [01;35m[Kchannel_aligned[m[K = tensor->properties.stride[0] / tensor->properties.stride[1];
+[48.292s]       |       [01;35m[K^~~~~~~~~~~~~~~[m[K
+[48.293s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov3::PostProcessQuantiScaleNHWC(std::shared_ptr<hobot::easy_dnn::DNNTensor>, int, std::vector<hobot::dnn_node::output_parser::Detection>&)[m[K’:
+[48.294s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:522:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[48.295s]   522 |   for (uint32_t h = 0; [01;35m[Kh < height[m[K; h++) {
+[48.296s]       |                        [01;35m[K~~^~~~~~~~[m[K
+[48.297s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:523:28:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[48.298s]   523 |     for (uint32_t w = 0; [01;35m[Kw < width[m[K; w++) {
+[48.299s]       |                          [01;35m[K~~^~~~~~~[m[K
+[48.300s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:524:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::pair<double, double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[48.301s]   524 |       for (int k = 0; [01;35m[Kk < anchors.size()[m[K; k++) {
+[48.302s]       |                       [01;35m[K~~^~~~~~~~~~~~~~~~[m[K
+[48.303s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:519:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kchannel_valid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[48.304s]   519 |   int [01;35m[Kchannel_valid[m[K = tensor->properties.validShape.dimensionSize[3];
+[48.320s]       |       [01;35m[K^~~~~~~~~~~~~[m[K
+[48.324s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov3::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)[m[K’:
+[48.325s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:581:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[48.326s]   581 |   for(int i = 0; [01;35m[Ki < outputs.size()[m[K; i++){
+[48.330s]       |                  [01;35m[K~~^~~~~~~~~~~~~~~~[m[K
+[49.618s] [ 76%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/fcos_output_parser.cpp.o[0m
+[53.473s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_yolov2::PostProcessQuantiSCALE(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, hobot::dnn_node::output_parser::Perception&)[m[K’:
+[53.477s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:349:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[53.481s]   349 |   for (uint32_t h = 0; [01;35m[Kh < height[m[K; h++) {
+[53.485s]       |                        [01;35m[K~~^~~~~~~~[m[K
+[53.489s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:350:28:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[53.493s]   350 |     for (uint32_t w = 0; [01;35m[Kw < width[m[K; w++) {
+[53.497s]       |                          [01;35m[K~~^~~~~~~[m[K
+[53.501s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:351:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::pair<double, double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[53.505s]   351 |       for (int k = 0; [01;35m[Kk < anchors_table.size()[m[K; k++) {
+[53.510s]       |                       [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[53.514s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:346:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kchannel_valid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[53.529s]   346 |   int [01;35m[Kchannel_valid[m[K = tensors[0]->properties.validShape.dimensionSize[3];
+[53.534s]       |       [01;35m[K^~~~~~~~~~~~~[m[K
+[55.716s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:109:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov5x::PTQYolo5Config::dequantize_scale[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[55.722s]   109 |      "hair drier",    "toothbrush"}[01;35m[K}[m[K;
+[55.728s]       |                                    [01;35m[K^[m[K
+[55.733s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:109:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov5x::PTQYolo5Config::output_order[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[55.817s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[55.821s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[55.822s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[55.823s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[55.826s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[55.829s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[55.830s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[55.831s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[55.832s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[55.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[55.834s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[55.835s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[55.842s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolov5x_output_parser.h:26[m[K,
+[55.843s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:14[m[K:
+[55.844s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_yolov5x::InitAnchorsTables(const std::vector<std::vector<std::vector<double, std::allocator<double> > > >&, const int&)[m[K’:
+[55.861s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:180:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[55.863s]   180 |                   [01;35m[K"anchors_tables[%d] size is not equal to 3"[m[K, [32m[Ki[m[K);
+[55.864s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[55.865s]       |                                                                [32m[K|[m[K
+[55.866s]       |                                                                [32m[Ksize_t {aka long unsigned int}[m[K
+[55.886s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:180:36:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[55.887s]   180 |                   "anchors_tables[[01;36m[K%d[m[K] size is not equal to 3", i);
+[55.888s]       |                                   [01;36m[K~^[m[K
+[55.889s]       |                                    [01;36m[K|[m[K
+[55.890s]       |                                    [01;36m[Kint[m[K
+[55.891s]       |                                   [32m[K%ld[m[K
+[55.892s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[55.893s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[55.894s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[55.904s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[55.906s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[55.907s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[55.908s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[55.909s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[55.910s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[55.911s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[55.912s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[55.913s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[55.914s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolov5x_output_parser.h:26[m[K,
+[55.915s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:14[m[K:
+[55.916s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:21:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[55.920s]   187 |                     [01;35m[K"anchors_tables[%d][%d] size is not equal to 2"[m[K, [32m[Ki[m[K, j);
+[55.924s]       |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[55.928s]       |                                                                      [32m[K|[m[K
+[55.933s]       |                                                                      [32m[Ksize_t {aka long unsigned int}[m[K
+[55.937s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:38:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[55.942s]   187 |                     "anchors_tables[[01;36m[K%d[m[K][%d] size is not equal to 2", i, j);
+[55.947s]       |                                     [01;36m[K~^[m[K
+[55.951s]       |                                      [01;36m[K|[m[K
+[55.955s]       |                                      [01;36m[Kint[m[K
+[55.960s]       |                                     [32m[K%ld[m[K
+[55.964s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[55.969s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[55.974s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[55.978s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[55.982s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[55.986s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[55.991s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[55.995s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[55.999s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[56.003s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[56.007s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[56.012s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[56.016s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolov5x_output_parser.h:26[m[K,
+[56.020s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:14[m[K:
+[56.025s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:21:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[56.031s]   187 |                     [01;35m[K"anchors_tables[%d][%d] size is not equal to 2"[m[K, i, [32m[Kj[m[K);
+[56.035s]       |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K     [32m[K~[m[K
+[56.039s]       |                                                                         [32m[K|[m[K
+[56.044s]       |                                                                         [32m[Ksize_t {aka long unsigned int}[m[K
+[56.048s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:42:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[56.053s]   187 |                     "anchors_tables[%d][[01;36m[K%d[m[K] size is not equal to 2", i, j);
+[56.057s]       |                                         [01;36m[K~^[m[K
+[56.062s]       |                                          [01;36m[K|[m[K
+[56.066s]       |                                          [01;36m[Kint[m[K
+[56.071s]       |                                         [32m[K%ld[m[K
+[56.075s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov5x::ParseTensor(std::shared_ptr<hobot::easy_dnn::DNNTensor>, int, std::vector<hobot::dnn_node::output_parser::Detection>&)[m[K’:
+[56.080s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:365:28:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[56.084s]   365 |     for (uint32_t h = 0; [01;35m[Kh < height[m[K; h++) {
+[56.089s]       |                          [01;35m[K~~^~~~~~~~[m[K
+[56.094s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:366:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[56.098s]   366 |       for (uint32_t w = 0; [01;35m[Kw < width[m[K; w++) {
+[56.103s]       |                            [01;35m[K~~^~~~~~~[m[K
+[56.107s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:378:23:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[56.111s]   378 |           float32x4_t [01;35m[Kmax[m[K;
+[56.116s]       |                       [01;35m[K^~~[m[K
+[56.138s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov5x::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)[m[K’:
+[56.139s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:486:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[56.140s]   486 |   for(int i = 0; [01;35m[Ki < outputs.size()[m[K; i++){
+[56.141s]       |                  [01;35m[K~~^~~~~~~~~~~~~~~~[m[K
+[56.465s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:116:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov8::PTQYolo8Config::dequantize_scale[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[56.466s]   116 |      "hair drier",    "toothbrush"}[01;35m[K}[m[K;
+[56.467s]       |                                    [01;35m[K^[m[K
+[56.468s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:116:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov8::PTQYolo8Config::output_order[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[56.703s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov8::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)[m[K’:
+[56.708s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:446:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[56.712s]   446 |   for(int i = 0; [01;35m[Ki < outputs.size()[m[K; i++){
+[56.717s]       |                  [01;35m[K~~^~~~~~~~~~~~~~~~[m[K
+[57.688s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_ssd::GetBboxAndScores(std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::vector<hobot::dnn_node::output_parser::Detection>&, std::vector<hobot::dnn_node::output_parser::Anchor>&, int, float)[m[K’:
+[57.692s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:218:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcut_off_threshold[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[57.696s]   218 |                      [01;35m[Kfloat cut_off_threshold[m[K) {
+[57.700s]       |                      [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[57.720s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_ssd::GetBboxAndScoresScale(std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::vector<hobot::dnn_node::output_parser::Detection>&, std::vector<hobot::dnn_node::output_parser::Anchor>&, int, float)[m[K’:
+[57.725s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:427:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcur_box_scale[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[57.729s]   427 |         auto [01;35m[Kcur_box_scale[m[K = box_scale_data + i * 4;
+[57.734s]       |              [01;35m[K^~~~~~~~~~~~~[m[K
+[57.740s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:377:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kbox_num[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[57.744s]   377 |   auto [01;35m[Kbox_num[m[K = b_batch_size * b_hnum * b_wnum * anchor_num_per_pixel;
+[57.755s]       |        [01;35m[K^~~~~~~[m[K
+[57.760s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:342:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcut_off_threshold[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[57.771s]   342 |                      [01;35m[Kfloat cut_off_threshold[m[K) {
+[57.772s]       |                      [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[58.160s] [ 80%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/classification/ptq_classification_output_parser.cpp.o[0m
+[59.451s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:118:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov10::PTQYolo10Config::dequantize_scale[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[59.455s]   118 |      "hair drier",    "toothbrush"}[01;35m[K}[m[K;
+[59.459s]       |                                    [01;35m[K^[m[K
+[59.463s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:118:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov10::PTQYolo10Config::output_order[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[59.664s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_yolov10::PostProcess(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, hobot::dnn_node::output_parser::Perception&)[m[K’:
+[59.668s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:424:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[59.672s]   424 |   for (size_t i = 0; [01;35m[Ki < static_cast<int>(top_k_)[m[K && i < dets.size(); ++i) {
+[59.676s]       |                      [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[59.680s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:[m[K In function ‘[01m[Kvoid hobot::dnn_node::parser_yolov10::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)[m[K’:
+[59.685s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:452:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[59.697s]   452 |   for(int i = 0; [01;35m[Ki < outputs.size()[m[K; i++){
+[59.701s]       |                  [01;35m[K~~^~~~~~~~~~~~~~~~[m[K
+[60.928s] [ 83%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/segmentation/ptq_unet_output_parser.cpp.o[0m
+[64.481s] [ 86%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp.o[0m
+[65.840s] [ 90%] [32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/segmentation/ptq_stdc_output_parser.cpp.o[0m
+[72.562s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[72.564s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[72.565s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[72.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[72.567s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[72.568s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[72.569s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[72.570s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[72.571s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[72.572s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[72.573s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[72.574s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23[m[K,
+[72.575s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/fcos_output_parser.h:25[m[K,
+[72.576s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:15[m[K:
+[72.577s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_fcos::PostProcess(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, hobot::dnn_node::output_parser::Perception&)[m[K’:
+[72.578s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:483:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[72.579s]   483 |                   [01;35m[K"FlushMem tensors[%d] failed."[m[K, [32m[Ki[m[K);
+[72.580s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[72.581s]       |                                                   [32m[K|[m[K
+[72.581s]       |                                                   [32m[Ksize_t {aka long unsigned int}[m[K
+[72.582s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:483:38:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[72.583s]   483 |                   "FlushMem tensors[[01;36m[K%d[m[K] failed.", i);
+[72.584s]       |                                     [01;36m[K~^[m[K
+[72.585s]       |                                      [01;36m[K|[m[K
+[72.586s]       |                                      [01;36m[Kint[m[K
+[72.588s]       |                                     [32m[K%ld[m[K
+[79.987s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_unet_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_unet::PostProcess(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, int, int, int, int, hobot::dnn_node::output_parser::Perception&)[m[K’:
+[79.988s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_unet_output_parser.cpp:196:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kscore[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[79.989s]   196 |           float [01;35m[Kscore[m[K = static_cast<float>(c_data[c] * tensors[0]->properties.scale.scaleData[c]);
+[79.990s]       |                 [01;35m[K^~~~~[m[K
+[87.726s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp:116:36:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::parser_yolov8_seg::PTQYolo8SegConfig::dequantize_scale[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[87.726s]   116 |      "hair drier",    "toothbrush"}[01;35m[K}[m[K;
+[87.727s]       |                                    [01;35m[K^[m[K
+[87.864s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp:[m[K In function ‘[01m[Kint32_t hobot::dnn_node::parser_yolov8_seg::Parse(const std::shared_ptr<hobot::dnn_node::DnnNodeOutput>&, int, int, int, int, std::shared_ptr<hobot::dnn_node::output_parser::DnnParserResult>&)[m[K’:
+[87.865s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp:402:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprocess_time_ms[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[87.866s]   402 |   int [01;35m[Kprocess_time_ms[m[K =
+[87.867s]       |       [01;35m[K^~~~~~~~~~~~~~~[m[K
+[90.950s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_stdc_output_parser.cpp:[m[K In function ‘[01m[Kint hobot::dnn_node::parser_stdc::LoadConfig(const Document&)[m[K’:
+[90.951s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_stdc_output_parser.cpp:172:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdocument[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[90.952s]   172 | int LoadConfig([01;35m[Kconst rapidjson::Document &document[m[K) {
+[90.953s]       |                [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[97.345s] [ 93%] [32m[1mLinking CXX shared library libdnn_node.so[0m
+[102.376s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[102.413s] [ 93%] Built target dnn_node
+[102.808s] [35m[1mConsolidate compiler generated dependencies of target dnn_node-gtest[0m
+[102.971s] gmake[2]: Warning: File '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/test/test.cpp' has modification time 813753340 s in the future
+[103.010s] [ 96%] [32mBuilding CXX object test/CMakeFiles/dnn_node-gtest.dir/test.cpp.o[0m
+[132.134s] [100%] [32m[1mLinking CXX executable dnn_node-gtest[0m
+[134.086s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[134.119s] [100%] Built target dnn_node-gtest
+[134.181s] Invoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node -- -j8 -l8
+[134.255s] Invoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node
+[134.383s] -- Install configuration: ""
+[134.404s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/libdnn_node.so
+[134.452s] -- Set runtime path of "/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/libdnn_node.so" to ""
+[134.453s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h
+[134.454s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h
+[134.454s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/image_proc.h
+[134.455s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser/
+[134.456s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection
+[134.458s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo5_output_parser.h
+[134.459s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/fcos_output_parser.h
+[134.460s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo10_output_parser.h
+[134.461s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_efficientdet_output_parser.h
+[134.462s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_ssd_output_parser.h
+[134.462s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolov5x_output_parser.h
+[134.463s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/fasterrcnn_output_parser.h
+[134.464s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/nms.h
+[134.465s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo2_output_parser.h
+[134.466s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo3_darknet_output_parser.h
+[134.467s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo8_output_parser.h
+[134.468s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//classification
+[134.469s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//classification/ptq_classification_output_parser.h
+[134.470s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//utils.h
+[134.471s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation
+[134.472s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation/ptq_yolo8_seg_output_parser.h
+[134.473s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation/ptq_unet_output_parser.h
+[134.474s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation/ptq_stdc_output_parser.h
+[134.475s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//perception_common.h
+[134.476s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn/
+[134.477s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//model_roi_infer_task.h
+[134.478s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//model.h
+[134.479s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//input_process.h
+[134.480s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//data_structure.h
+[134.480s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//task.h
+[134.481s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//common.h
+[134.482s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//model_infer_task.h
+[134.483s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/libdnn_node.so
+[134.483s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/library_path.sh
+[134.484s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/library_path.dsv
+[134.485s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/ament_index/resource_index/package_run_dependencies/dnn_node
+[134.486s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/ament_index/resource_index/parent_prefix_path/dnn_node
+[134.486s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/ament_prefix_path.sh
+[134.487s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/ament_prefix_path.dsv
+[134.488s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/path.sh
+[134.489s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/path.dsv
+[134.489s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.bash
+[134.490s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.sh
+[134.491s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.zsh
+[134.492s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.dsv
+[134.492s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.dsv
+[134.493s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/ament_index/resource_index/packages/dnn_node
+[134.494s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeExport.cmake
+[134.494s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeExport-noconfig.cmake
+[134.495s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/ament_cmake_export_include_directories-extras.cmake
+[134.496s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/ament_cmake_export_libraries-extras.cmake
+[134.496s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/ament_cmake_export_targets-extras.cmake
+[134.497s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeConfig.cmake
+[134.498s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeConfig-version.cmake
+[134.500s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.xml
+[134.503s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/dnn_node/dnn_node-gtest
+[134.504s] -- Set runtime path of "/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/dnn_node/dnn_node-gtest" to ""
+[134.506s] Invoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node

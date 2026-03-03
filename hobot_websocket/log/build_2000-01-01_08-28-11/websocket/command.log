@@ -1,0 +1,2 @@
+Invoking command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /home/sunrise/work_space_yolo/hobot_websocket -DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_websocket/install
+Invoked command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket' returned '1': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /home/sunrise/work_space_yolo/hobot_websocket -DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_websocket/install

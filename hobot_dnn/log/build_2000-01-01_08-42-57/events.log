@@ -1,0 +1,1785 @@
+[0.000000] (-) TimerEvent: {}
+[0.000887] (-) JobUnselected: {'identifier': 'dnn_benchmark_example'}
+[0.001869] (-) JobUnselected: {'identifier': 'dnn_node_example'}
+[0.003355] (-) JobUnselected: {'identifier': 'dnn_node_sample'}
+[0.004982] (dnn_node) JobQueued: {'identifier': 'dnn_node', 'dependencies': OrderedDict()}
+[0.006278] (dnn_node) JobStarted: {'identifier': 'dnn_node'}
+[0.057968] (dnn_node) JobProgress: {'identifier': 'dnn_node', 'progress': 'cmake'}
+[0.062592] (dnn_node) JobProgress: {'identifier': 'dnn_node', 'progress': 'build'}
+[0.067753] (dnn_node) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node', '--', '-j8', '-l8'], 'cwd': '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('CONDA_PROMPT_MODIFIER', '(rdkx5_yolo)'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.127.100 53866 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('CONDA_SHLVL', '2'), ('OLDPWD', '/home/sunrise/work_space_yolo/test_scripts'), ('TERM_PROGRAM_VERSION', '1.98.2'), ('NVM_NODEJS_ORG_MIRROR', 'https://npmmirror.com/mirrors/node'), ('NVM_BIN', '/home/sunrise/.nvm/versions/node/v22.15.0/bin'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-814f2f64-2581-4df2-ae91-774ff413151b.sock'), ('NVM_INC', '/home/sunrise/.nvm/versions/node/v22.15.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/sunrise/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-arm64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/sunrise/.nvm'), ('TROS_DISTRO', 'humble'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sunrise'), ('_', '/home/sunrise/miniconda3/envs/rdkx5_yolo/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '24390'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('GAZEBO_MODEL_PATH', ':/home/sunrise/workspace_hqr/turtlebot3_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/tros/humble/bin:/opt/ros/humble/bin:/home/sunrise/miniconda3/envs/rdkx5_yolo/bin:/home/sunrise/miniconda3/condabin:/home/sunrise/.nvm/versions/node/v22.15.0/bin:/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-arm64/bundled/scripts/noConfigScripts:/home/sunrise/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/sunrise/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-5923367cb0a06e98.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/sunrise/.vscode-server/data/User/workspaceStorage/f201e9698a5105dc9e713eb362712dca/ms-python.python/pythonrc.py'), ('CONDA_PREFIX_1', '/home/sunrise/miniconda3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3f1b53eafd.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/opt/tros/humble:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sunrise/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'rdkx5_yolo'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node'), ('TURTLEBOT3_MODEL', 'burger'), ('CONDA_EXE', '/home/sunrise/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.127.100 53866 192.168.127.10 22'), ('NVM_CD_FLAGS', ''), ('PYTHONPATH', '/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/sunrise/miniconda3/envs/rdkx5_yolo'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[0.098770] (-) TimerEvent: {}
+[0.199823] (-) TimerEvent: {}
+[0.200827] (dnn_node) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300080] (-) TimerEvent: {}
+[0.401186] (-) TimerEvent: {}
+[0.502381] (-) TimerEvent: {}
+[0.603467] (-) TimerEvent: {}
+[0.704572] (-) TimerEvent: {}
+[0.805672] (-) TimerEvent: {}
+[0.906775] (-) TimerEvent: {}
+[1.007973] (-) TimerEvent: {}
+[1.047165] (dnn_node) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.108186] (-) TimerEvent: {}
+[1.193469] (dnn_node) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.208482] (dnn_node) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.209585] (-) TimerEvent: {}
+[1.240373] (dnn_node) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.294940] (dnn_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.309770] (-) TimerEvent: {}
+[1.365261] (dnn_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.409983] (-) TimerEvent: {}
+[1.511016] (-) TimerEvent: {}
+[1.543703] (dnn_node) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.550636] (dnn_node) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.611260] (-) TimerEvent: {}
+[1.712344] (-) TimerEvent: {}
+[1.813404] (-) TimerEvent: {}
+[1.914441] (-) TimerEvent: {}
+[2.015493] (-) TimerEvent: {}
+[2.030250] (dnn_node) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.115744] (-) TimerEvent: {}
+[2.216798] (-) TimerEvent: {}
+[2.317854] (-) TimerEvent: {}
+[2.349236] (dnn_node) StderrLine: {'line': b'\x1b[0mbuild platform X5\x1b[0m\n'}
+[2.350355] (dnn_node) StderrLine: {'line': b'\x1b[0mPREFIX_PATH is libdnn\x1b[0m\n'}
+[2.351055] (dnn_node) StderrLine: {'line': b'\x1b[0mSYS_ROOT is \x1b[0m\n'}
+[2.376294] (dnn_node) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[2.382428] (dnn_node) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[2.405066] (dnn_node) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.418072] (-) TimerEvent: {}
+[2.519144] (-) TimerEvent: {}
+[2.620256] (-) TimerEvent: {}
+[2.721372] (-) TimerEvent: {}
+[2.822462] (-) TimerEvent: {}
+[2.882747] (dnn_node) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.911904] (dnn_node) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.914188] (dnn_node) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn;/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/util;$<BUILD_INTERFACE:/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include>\n'}
+[2.914914] (dnn_node) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.922564] (-) TimerEvent: {}
+[2.937489] (dnn_node) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[2.938477] (dnn_node) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[2.947969] (dnn_node) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.973881] (dnn_node) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.974923] (dnn_node) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.978365] (dnn_node) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.992077] (dnn_node) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.022833] (-) TimerEvent: {}
+[3.123894] (-) TimerEvent: {}
+[3.150576] (dnn_node) StdoutLine: {'line': b'-- Generating done\n'}
+[3.208960] (dnn_node) StdoutLine: {'line': b'-- Build files have been written to: /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node\n'}
+[3.224093] (-) TimerEvent: {}
+[3.325181] (-) TimerEvent: {}
+[3.390100] (dnn_node) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target gtest\x1b[0m\n'}
+[3.391101] (dnn_node) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target gtest_main\x1b[0m\n'}
+[3.417083] (dnn_node) StderrLine: {'line': b"gmake[2]: Warning: File '/opt/ros/humble/src/gtest_vendor/src/gtest_main.cc' has modification time 775318980 s in the future\n"}
+[3.420937] (dnn_node) StderrLine: {'line': b"gmake[2]: Warning: File '/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc' has modification time 775318980 s in the future\n"}
+[3.425430] (-) TimerEvent: {}
+[3.450637] (dnn_node) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[3.456645] (dnn_node) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[3.475893] (dnn_node) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target dnn_node\x1b[0m\n'}
+[3.525685] (-) TimerEvent: {}
+[3.626765] (-) TimerEvent: {}
+[3.727799] (-) TimerEvent: {}
+[3.828857] (-) TimerEvent: {}
+[3.849150] (dnn_node) StderrLine: {'line': b"gmake[2]: Warning: File '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/dnn_node.cpp' has modification time 813753440 s in the future\n"}
+[3.891489] (dnn_node) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/dnn_node_impl.cpp.o\x1b[0m\n'}
+[3.895280] (dnn_node) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/image_proc.cpp.o\x1b[0m\n'}
+[3.900418] (dnn_node) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/input_process.cpp.o\x1b[0m\n'}
+[3.901934] (dnn_node) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/dnn_node.cpp.o\x1b[0m\n'}
+[3.903299] (dnn_node) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/model.cpp.o\x1b[0m\n'}
+[3.917607] (dnn_node) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/utils.cpp.o\x1b[0m\n'}
+[3.929202] (-) TimerEvent: {}
+[4.031860] (-) TimerEvent: {}
+[4.134471] (-) TimerEvent: {}
+[4.237095] (-) TimerEvent: {}
+[4.340090] (-) TimerEvent: {}
+[4.442953] (-) TimerEvent: {}
+[4.545674] (-) TimerEvent: {}
+[4.648460] (-) TimerEvent: {}
+[4.749900] (-) TimerEvent: {}
+[4.861660] (-) TimerEvent: {}
+[4.963121] (-) TimerEvent: {}
+[5.064428] (-) TimerEvent: {}
+[5.165766] (-) TimerEvent: {}
+[5.267688] (-) TimerEvent: {}
+[5.369696] (-) TimerEvent: {}
+[5.471655] (-) TimerEvent: {}
+[5.573635] (-) TimerEvent: {}
+[5.675639] (-) TimerEvent: {}
+[5.777574] (-) TimerEvent: {}
+[5.879481] (-) TimerEvent: {}
+[5.981539] (-) TimerEvent: {}
+[6.083521] (-) TimerEvent: {}
+[6.185521] (-) TimerEvent: {}
+[6.288636] (-) TimerEvent: {}
+[6.390682] (-) TimerEvent: {}
+[6.505021] (-) TimerEvent: {}
+[6.608337] (-) TimerEvent: {}
+[6.710489] (-) TimerEvent: {}
+[6.812943] (-) TimerEvent: {}
+[6.915035] (-) TimerEvent: {}
+[7.017124] (-) TimerEvent: {}
+[7.119249] (-) TimerEvent: {}
+[7.221433] (-) TimerEvent: {}
+[7.323570] (-) TimerEvent: {}
+[7.425707] (-) TimerEvent: {}
+[7.527831] (-) TimerEvent: {}
+[7.629959] (-) TimerEvent: {}
+[7.732168] (-) TimerEvent: {}
+[7.834221] (-) TimerEvent: {}
+[7.911211] (dnn_node) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[7.934549] (-) TimerEvent: {}
+[8.036675] (dnn_node) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[8.041220] (-) TimerEvent: {}
+[8.083118] (dnn_node) StdoutLine: {'line': b'[ 30%] Built target gtest_main\n'}
+[8.124639] (dnn_node) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/model_infer_task.cpp.o\x1b[0m\n'}
+[8.141591] (-) TimerEvent: {}
+[8.243648] (-) TimerEvent: {}
+[8.345728] (-) TimerEvent: {}
+[8.447933] (-) TimerEvent: {}
+[8.550146] (-) TimerEvent: {}
+[8.652342] (-) TimerEvent: {}
+[8.754560] (-) TimerEvent: {}
+[8.856625] (-) TimerEvent: {}
+[8.865186] (dnn_node) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/model_roi_infer_task.cpp.o\x1b[0m\n'}
+[8.956944] (-) TimerEvent: {}
+[9.058996] (-) TimerEvent: {}
+[9.161006] (-) TimerEvent: {}
+[9.262979] (-) TimerEvent: {}
+[9.365089] (-) TimerEvent: {}
+[9.467381] (-) TimerEvent: {}
+[9.569507] (-) TimerEvent: {}
+[9.671597] (-) TimerEvent: {}
+[9.773589] (-) TimerEvent: {}
+[9.875595] (-) TimerEvent: {}
+[9.977619] (-) TimerEvent: {}
+[10.079735] (-) TimerEvent: {}
+[10.181804] (-) TimerEvent: {}
+[10.284051] (-) TimerEvent: {}
+[10.386349] (-) TimerEvent: {}
+[10.488337] (-) TimerEvent: {}
+[10.590367] (-) TimerEvent: {}
+[10.692453] (-) TimerEvent: {}
+[10.794513] (-) TimerEvent: {}
+[10.896707] (-) TimerEvent: {}
+[10.998685] (-) TimerEvent: {}
+[11.100714] (-) TimerEvent: {}
+[11.202715] (-) TimerEvent: {}
+[11.304698] (-) TimerEvent: {}
+[11.406690] (-) TimerEvent: {}
+[11.509969] (-) TimerEvent: {}
+[11.613533] (-) TimerEvent: {}
+[11.717082] (-) TimerEvent: {}
+[11.819326] (-) TimerEvent: {}
+[11.921516] (-) TimerEvent: {}
+[12.023719] (-) TimerEvent: {}
+[12.125989] (-) TimerEvent: {}
+[12.228300] (-) TimerEvent: {}
+[12.330571] (-) TimerEvent: {}
+[12.432844] (-) TimerEvent: {}
+[12.535080] (-) TimerEvent: {}
+[12.637402] (-) TimerEvent: {}
+[12.739892] (-) TimerEvent: {}
+[12.842110] (-) TimerEvent: {}
+[12.945426] (-) TimerEvent: {}
+[13.046870] (-) TimerEvent: {}
+[13.148991] (-) TimerEvent: {}
+[13.251081] (-) TimerEvent: {}
+[13.353245] (-) TimerEvent: {}
+[13.455362] (-) TimerEvent: {}
+[13.557399] (-) TimerEvent: {}
+[13.659502] (-) TimerEvent: {}
+[13.761550] (-) TimerEvent: {}
+[13.863629] (-) TimerEvent: {}
+[13.965764] (-) TimerEvent: {}
+[14.067840] (-) TimerEvent: {}
+[14.169989] (-) TimerEvent: {}
+[14.272165] (-) TimerEvent: {}
+[14.373635] (-) TimerEvent: {}
+[14.475118] (-) TimerEvent: {}
+[14.576587] (-) TimerEvent: {}
+[14.678040] (-) TimerEvent: {}
+[14.779455] (-) TimerEvent: {}
+[14.880854] (-) TimerEvent: {}
+[14.982300] (-) TimerEvent: {}
+[15.084275] (-) TimerEvent: {}
+[15.186293] (-) TimerEvent: {}
+[15.288309] (-) TimerEvent: {}
+[15.390383] (-) TimerEvent: {}
+[15.492505] (-) TimerEvent: {}
+[15.594584] (-) TimerEvent: {}
+[15.696666] (-) TimerEvent: {}
+[15.798751] (-) TimerEvent: {}
+[15.900864] (-) TimerEvent: {}
+[16.002950] (-) TimerEvent: {}
+[16.105020] (-) TimerEvent: {}
+[16.207046] (-) TimerEvent: {}
+[16.309958] (-) TimerEvent: {}
+[16.411978] (-) TimerEvent: {}
+[16.515243] (-) TimerEvent: {}
+[16.619095] (-) TimerEvent: {}
+[16.721211] (-) TimerEvent: {}
+[16.824488] (-) TimerEvent: {}
+[16.927909] (-) TimerEvent: {}
+[17.031239] (-) TimerEvent: {}
+[17.134606] (-) TimerEvent: {}
+[17.238058] (-) TimerEvent: {}
+[17.341464] (-) TimerEvent: {}
+[17.444779] (-) TimerEvent: {}
+[17.548158] (-) TimerEvent: {}
+[17.651498] (-) TimerEvent: {}
+[17.754836] (-) TimerEvent: {}
+[17.858056] (-) TimerEvent: {}
+[17.960915] (-) TimerEvent: {}
+[18.063886] (-) TimerEvent: {}
+[18.166365] (-) TimerEvent: {}
+[18.269100] (-) TimerEvent: {}
+[18.383139] (-) TimerEvent: {}
+[18.484535] (-) TimerEvent: {}
+[18.586007] (-) TimerEvent: {}
+[18.687454] (-) TimerEvent: {}
+[18.789579] (-) TimerEvent: {}
+[18.891663] (-) TimerEvent: {}
+[18.993709] (-) TimerEvent: {}
+[19.095752] (-) TimerEvent: {}
+[19.197831] (-) TimerEvent: {}
+[19.299867] (-) TimerEvent: {}
+[19.401902] (-) TimerEvent: {}
+[19.503957] (-) TimerEvent: {}
+[19.605985] (-) TimerEvent: {}
+[19.707961] (-) TimerEvent: {}
+[19.831614] (-) TimerEvent: {}
+[19.932976] (-) TimerEvent: {}
+[20.036481] (-) TimerEvent: {}
+[20.139946] (-) TimerEvent: {}
+[20.243597] (-) TimerEvent: {}
+[20.346571] (-) TimerEvent: {}
+[20.449461] (-) TimerEvent: {}
+[20.552497] (-) TimerEvent: {}
+[20.655279] (-) TimerEvent: {}
+[20.758003] (-) TimerEvent: {}
+[20.860822] (-) TimerEvent: {}
+[20.963959] (-) TimerEvent: {}
+[21.066663] (-) TimerEvent: {}
+[21.169665] (-) TimerEvent: {}
+[21.272688] (-) TimerEvent: {}
+[21.375407] (-) TimerEvent: {}
+[21.477069] (-) TimerEvent: {}
+[21.579291] (-) TimerEvent: {}
+[21.680754] (-) TimerEvent: {}
+[21.782399] (-) TimerEvent: {}
+[21.884010] (-) TimerEvent: {}
+[21.988884] (-) TimerEvent: {}
+[22.091570] (-) TimerEvent: {}
+[22.194292] (-) TimerEvent: {}
+[22.297039] (-) TimerEvent: {}
+[22.399830] (-) TimerEvent: {}
+[22.502851] (-) TimerEvent: {}
+[22.612154] (-) TimerEvent: {}
+[22.713634] (-) TimerEvent: {}
+[22.815046] (-) TimerEvent: {}
+[22.917754] (-) TimerEvent: {}
+[23.020517] (-) TimerEvent: {}
+[23.123311] (-) TimerEvent: {}
+[23.226145] (-) TimerEvent: {}
+[23.328914] (-) TimerEvent: {}
+[23.431647] (-) TimerEvent: {}
+[23.534378] (-) TimerEvent: {}
+[23.637077] (-) TimerEvent: {}
+[23.740721] (-) TimerEvent: {}
+[23.843987] (-) TimerEvent: {}
+[23.947229] (-) TimerEvent: {}
+[24.050461] (-) TimerEvent: {}
+[24.153731] (-) TimerEvent: {}
+[24.256992] (-) TimerEvent: {}
+[24.358877] (-) TimerEvent: {}
+[24.460886] (-) TimerEvent: {}
+[24.562862] (-) TimerEvent: {}
+[24.664744] (-) TimerEvent: {}
+[24.766684] (-) TimerEvent: {}
+[24.868999] (-) TimerEvent: {}
+[24.971937] (-) TimerEvent: {}
+[25.073929] (-) TimerEvent: {}
+[25.177965] (-) TimerEvent: {}
+[25.281537] (-) TimerEvent: {}
+[25.384919] (-) TimerEvent: {}
+[25.488102] (-) TimerEvent: {}
+[25.591609] (-) TimerEvent: {}
+[25.694832] (-) TimerEvent: {}
+[25.797420] (-) TimerEvent: {}
+[25.884977] (dnn_node) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/libdnn/easy_dnn/task.cpp.o\x1b[0m\n'}
+[25.953302] (-) TimerEvent: {}
+[26.056990] (-) TimerEvent: {}
+[26.160272] (-) TimerEvent: {}
+[26.262375] (-) TimerEvent: {}
+[26.364450] (-) TimerEvent: {}
+[26.466560] (-) TimerEvent: {}
+[26.511381] (dnn_node) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/threads/threadpool.cpp.o\x1b[0m\n'}
+[26.566862] (-) TimerEvent: {}
+[26.676231] (-) TimerEvent: {}
+[26.768149] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic std::shared_ptr<hobot::easy_dnn::NV12PyramidInput> hobot::dnn_node::ImageProc::GetNV12PyramidFromNV12Img(const char*, const int&, const int&, const int&, const int&, int&, int&, int&, int&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[26.822105] (-) TimerEvent: {}
+[26.823722] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:129:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kconst int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.827654] (dnn_node) StderrLine: {'line': b'  129 |   if (\x1b[01;35m\x1b[Kw_stride > in_img_width\x1b[m\x1b[K) {\n'}
+[26.831657] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[26.835638] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:162:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kconst int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.853720] (dnn_node) StderrLine: {'line': b'  162 |   for (uint32_t h = 0; \x1b[01;35m\x1b[Kh < in_img_height\x1b[m\x1b[K; ++h) {\n'}
+[26.857565] (dnn_node) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[26.861460] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:169:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.865196] (dnn_node) StderrLine: {'line': b'  169 |   for (uint32_t h = 0; \x1b[01;35m\x1b[Kh < in_img_height / 2\x1b[m\x1b[K; ++h) {\n'}
+[26.868941] (dnn_node) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[26.872814] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic std::shared_ptr<hobot::easy_dnn::DNNTensor> hobot::dnn_node::ImageProc::GetNV12TensorFromNV12(const string&, int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[26.876637] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:411:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Koriginal_img_height\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.880541] (dnn_node) StderrLine: {'line': b'  411 |   int \x1b[01;35m\x1b[Koriginal_img_height\x1b[m\x1b[K = bgr_mat.rows;\n'}
+[26.884373] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[26.888080] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:412:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Koriginal_img_width\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.898755] (dnn_node) StderrLine: {'line': b'  412 |   int \x1b[01;35m\x1b[Koriginal_img_width\x1b[m\x1b[K = bgr_mat.cols;\n'}
+[26.902796] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[26.906745] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic std::shared_ptr<hobot::easy_dnn::DNNTensor> hobot::dnn_node::ImageProc::GetBGRTensorFromBGRImg(const cv::Mat&, int, int, hbDNNTensorProperties&, float&, hobot::dnn_node::ImageType, bool, bool, bool)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[26.914128] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:586:58:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kis_pad\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.922884] (-) TimerEvent: {}
+[26.924492] (dnn_node) StderrLine: {'line': b'  586 |                                                     \x1b[01;35m\x1b[Kbool is_pad\x1b[m\x1b[K,\n'}
+[26.928324] (dnn_node) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[26.932238] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/image_proc.cpp:587:58:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kis_center_crop\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.935930] (dnn_node) StderrLine: {'line': b'  587 |                                                     \x1b[01;35m\x1b[Kbool is_center_crop\x1b[m\x1b[K,\n'}
+[26.940065] (dnn_node) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[26.983157] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_infer_task.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[26.987370] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_infer_task.cpp:144:39:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktensor\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[26.991650] (dnn_node) StderrLine: {'line': b'  144 |             [](\x1b[01;35m\x1b[KDNNTensor const *const tensor\x1b[m\x1b[K) {});\n'}
+[26.995834] (dnn_node) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[27.023210] (-) TimerEvent: {}
+[27.125165] (-) TimerEvent: {}
+[27.227323] (-) TimerEvent: {}
+[27.254508] (dnn_node) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[27.327640] (-) TimerEvent: {}
+[27.429761] (-) TimerEvent: {}
+[27.531994] (-) TimerEvent: {}
+[27.634161] (-) TimerEvent: {}
+[27.652628] (dnn_node) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[27.696483] (dnn_node) StdoutLine: {'line': b'[ 46%] Built target gtest\n'}
+[27.734497] (-) TimerEvent: {}
+[27.754312] (dnn_node) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/nms.cpp.o\x1b[0m\n'}
+[27.776168] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_roi_infer_task.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[27.781281] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/libdnn/easy_dnn/model_roi_infer_task.cpp:120:35:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktensor\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[27.785703] (dnn_node) StderrLine: {'line': b'  120 |               [](\x1b[01;35m\x1b[KDNNTensor *const tensor\x1b[m\x1b[K) {});\n'}
+[27.795713] (dnn_node) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[27.834856] (-) TimerEvent: {}
+[27.840196] (dnn_node) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp.o\x1b[0m\n'}
+[27.935188] (-) TimerEvent: {}
+[28.036635] (-) TimerEvent: {}
+[28.141257] (-) TimerEvent: {}
+[28.244298] (-) TimerEvent: {}
+[28.363476] (-) TimerEvent: {}
+[28.466348] (-) TimerEvent: {}
+[28.567931] (-) TimerEvent: {}
+[28.669343] (-) TimerEvent: {}
+[28.770746] (-) TimerEvent: {}
+[28.872275] (-) TimerEvent: {}
+[28.973722] (-) TimerEvent: {}
+[29.075186] (-) TimerEvent: {}
+[29.176799] (-) TimerEvent: {}
+[29.278191] (-) TimerEvent: {}
+[29.379587] (-) TimerEvent: {}
+[29.480997] (-) TimerEvent: {}
+[29.582455] (-) TimerEvent: {}
+[29.685808] (-) TimerEvent: {}
+[29.787181] (-) TimerEvent: {}
+[29.888586] (-) TimerEvent: {}
+[29.989995] (-) TimerEvent: {}
+[30.032579] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffffa2ebd510>) ParallelStatus: {'processing': ('dnn_node',)}
+[30.090342] (-) TimerEvent: {}
+[30.192490] (-) TimerEvent: {}
+[30.295210] (-) TimerEvent: {}
+[30.399028] (-) TimerEvent: {}
+[30.502486] (-) TimerEvent: {}
+[30.604489] (-) TimerEvent: {}
+[30.706550] (-) TimerEvent: {}
+[30.808706] (-) TimerEvent: {}
+[30.910963] (-) TimerEvent: {}
+[31.013046] (-) TimerEvent: {}
+[31.115735] (-) TimerEvent: {}
+[31.219101] (-) TimerEvent: {}
+[31.320665] (-) TimerEvent: {}
+[31.423641] (-) TimerEvent: {}
+[31.525160] (-) TimerEvent: {}
+[31.626671] (-) TimerEvent: {}
+[31.728079] (-) TimerEvent: {}
+[31.830085] (-) TimerEvent: {}
+[31.932123] (-) TimerEvent: {}
+[32.034193] (-) TimerEvent: {}
+[32.063521] (dnn_node) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo2_output_parser.cpp.o\x1b[0m\n'}
+[32.134505] (-) TimerEvent: {}
+[32.235891] (-) TimerEvent: {}
+[32.301948] (dnn_node) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolov5x_output_parser.cpp.o\x1b[0m\n'}
+[32.336195] (-) TimerEvent: {}
+[32.438887] (-) TimerEvent: {}
+[32.541587] (-) TimerEvent: {}
+[32.644101] (-) TimerEvent: {}
+[32.735245] (dnn_node) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo8_output_parser.cpp.o\x1b[0m\n'}
+[32.744424] (-) TimerEvent: {}
+[32.846955] (-) TimerEvent: {}
+[32.950120] (-) TimerEvent: {}
+[33.073659] (-) TimerEvent: {}
+[33.190795] (-) TimerEvent: {}
+[33.295956] (-) TimerEvent: {}
+[33.397377] (-) TimerEvent: {}
+[33.498769] (-) TimerEvent: {}
+[33.600168] (-) TimerEvent: {}
+[33.701611] (-) TimerEvent: {}
+[33.803055] (-) TimerEvent: {}
+[33.904489] (-) TimerEvent: {}
+[34.005902] (-) TimerEvent: {}
+[34.107323] (-) TimerEvent: {}
+[34.208735] (-) TimerEvent: {}
+[34.310150] (-) TimerEvent: {}
+[34.411615] (-) TimerEvent: {}
+[34.512988] (-) TimerEvent: {}
+[34.614415] (-) TimerEvent: {}
+[34.715842] (-) TimerEvent: {}
+[34.823910] (-) TimerEvent: {}
+[34.926014] (-) TimerEvent: {}
+[35.028048] (-) TimerEvent: {}
+[35.130113] (-) TimerEvent: {}
+[35.152222] (dnn_node) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_yolo10_output_parser.cpp.o\x1b[0m\n'}
+[35.230396] (-) TimerEvent: {}
+[35.333065] (-) TimerEvent: {}
+[35.369312] (dnn_node) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/fasterrcnn_output_parser.cpp.o\x1b[0m\n'}
+[35.433375] (-) TimerEvent: {}
+[35.536815] (-) TimerEvent: {}
+[35.640041] (-) TimerEvent: {}
+[35.677353] (dnn_node) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/ptq_ssd_output_parser.cpp.o\x1b[0m\n'}
+[35.740348] (-) TimerEvent: {}
+[35.841683] (-) TimerEvent: {}
+[35.943020] (-) TimerEvent: {}
+[36.044410] (-) TimerEvent: {}
+[36.145809] (-) TimerEvent: {}
+[36.247393] (-) TimerEvent: {}
+[36.348922] (-) TimerEvent: {}
+[36.451699] (-) TimerEvent: {}
+[36.553209] (-) TimerEvent: {}
+[36.654592] (-) TimerEvent: {}
+[36.756160] (-) TimerEvent: {}
+[36.857723] (-) TimerEvent: {}
+[36.960503] (-) TimerEvent: {}
+[37.063810] (-) TimerEvent: {}
+[37.166697] (-) TimerEvent: {}
+[37.270118] (-) TimerEvent: {}
+[37.373621] (-) TimerEvent: {}
+[37.477119] (-) TimerEvent: {}
+[37.580374] (-) TimerEvent: {}
+[37.683612] (-) TimerEvent: {}
+[37.800719] (-) TimerEvent: {}
+[37.903473] (-) TimerEvent: {}
+[38.006146] (-) TimerEvent: {}
+[38.108809] (-) TimerEvent: {}
+[38.212212] (-) TimerEvent: {}
+[38.315840] (-) TimerEvent: {}
+[38.432899] (-) TimerEvent: {}
+[38.536145] (-) TimerEvent: {}
+[38.639774] (-) TimerEvent: {}
+[38.743155] (-) TimerEvent: {}
+[38.846664] (-) TimerEvent: {}
+[38.949662] (-) TimerEvent: {}
+[39.053309] (-) TimerEvent: {}
+[39.156948] (-) TimerEvent: {}
+[39.260545] (-) TimerEvent: {}
+[39.363377] (-) TimerEvent: {}
+[39.466732] (-) TimerEvent: {}
+[39.570101] (-) TimerEvent: {}
+[39.673458] (-) TimerEvent: {}
+[39.776759] (-) TimerEvent: {}
+[39.879461] (-) TimerEvent: {}
+[39.981068] (-) TimerEvent: {}
+[40.084196] (-) TimerEvent: {}
+[40.186259] (-) TimerEvent: {}
+[40.289520] (-) TimerEvent: {}
+[40.392922] (-) TimerEvent: {}
+[40.496160] (-) TimerEvent: {}
+[40.599425] (-) TimerEvent: {}
+[40.702793] (-) TimerEvent: {}
+[40.806038] (-) TimerEvent: {}
+[40.909349] (-) TimerEvent: {}
+[41.012112] (-) TimerEvent: {}
+[41.115344] (-) TimerEvent: {}
+[41.218879] (-) TimerEvent: {}
+[41.322137] (-) TimerEvent: {}
+[41.425464] (-) TimerEvent: {}
+[41.536266] (-) TimerEvent: {}
+[41.639437] (-) TimerEvent: {}
+[41.742623] (-) TimerEvent: {}
+[41.845754] (-) TimerEvent: {}
+[41.959526] (-) TimerEvent: {}
+[42.071781] (-) TimerEvent: {}
+[42.174853] (-) TimerEvent: {}
+[42.278048] (-) TimerEvent: {}
+[42.381282] (-) TimerEvent: {}
+[42.484529] (-) TimerEvent: {}
+[42.588008] (-) TimerEvent: {}
+[42.691420] (-) TimerEvent: {}
+[42.795115] (-) TimerEvent: {}
+[42.898432] (-) TimerEvent: {}
+[43.001626] (-) TimerEvent: {}
+[43.103599] (-) TimerEvent: {}
+[43.205590] (-) TimerEvent: {}
+[43.307619] (-) TimerEvent: {}
+[43.409720] (-) TimerEvent: {}
+[43.512941] (-) TimerEvent: {}
+[43.616343] (-) TimerEvent: {}
+[43.719756] (-) TimerEvent: {}
+[43.823429] (-) TimerEvent: {}
+[43.926301] (-) TimerEvent: {}
+[44.029206] (-) TimerEvent: {}
+[44.131789] (-) TimerEvent: {}
+[44.234348] (-) TimerEvent: {}
+[44.337009] (-) TimerEvent: {}
+[44.438384] (-) TimerEvent: {}
+[44.539824] (-) TimerEvent: {}
+[44.641227] (-) TimerEvent: {}
+[44.743933] (-) TimerEvent: {}
+[44.851640] (-) TimerEvent: {}
+[44.953607] (-) TimerEvent: {}
+[45.056909] (-) TimerEvent: {}
+[45.158932] (-) TimerEvent: {}
+[45.260880] (-) TimerEvent: {}
+[45.362933] (-) TimerEvent: {}
+[45.465049] (-) TimerEvent: {}
+[45.567064] (-) TimerEvent: {}
+[45.669300] (-) TimerEvent: {}
+[45.771600] (-) TimerEvent: {}
+[45.872971] (-) TimerEvent: {}
+[45.975437] (-) TimerEvent: {}
+[46.078336] (-) TimerEvent: {}
+[46.182812] (-) TimerEvent: {}
+[46.285483] (-) TimerEvent: {}
+[46.386969] (-) TimerEvent: {}
+[46.489150] (-) TimerEvent: {}
+[46.591185] (-) TimerEvent: {}
+[46.693269] (-) TimerEvent: {}
+[46.795363] (-) TimerEvent: {}
+[46.898670] (-) TimerEvent: {}
+[47.001852] (-) TimerEvent: {}
+[47.105605] (-) TimerEvent: {}
+[47.208797] (-) TimerEvent: {}
+[47.310824] (-) TimerEvent: {}
+[47.412863] (-) TimerEvent: {}
+[47.515003] (-) TimerEvent: {}
+[47.617009] (-) TimerEvent: {}
+[47.719036] (-) TimerEvent: {}
+[47.821209] (-) TimerEvent: {}
+[47.888685] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:111:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov3::PTQYolo3DarknetConfig::output_order\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[47.889962] (dnn_node) StderrLine: {'line': b'  111 |      "hair drier",    "toothbrush"}\x1b[01;35m\x1b[K}\x1b[m\x1b[K;\n'}
+[47.890842] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[47.921559] (-) TimerEvent: {}
+[47.960292] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[47.964542] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[47.970427] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[47.974656] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[47.978640] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[47.982708] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[47.987299] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[48.004123] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[48.008202] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[48.012325] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[48.016378] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[48.020364] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[48.024322] (-) TimerEvent: {}
+[48.025951] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolo3_darknet_output_parser.h:26\x1b[m\x1b[K,\n'}
+[48.040813] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:15\x1b[m\x1b[K:\n'}
+[48.045001] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_yolov3::InitAnchorsTables(const std::vector<std::vector<std::vector<double, std::allocator<double> > > >&, const int&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[48.049233] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:200:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.053765] (dnn_node) StderrLine: {'line': b'  200 |                   \x1b[01;35m\x1b[K"anchors_tables[%d] size is not equal to 3"\x1b[m\x1b[K, \x1b[32m\x1b[Ki\x1b[m\x1b[K);\n'}
+[48.057828] (dnn_node) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[48.061807] (dnn_node) StderrLine: {'line': b'      |                                                                \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[48.065754] (dnn_node) StderrLine: {'line': b'      |                                                                \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[48.069696] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:200:36:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[48.073696] (dnn_node) StderrLine: {'line': b'  200 |                   "anchors_tables[\x1b[01;36m\x1b[K%d\x1b[m\x1b[K] size is not equal to 3", i);\n'}
+[48.077538] (dnn_node) StderrLine: {'line': b'      |                                   \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[48.081510] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[48.085375] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[48.089289] (dnn_node) StderrLine: {'line': b'      |                                   \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[48.093367] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[48.097451] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[48.101533] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[48.105548] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[48.109646] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[48.113748] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[48.117744] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[48.121920] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[48.125980] (-) TimerEvent: {}
+[48.127622] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[48.131742] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[48.135852] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[48.139892] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[48.144104] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolo3_darknet_output_parser.h:26\x1b[m\x1b[K,\n'}
+[48.150625] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:15\x1b[m\x1b[K:\n'}
+[48.154893] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.159041] (dnn_node) StderrLine: {'line': b'  207 |                     \x1b[01;35m\x1b[K"anchors_tables[%d][%d] size is not equal to 2"\x1b[m\x1b[K, \x1b[32m\x1b[Ki\x1b[m\x1b[K, j);\n'}
+[48.163114] (dnn_node) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[48.167306] (dnn_node) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[48.171545] (dnn_node) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[48.175609] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:38:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[48.179710] (dnn_node) StderrLine: {'line': b'  207 |                     "anchors_tables[\x1b[01;36m\x1b[K%d\x1b[m\x1b[K][%d] size is not equal to 2", i, j);\n'}
+[48.184723] (dnn_node) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[48.188835] (dnn_node) StderrLine: {'line': b'      |                                      \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[48.192942] (dnn_node) StderrLine: {'line': b'      |                                      \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[48.197080] (dnn_node) StderrLine: {'line': b'      |                                     \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[48.201156] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[48.205240] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[48.209342] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[48.213426] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[48.217533] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[48.222355] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[48.223903] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[48.225265] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[48.226302] (-) TimerEvent: {}
+[48.239718] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[48.241039] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[48.251234] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[48.252410] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[48.253408] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolo3_darknet_output_parser.h:26\x1b[m\x1b[K,\n'}
+[48.254402] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:15\x1b[m\x1b[K:\n'}
+[48.255454] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 6 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.256536] (dnn_node) StderrLine: {'line': b'  207 |                     \x1b[01;35m\x1b[K"anchors_tables[%d][%d] size is not equal to 2"\x1b[m\x1b[K, i, \x1b[32m\x1b[Kj\x1b[m\x1b[K);\n'}
+[48.264382] (dnn_node) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K     \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[48.265477] (dnn_node) StderrLine: {'line': b'      |                                                                         \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[48.266508] (dnn_node) StderrLine: {'line': b'      |                                                                         \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[48.267489] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:207:42:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[48.268491] (dnn_node) StderrLine: {'line': b'  207 |                     "anchors_tables[%d][\x1b[01;36m\x1b[K%d\x1b[m\x1b[K] size is not equal to 2", i, j);\n'}
+[48.269472] (dnn_node) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[48.270468] (dnn_node) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[48.271544] (dnn_node) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[48.272601] (dnn_node) StderrLine: {'line': b'      |                                         \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[48.273590] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov3::PostProcessNCHW(std::shared_ptr<hobot::easy_dnn::DNNTensor>, int, std::vector<hobot::dnn_node::output_parser::Detection>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[48.274687] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:443:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kchannel_aligned\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.275760] (dnn_node) StderrLine: {'line': b'  443 |   int \x1b[01;35m\x1b[Kchannel_aligned\x1b[m\x1b[K = tensor->properties.stride[0] / tensor->properties.stride[1];\n'}
+[48.297200] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[48.298635] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov3::PostProcessQuantiScaleNHWC(std::shared_ptr<hobot::easy_dnn::DNNTensor>, int, std::vector<hobot::dnn_node::output_parser::Detection>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[48.299672] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:522:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.300696] (dnn_node) StderrLine: {'line': b'  522 |   for (uint32_t h = 0; \x1b[01;35m\x1b[Kh < height\x1b[m\x1b[K; h++) {\n'}
+[48.301761] (dnn_node) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~^~~~~~~~\x1b[m\x1b[K\n'}
+[48.302787] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:523:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.303885] (dnn_node) StderrLine: {'line': b'  523 |     for (uint32_t w = 0; \x1b[01;35m\x1b[Kw < width\x1b[m\x1b[K; w++) {\n'}
+[48.304888] (dnn_node) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K~~^~~~~~~\x1b[m\x1b[K\n'}
+[48.305878] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:524:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::pair<double, double> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.306965] (dnn_node) StderrLine: {'line': b'  524 |       for (int k = 0; \x1b[01;35m\x1b[Kk < anchors.size()\x1b[m\x1b[K; k++) {\n'}
+[48.307986] (dnn_node) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[48.309031] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:519:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kchannel_valid\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.310102] (dnn_node) StderrLine: {'line': b'  519 |   int \x1b[01;35m\x1b[Kchannel_valid\x1b[m\x1b[K = tensor->properties.validShape.dimensionSize[3];\n'}
+[48.311108] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[48.326628] (-) TimerEvent: {}
+[48.328934] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov3::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[48.330723] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo3_darknet_output_parser.cpp:581:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[48.331906] (dnn_node) StderrLine: {'line': b'  581 |   for(int i = 0; \x1b[01;35m\x1b[Ki < outputs.size()\x1b[m\x1b[K; i++){\n'}
+[48.334771] (dnn_node) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[48.426974] (-) TimerEvent: {}
+[48.530520] (-) TimerEvent: {}
+[48.642355] (-) TimerEvent: {}
+[48.745572] (-) TimerEvent: {}
+[48.848993] (-) TimerEvent: {}
+[48.952913] (-) TimerEvent: {}
+[49.056320] (-) TimerEvent: {}
+[49.159410] (-) TimerEvent: {}
+[49.263012] (-) TimerEvent: {}
+[49.366246] (-) TimerEvent: {}
+[49.469387] (-) TimerEvent: {}
+[49.575612] (-) TimerEvent: {}
+[49.623822] (dnn_node) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/detection/fcos_output_parser.cpp.o\x1b[0m\n'}
+[49.675946] (-) TimerEvent: {}
+[49.778354] (-) TimerEvent: {}
+[49.883311] (-) TimerEvent: {}
+[49.986966] (-) TimerEvent: {}
+[50.090348] (-) TimerEvent: {}
+[50.193709] (-) TimerEvent: {}
+[50.306395] (-) TimerEvent: {}
+[50.409551] (-) TimerEvent: {}
+[50.512777] (-) TimerEvent: {}
+[50.631589] (-) TimerEvent: {}
+[50.734974] (-) TimerEvent: {}
+[50.838165] (-) TimerEvent: {}
+[50.941479] (-) TimerEvent: {}
+[51.045288] (-) TimerEvent: {}
+[51.148413] (-) TimerEvent: {}
+[51.252224] (-) TimerEvent: {}
+[51.355578] (-) TimerEvent: {}
+[51.457570] (-) TimerEvent: {}
+[51.559579] (-) TimerEvent: {}
+[51.661666] (-) TimerEvent: {}
+[51.763686] (-) TimerEvent: {}
+[51.865741] (-) TimerEvent: {}
+[51.967157] (-) TimerEvent: {}
+[52.068603] (-) TimerEvent: {}
+[52.170080] (-) TimerEvent: {}
+[52.272568] (-) TimerEvent: {}
+[52.376088] (-) TimerEvent: {}
+[52.489931] (-) TimerEvent: {}
+[52.593092] (-) TimerEvent: {}
+[52.696433] (-) TimerEvent: {}
+[52.800188] (-) TimerEvent: {}
+[52.915667] (-) TimerEvent: {}
+[53.032978] (-) TimerEvent: {}
+[53.135198] (-) TimerEvent: {}
+[53.242907] (-) TimerEvent: {}
+[53.344530] (-) TimerEvent: {}
+[53.451656] (-) TimerEvent: {}
+[53.476625] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_yolov2::PostProcessQuantiSCALE(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, hobot::dnn_node::output_parser::Perception&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[53.480486] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:349:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[53.484473] (dnn_node) StderrLine: {'line': b'  349 |   for (uint32_t h = 0; \x1b[01;35m\x1b[Kh < height\x1b[m\x1b[K; h++) {\n'}
+[53.488397] (dnn_node) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~^~~~~~~~\x1b[m\x1b[K\n'}
+[53.492389] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:350:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[53.496327] (dnn_node) StderrLine: {'line': b'  350 |     for (uint32_t w = 0; \x1b[01;35m\x1b[Kw < width\x1b[m\x1b[K; w++) {\n'}
+[53.500437] (dnn_node) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K~~^~~~~~~\x1b[m\x1b[K\n'}
+[53.504576] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:351:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::pair<double, double> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[53.508884] (dnn_node) StderrLine: {'line': b'  351 |       for (int k = 0; \x1b[01;35m\x1b[Kk < anchors_table.size()\x1b[m\x1b[K; k++) {\n'}
+[53.513031] (dnn_node) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[53.517357] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo2_output_parser.cpp:346:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kchannel_valid\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[53.521827] (dnn_node) StderrLine: {'line': b'  346 |   int \x1b[01;35m\x1b[Kchannel_valid\x1b[m\x1b[K = tensors[0]->properties.validShape.dimensionSize[3];\n'}
+[53.537101] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[53.551967] (-) TimerEvent: {}
+[53.654140] (-) TimerEvent: {}
+[53.757567] (-) TimerEvent: {}
+[53.860892] (-) TimerEvent: {}
+[53.963780] (-) TimerEvent: {}
+[54.066510] (-) TimerEvent: {}
+[54.169383] (-) TimerEvent: {}
+[54.272622] (-) TimerEvent: {}
+[54.375366] (-) TimerEvent: {}
+[54.478073] (-) TimerEvent: {}
+[54.581485] (-) TimerEvent: {}
+[54.684804] (-) TimerEvent: {}
+[54.788254] (-) TimerEvent: {}
+[54.894366] (-) TimerEvent: {}
+[54.997831] (-) TimerEvent: {}
+[55.101074] (-) TimerEvent: {}
+[55.204336] (-) TimerEvent: {}
+[55.307417] (-) TimerEvent: {}
+[55.410626] (-) TimerEvent: {}
+[55.515268] (-) TimerEvent: {}
+[55.618506] (-) TimerEvent: {}
+[55.719514] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:109:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov5x::PTQYolo5Config::dequantize_scale\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[55.723946] (-) TimerEvent: {}
+[55.725749] (dnn_node) StderrLine: {'line': b'  109 |      "hair drier",    "toothbrush"}\x1b[01;35m\x1b[K}\x1b[m\x1b[K;\n'}
+[55.730041] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[55.736076] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:109:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov5x::PTQYolo5Config::output_order\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[55.822959] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[55.824228] (-) TimerEvent: {}
+[55.826248] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[55.827571] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[55.828614] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[55.829628] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[55.834150] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[55.835547] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[55.836557] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[55.837532] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[55.838511] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[55.839516] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[55.840521] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[55.841562] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolov5x_output_parser.h:26\x1b[m\x1b[K,\n'}
+[55.848579] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:14\x1b[m\x1b[K:\n'}
+[55.849653] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_yolov5x::InitAnchorsTables(const std::vector<std::vector<std::vector<double, std::allocator<double> > > >&, const int&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[55.850668] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:180:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[55.868186] (dnn_node) StderrLine: {'line': b'  180 |                   \x1b[01;35m\x1b[K"anchors_tables[%d] size is not equal to 3"\x1b[m\x1b[K, \x1b[32m\x1b[Ki\x1b[m\x1b[K);\n'}
+[55.869402] (dnn_node) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[55.870413] (dnn_node) StderrLine: {'line': b'      |                                                                \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[55.871541] (dnn_node) StderrLine: {'line': b'      |                                                                \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[55.872708] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:180:36:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[55.892762] (dnn_node) StderrLine: {'line': b'  180 |                   "anchors_tables[\x1b[01;36m\x1b[K%d\x1b[m\x1b[K] size is not equal to 3", i);\n'}
+[55.893867] (dnn_node) StderrLine: {'line': b'      |                                   \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[55.894885] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[55.895877] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[55.896862] (dnn_node) StderrLine: {'line': b'      |                                   \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[55.897868] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[55.898891] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[55.899877] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[55.900872] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[55.911367] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[55.912470] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[55.913436] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[55.914447] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[55.915464] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[55.916477] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[55.917473] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[55.918445] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[55.919470] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolov5x_output_parser.h:26\x1b[m\x1b[K,\n'}
+[55.920449] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:14\x1b[m\x1b[K:\n'}
+[55.921620] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[55.922792] (dnn_node) StderrLine: {'line': b'  187 |                     \x1b[01;35m\x1b[K"anchors_tables[%d][%d] size is not equal to 2"\x1b[m\x1b[K, \x1b[32m\x1b[Ki\x1b[m\x1b[K, j);\n'}
+[55.927870] (-) TimerEvent: {}
+[55.929040] (dnn_node) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[55.930537] (dnn_node) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[55.936268] (dnn_node) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[55.940698] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:38:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[55.945206] (dnn_node) StderrLine: {'line': b'  187 |                     "anchors_tables[\x1b[01;36m\x1b[K%d\x1b[m\x1b[K][%d] size is not equal to 2", i, j);\n'}
+[55.949786] (dnn_node) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[55.954257] (dnn_node) StderrLine: {'line': b'      |                                      \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[55.958714] (dnn_node) StderrLine: {'line': b'      |                                      \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[55.963161] (dnn_node) StderrLine: {'line': b'      |                                     \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[55.967623] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[55.972153] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[55.976747] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[55.981271] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[55.985577] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[55.989711] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[55.994059] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[55.998231] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[56.002579] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[56.006877] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[56.010867] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[56.015090] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[56.019234] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/ptq_yolov5x_output_parser.h:26\x1b[m\x1b[K,\n'}
+[56.023442] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:14\x1b[m\x1b[K:\n'}
+[56.027796] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 6 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.032203] (-) TimerEvent: {}
+[56.033966] (dnn_node) StderrLine: {'line': b'  187 |                     \x1b[01;35m\x1b[K"anchors_tables[%d][%d] size is not equal to 2"\x1b[m\x1b[K, i, \x1b[32m\x1b[Kj\x1b[m\x1b[K);\n'}
+[56.038306] (dnn_node) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K     \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[56.042618] (dnn_node) StderrLine: {'line': b'      |                                                                         \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[56.047023] (dnn_node) StderrLine: {'line': b'      |                                                                         \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[56.051591] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:187:42:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[56.055957] (dnn_node) StderrLine: {'line': b'  187 |                     "anchors_tables[%d][\x1b[01;36m\x1b[K%d\x1b[m\x1b[K] size is not equal to 2", i, j);\n'}
+[56.060546] (dnn_node) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[56.065043] (dnn_node) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[56.069575] (dnn_node) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[56.073954] (dnn_node) StderrLine: {'line': b'      |                                         \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[56.078432] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov5x::ParseTensor(std::shared_ptr<hobot::easy_dnn::DNNTensor>, int, std::vector<hobot::dnn_node::output_parser::Detection>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[56.083011] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:365:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.087698] (dnn_node) StderrLine: {'line': b'  365 |     for (uint32_t h = 0; \x1b[01;35m\x1b[Kh < height\x1b[m\x1b[K; h++) {\n'}
+[56.092216] (dnn_node) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K~~^~~~~~~~\x1b[m\x1b[K\n'}
+[56.096946] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:366:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.101419] (dnn_node) StderrLine: {'line': b'  366 |       for (uint32_t w = 0; \x1b[01;35m\x1b[Kw < width\x1b[m\x1b[K; w++) {\n'}
+[56.105801] (dnn_node) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K~~^~~~~~~\x1b[m\x1b[K\n'}
+[56.110204] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:378:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kmax\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.114600] (dnn_node) StderrLine: {'line': b'  378 |           float32x4_t \x1b[01;35m\x1b[Kmax\x1b[m\x1b[K;\n'}
+[56.119000] (dnn_node) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[56.132561] (-) TimerEvent: {}
+[56.143791] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov5x::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[56.145123] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolov5x_output_parser.cpp:486:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.146214] (dnn_node) StderrLine: {'line': b'  486 |   for(int i = 0; \x1b[01;35m\x1b[Ki < outputs.size()\x1b[m\x1b[K; i++){\n'}
+[56.147252] (dnn_node) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[56.232866] (-) TimerEvent: {}
+[56.334304] (-) TimerEvent: {}
+[56.435801] (-) TimerEvent: {}
+[56.470136] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:116:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov8::PTQYolo8Config::dequantize_scale\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.471586] (dnn_node) StderrLine: {'line': b'  116 |      "hair drier",    "toothbrush"}\x1b[01;35m\x1b[K}\x1b[m\x1b[K;\n'}
+[56.472580] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[56.473498] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:116:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov8::PTQYolo8Config::output_order\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.536142] (-) TimerEvent: {}
+[56.637597] (-) TimerEvent: {}
+[56.706236] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov8::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[56.711379] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo8_output_parser.cpp:446:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[56.715931] (dnn_node) StderrLine: {'line': b'  446 |   for(int i = 0; \x1b[01;35m\x1b[Ki < outputs.size()\x1b[m\x1b[K; i++){\n'}
+[56.720461] (dnn_node) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[56.737944] (-) TimerEvent: {}
+[56.840093] (-) TimerEvent: {}
+[56.942357] (-) TimerEvent: {}
+[57.045528] (-) TimerEvent: {}
+[57.149037] (-) TimerEvent: {}
+[57.252409] (-) TimerEvent: {}
+[57.355831] (-) TimerEvent: {}
+[57.459330] (-) TimerEvent: {}
+[57.562000] (-) TimerEvent: {}
+[57.665336] (-) TimerEvent: {}
+[57.690864] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_ssd::GetBboxAndScores(std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::vector<hobot::dnn_node::output_parser::Detection>&, std::vector<hobot::dnn_node::output_parser::Anchor>&, int, float)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[57.695638] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:218:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kcut_off_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[57.699637] (dnn_node) StderrLine: {'line': b'  218 |                      \x1b[01;35m\x1b[Kfloat cut_off_threshold\x1b[m\x1b[K) {\n'}
+[57.703830] (dnn_node) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[57.722599] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_ssd::GetBboxAndScoresScale(std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::shared_ptr<hobot::easy_dnn::DNNTensor>, std::vector<hobot::dnn_node::output_parser::Detection>&, std::vector<hobot::dnn_node::output_parser::Anchor>&, int, float)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[57.727882] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:427:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kcur_box_scale\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[57.732749] (dnn_node) StderrLine: {'line': b'  427 |         auto \x1b[01;35m\x1b[Kcur_box_scale\x1b[m\x1b[K = box_scale_data + i * 4;\n'}
+[57.737469] (dnn_node) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[57.742987] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:377:8:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kbox_num\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[57.747718] (dnn_node) StderrLine: {'line': b'  377 |   auto \x1b[01;35m\x1b[Kbox_num\x1b[m\x1b[K = b_batch_size * b_hnum * b_wnum * anchor_num_per_pixel;\n'}
+[57.754256] (dnn_node) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[57.763157] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_ssd_output_parser.cpp:342:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kcut_off_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[57.767328] (-) TimerEvent: {}
+[57.775791] (dnn_node) StderrLine: {'line': b'  342 |                      \x1b[01;35m\x1b[Kfloat cut_off_threshold\x1b[m\x1b[K) {\n'}
+[57.777697] (dnn_node) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[57.867667] (-) TimerEvent: {}
+[57.969145] (-) TimerEvent: {}
+[58.070659] (-) TimerEvent: {}
+[58.165804] (dnn_node) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/classification/ptq_classification_output_parser.cpp.o\x1b[0m\n'}
+[58.171008] (-) TimerEvent: {}
+[58.274035] (-) TimerEvent: {}
+[58.376673] (-) TimerEvent: {}
+[58.479200] (-) TimerEvent: {}
+[58.581758] (-) TimerEvent: {}
+[58.685035] (-) TimerEvent: {}
+[58.788251] (-) TimerEvent: {}
+[58.891463] (-) TimerEvent: {}
+[58.994630] (-) TimerEvent: {}
+[59.097956] (-) TimerEvent: {}
+[59.201208] (-) TimerEvent: {}
+[59.304436] (-) TimerEvent: {}
+[59.408093] (-) TimerEvent: {}
+[59.454294] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:118:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov10::PTQYolo10Config::dequantize_scale\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[59.458315] (dnn_node) StderrLine: {'line': b'  118 |      "hair drier",    "toothbrush"}\x1b[01;35m\x1b[K}\x1b[m\x1b[K;\n'}
+[59.462474] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[59.466515] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:118:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov10::PTQYolo10Config::output_order\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[59.508476] (-) TimerEvent: {}
+[59.610758] (-) TimerEvent: {}
+[59.666933] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_yolov10::PostProcess(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, hobot::dnn_node::output_parser::Perception&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[59.671266] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:424:24:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[59.675450] (dnn_node) StderrLine: {'line': b'  424 |   for (size_t i = 0; \x1b[01;35m\x1b[Ki < static_cast<int>(top_k_)\x1b[m\x1b[K && i < dets.size(); ++i) {\n'}
+[59.679767] (dnn_node) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[59.683904] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid hobot::dnn_node::parser_yolov10::SortByOrder(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, std::vector<int>)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[59.687893] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/ptq_yolo10_output_parser.cpp:452:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[59.692148] (dnn_node) StderrLine: {'line': b'  452 |   for(int i = 0; \x1b[01;35m\x1b[Ki < outputs.size()\x1b[m\x1b[K; i++){\n'}
+[59.704916] (dnn_node) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[59.711089] (-) TimerEvent: {}
+[59.813075] (-) TimerEvent: {}
+[59.915018] (-) TimerEvent: {}
+[60.016359] (-) TimerEvent: {}
+[60.067028] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffffa2ebd510>) ParallelStatus: {'processing': ('dnn_node',)}
+[60.116696] (-) TimerEvent: {}
+[60.219404] (-) TimerEvent: {}
+[60.323262] (-) TimerEvent: {}
+[60.426134] (-) TimerEvent: {}
+[60.529918] (-) TimerEvent: {}
+[60.631931] (-) TimerEvent: {}
+[60.734078] (-) TimerEvent: {}
+[60.836197] (-) TimerEvent: {}
+[60.930944] (dnn_node) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/segmentation/ptq_unet_output_parser.cpp.o\x1b[0m\n'}
+[60.936516] (-) TimerEvent: {}
+[61.039678] (-) TimerEvent: {}
+[61.143117] (-) TimerEvent: {}
+[61.246298] (-) TimerEvent: {}
+[61.349480] (-) TimerEvent: {}
+[61.452805] (-) TimerEvent: {}
+[61.555409] (-) TimerEvent: {}
+[61.658593] (-) TimerEvent: {}
+[61.760776] (-) TimerEvent: {}
+[61.862917] (-) TimerEvent: {}
+[61.964969] (-) TimerEvent: {}
+[62.066975] (-) TimerEvent: {}
+[62.169044] (-) TimerEvent: {}
+[62.272272] (-) TimerEvent: {}
+[62.375360] (-) TimerEvent: {}
+[62.478787] (-) TimerEvent: {}
+[62.581972] (-) TimerEvent: {}
+[62.685177] (-) TimerEvent: {}
+[62.788697] (-) TimerEvent: {}
+[62.891438] (-) TimerEvent: {}
+[62.995994] (-) TimerEvent: {}
+[63.098080] (-) TimerEvent: {}
+[63.199629] (-) TimerEvent: {}
+[63.301156] (-) TimerEvent: {}
+[63.403807] (-) TimerEvent: {}
+[63.506504] (-) TimerEvent: {}
+[63.609400] (-) TimerEvent: {}
+[63.713038] (-) TimerEvent: {}
+[63.816665] (-) TimerEvent: {}
+[63.918740] (-) TimerEvent: {}
+[64.022443] (-) TimerEvent: {}
+[64.125925] (-) TimerEvent: {}
+[64.229276] (-) TimerEvent: {}
+[64.332513] (-) TimerEvent: {}
+[64.435879] (-) TimerEvent: {}
+[64.486137] (dnn_node) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp.o\x1b[0m\n'}
+[64.536219] (-) TimerEvent: {}
+[64.639830] (-) TimerEvent: {}
+[64.743895] (-) TimerEvent: {}
+[64.847067] (-) TimerEvent: {}
+[64.949787] (-) TimerEvent: {}
+[65.052536] (-) TimerEvent: {}
+[65.155674] (-) TimerEvent: {}
+[65.271674] (-) TimerEvent: {}
+[65.374213] (-) TimerEvent: {}
+[65.477496] (-) TimerEvent: {}
+[65.579993] (-) TimerEvent: {}
+[65.690224] (-) TimerEvent: {}
+[65.793551] (-) TimerEvent: {}
+[65.845155] (dnn_node) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/dnn_node.dir/src/output_parser/segmentation/ptq_stdc_output_parser.cpp.o\x1b[0m\n'}
+[65.893908] (-) TimerEvent: {}
+[65.995349] (-) TimerEvent: {}
+[66.096798] (-) TimerEvent: {}
+[66.198934] (-) TimerEvent: {}
+[66.301034] (-) TimerEvent: {}
+[66.404138] (-) TimerEvent: {}
+[66.507621] (-) TimerEvent: {}
+[66.609692] (-) TimerEvent: {}
+[66.711800] (-) TimerEvent: {}
+[66.813839] (-) TimerEvent: {}
+[66.915919] (-) TimerEvent: {}
+[67.018046] (-) TimerEvent: {}
+[67.120213] (-) TimerEvent: {}
+[67.222311] (-) TimerEvent: {}
+[67.324363] (-) TimerEvent: {}
+[67.426364] (-) TimerEvent: {}
+[67.527823] (-) TimerEvent: {}
+[67.629352] (-) TimerEvent: {}
+[67.730795] (-) TimerEvent: {}
+[67.833167] (-) TimerEvent: {}
+[67.951609] (-) TimerEvent: {}
+[68.055267] (-) TimerEvent: {}
+[68.158871] (-) TimerEvent: {}
+[68.262334] (-) TimerEvent: {}
+[68.365528] (-) TimerEvent: {}
+[68.468663] (-) TimerEvent: {}
+[68.570164] (-) TimerEvent: {}
+[68.671620] (-) TimerEvent: {}
+[68.777654] (-) TimerEvent: {}
+[68.881598] (-) TimerEvent: {}
+[68.983707] (-) TimerEvent: {}
+[69.090148] (-) TimerEvent: {}
+[69.194178] (-) TimerEvent: {}
+[69.301615] (-) TimerEvent: {}
+[69.421461] (-) TimerEvent: {}
+[69.531629] (-) TimerEvent: {}
+[69.634321] (-) TimerEvent: {}
+[69.737545] (-) TimerEvent: {}
+[69.841638] (-) TimerEvent: {}
+[69.951638] (-) TimerEvent: {}
+[70.054342] (-) TimerEvent: {}
+[70.157439] (-) TimerEvent: {}
+[70.260817] (-) TimerEvent: {}
+[70.365114] (-) TimerEvent: {}
+[70.468384] (-) TimerEvent: {}
+[70.569777] (-) TimerEvent: {}
+[70.671186] (-) TimerEvent: {}
+[70.772695] (-) TimerEvent: {}
+[70.874104] (-) TimerEvent: {}
+[70.982664] (-) TimerEvent: {}
+[71.084209] (-) TimerEvent: {}
+[71.185534] (-) TimerEvent: {}
+[71.286911] (-) TimerEvent: {}
+[71.388310] (-) TimerEvent: {}
+[71.490061] (-) TimerEvent: {}
+[71.591683] (-) TimerEvent: {}
+[71.693021] (-) TimerEvent: {}
+[71.794334] (-) TimerEvent: {}
+[71.897916] (-) TimerEvent: {}
+[71.999559] (-) TimerEvent: {}
+[72.100917] (-) TimerEvent: {}
+[72.202393] (-) TimerEvent: {}
+[72.311845] (-) TimerEvent: {}
+[72.421604] (-) TimerEvent: {}
+[72.524154] (-) TimerEvent: {}
+[72.567180] (dnn_node) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[72.569354] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[72.570397] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[72.571433] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[72.572424] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[72.573399] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[72.574531] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[72.575605] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[72.576581] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[72.577556] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[72.578557] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[72.579496] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/libdnn/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[72.580427] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/include/dnn_node/util/output_parser/detection/fcos_output_parser.h:25\x1b[m\x1b[K,\n'}
+[72.581422] (dnn_node) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:15\x1b[m\x1b[K:\n'}
+[72.582449] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_fcos::PostProcess(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, hobot::dnn_node::output_parser::Perception&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[72.583465] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:483:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[72.584446] (dnn_node) StderrLine: {'line': b'  483 |                   \x1b[01;35m\x1b[K"FlushMem tensors[%d] failed."\x1b[m\x1b[K, \x1b[32m\x1b[Ki\x1b[m\x1b[K);\n'}
+[72.585418] (dnn_node) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~\x1b[m\x1b[K\n'}
+[72.586401] (dnn_node) StderrLine: {'line': b'      |                                                   \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[72.587338] (dnn_node) StderrLine: {'line': b'      |                                                   \x1b[32m\x1b[Ksize_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[72.588254] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/detection/fcos_output_parser.cpp:483:38:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[72.589179] (dnn_node) StderrLine: {'line': b'  483 |                   "FlushMem tensors[\x1b[01;36m\x1b[K%d\x1b[m\x1b[K] failed.", i);\n'}
+[72.590120] (dnn_node) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[72.591062] (dnn_node) StderrLine: {'line': b'      |                                      \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[72.592146] (dnn_node) StderrLine: {'line': b'      |                                      \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[72.593168] (dnn_node) StderrLine: {'line': b'      |                                     \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[72.624433] (-) TimerEvent: {}
+[72.731646] (-) TimerEvent: {}
+[72.837137] (-) TimerEvent: {}
+[72.939987] (-) TimerEvent: {}
+[73.042430] (-) TimerEvent: {}
+[73.144768] (-) TimerEvent: {}
+[73.247159] (-) TimerEvent: {}
+[73.349698] (-) TimerEvent: {}
+[73.452086] (-) TimerEvent: {}
+[73.555108] (-) TimerEvent: {}
+[73.671679] (-) TimerEvent: {}
+[73.773292] (-) TimerEvent: {}
+[73.874714] (-) TimerEvent: {}
+[73.976083] (-) TimerEvent: {}
+[74.077445] (-) TimerEvent: {}
+[74.179794] (-) TimerEvent: {}
+[74.281212] (-) TimerEvent: {}
+[74.382753] (-) TimerEvent: {}
+[74.484264] (-) TimerEvent: {}
+[74.585772] (-) TimerEvent: {}
+[74.687289] (-) TimerEvent: {}
+[74.790956] (-) TimerEvent: {}
+[74.892595] (-) TimerEvent: {}
+[74.994208] (-) TimerEvent: {}
+[75.095687] (-) TimerEvent: {}
+[75.197222] (-) TimerEvent: {}
+[75.298760] (-) TimerEvent: {}
+[75.401621] (-) TimerEvent: {}
+[75.511617] (-) TimerEvent: {}
+[75.613835] (-) TimerEvent: {}
+[75.715133] (-) TimerEvent: {}
+[75.816477] (-) TimerEvent: {}
+[75.919458] (-) TimerEvent: {}
+[76.021013] (-) TimerEvent: {}
+[76.122657] (-) TimerEvent: {}
+[76.224153] (-) TimerEvent: {}
+[76.325678] (-) TimerEvent: {}
+[76.426978] (-) TimerEvent: {}
+[76.528279] (-) TimerEvent: {}
+[76.629823] (-) TimerEvent: {}
+[76.731412] (-) TimerEvent: {}
+[76.832765] (-) TimerEvent: {}
+[76.934229] (-) TimerEvent: {}
+[77.035505] (-) TimerEvent: {}
+[77.136857] (-) TimerEvent: {}
+[77.238176] (-) TimerEvent: {}
+[77.339537] (-) TimerEvent: {}
+[77.440882] (-) TimerEvent: {}
+[77.542333] (-) TimerEvent: {}
+[77.643676] (-) TimerEvent: {}
+[77.744998] (-) TimerEvent: {}
+[77.846352] (-) TimerEvent: {}
+[77.947664] (-) TimerEvent: {}
+[78.071596] (-) TimerEvent: {}
+[78.177536] (-) TimerEvent: {}
+[78.278771] (-) TimerEvent: {}
+[78.381887] (-) TimerEvent: {}
+[78.484905] (-) TimerEvent: {}
+[78.587357] (-) TimerEvent: {}
+[78.690452] (-) TimerEvent: {}
+[78.797915] (-) TimerEvent: {}
+[78.900983] (-) TimerEvent: {}
+[79.003822] (-) TimerEvent: {}
+[79.106550] (-) TimerEvent: {}
+[79.209379] (-) TimerEvent: {}
+[79.310665] (-) TimerEvent: {}
+[79.421612] (-) TimerEvent: {}
+[79.522869] (-) TimerEvent: {}
+[79.624144] (-) TimerEvent: {}
+[79.725442] (-) TimerEvent: {}
+[79.826761] (-) TimerEvent: {}
+[79.928114] (-) TimerEvent: {}
+[79.992971] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_unet_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_unet::PostProcess(std::vector<std::shared_ptr<hobot::easy_dnn::DNNTensor> >&, int, int, int, int, hobot::dnn_node::output_parser::Perception&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[79.994137] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_unet_output_parser.cpp:196:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kscore\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[79.994998] (dnn_node) StderrLine: {'line': b'  196 |           float \x1b[01;35m\x1b[Kscore\x1b[m\x1b[K = static_cast<float>(c_data[c] * tensors[0]->properties.scale.scaleData[c]);\n'}
+[79.995797] (dnn_node) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[80.028384] (-) TimerEvent: {}
+[80.129684] (-) TimerEvent: {}
+[80.231009] (-) TimerEvent: {}
+[80.332505] (-) TimerEvent: {}
+[80.433938] (-) TimerEvent: {}
+[80.535267] (-) TimerEvent: {}
+[80.636609] (-) TimerEvent: {}
+[80.737910] (-) TimerEvent: {}
+[80.839274] (-) TimerEvent: {}
+[80.940758] (-) TimerEvent: {}
+[81.042096] (-) TimerEvent: {}
+[81.143364] (-) TimerEvent: {}
+[81.244660] (-) TimerEvent: {}
+[81.345983] (-) TimerEvent: {}
+[81.447289] (-) TimerEvent: {}
+[81.548599] (-) TimerEvent: {}
+[81.649902] (-) TimerEvent: {}
+[81.751187] (-) TimerEvent: {}
+[81.852582] (-) TimerEvent: {}
+[81.953915] (-) TimerEvent: {}
+[82.055280] (-) TimerEvent: {}
+[82.156565] (-) TimerEvent: {}
+[82.257905] (-) TimerEvent: {}
+[82.359380] (-) TimerEvent: {}
+[82.460754] (-) TimerEvent: {}
+[82.561991] (-) TimerEvent: {}
+[82.664935] (-) TimerEvent: {}
+[82.766182] (-) TimerEvent: {}
+[82.867376] (-) TimerEvent: {}
+[82.968588] (-) TimerEvent: {}
+[83.069842] (-) TimerEvent: {}
+[83.171052] (-) TimerEvent: {}
+[83.272315] (-) TimerEvent: {}
+[83.373512] (-) TimerEvent: {}
+[83.474711] (-) TimerEvent: {}
+[83.575915] (-) TimerEvent: {}
+[83.677143] (-) TimerEvent: {}
+[83.778337] (-) TimerEvent: {}
+[83.879527] (-) TimerEvent: {}
+[83.980694] (-) TimerEvent: {}
+[84.082052] (-) TimerEvent: {}
+[84.183195] (-) TimerEvent: {}
+[84.284337] (-) TimerEvent: {}
+[84.385482] (-) TimerEvent: {}
+[84.486648] (-) TimerEvent: {}
+[84.587785] (-) TimerEvent: {}
+[84.688951] (-) TimerEvent: {}
+[84.793375] (-) TimerEvent: {}
+[84.894644] (-) TimerEvent: {}
+[84.995866] (-) TimerEvent: {}
+[85.097075] (-) TimerEvent: {}
+[85.198554] (-) TimerEvent: {}
+[85.299725] (-) TimerEvent: {}
+[85.400883] (-) TimerEvent: {}
+[85.502125] (-) TimerEvent: {}
+[85.603268] (-) TimerEvent: {}
+[85.704411] (-) TimerEvent: {}
+[85.805560] (-) TimerEvent: {}
+[85.906743] (-) TimerEvent: {}
+[86.007880] (-) TimerEvent: {}
+[86.108981] (-) TimerEvent: {}
+[86.210191] (-) TimerEvent: {}
+[86.311437] (-) TimerEvent: {}
+[86.412577] (-) TimerEvent: {}
+[86.513717] (-) TimerEvent: {}
+[86.614875] (-) TimerEvent: {}
+[86.716022] (-) TimerEvent: {}
+[86.817138] (-) TimerEvent: {}
+[86.918266] (-) TimerEvent: {}
+[87.019432] (-) TimerEvent: {}
+[87.120598] (-) TimerEvent: {}
+[87.221986] (-) TimerEvent: {}
+[87.323153] (-) TimerEvent: {}
+[87.424282] (-) TimerEvent: {}
+[87.525420] (-) TimerEvent: {}
+[87.626549] (-) TimerEvent: {}
+[87.727699] (-) TimerEvent: {}
+[87.731217] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp:116:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::parser_yolov8_seg::PTQYolo8SegConfig::dequantize_scale\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers\x07-Wmissing-field-initializers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[87.732325] (dnn_node) StderrLine: {'line': b'  116 |      "hair drier",    "toothbrush"}\x1b[01;35m\x1b[K}\x1b[m\x1b[K;\n'}
+[87.733119] (dnn_node) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[87.827961] (-) TimerEvent: {}
+[87.870190] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint32_t hobot::dnn_node::parser_yolov8_seg::Parse(const std::shared_ptr<hobot::dnn_node::DnnNodeOutput>&, int, int, int, int, std::shared_ptr<hobot::dnn_node::output_parser::DnnParserResult>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[87.871250] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_yolo8_seg_output_parser.cpp:402:7:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kprocess_time_ms\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[87.872162] (dnn_node) StderrLine: {'line': b'  402 |   int \x1b[01;35m\x1b[Kprocess_time_ms\x1b[m\x1b[K =\n'}
+[87.872919] (dnn_node) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[87.928216] (-) TimerEvent: {}
+[88.029344] (-) TimerEvent: {}
+[88.130486] (-) TimerEvent: {}
+[88.231682] (-) TimerEvent: {}
+[88.332831] (-) TimerEvent: {}
+[88.433996] (-) TimerEvent: {}
+[88.535162] (-) TimerEvent: {}
+[88.636319] (-) TimerEvent: {}
+[88.737519] (-) TimerEvent: {}
+[88.838744] (-) TimerEvent: {}
+[88.939984] (-) TimerEvent: {}
+[89.041383] (-) TimerEvent: {}
+[89.142507] (-) TimerEvent: {}
+[89.243633] (-) TimerEvent: {}
+[89.344780] (-) TimerEvent: {}
+[89.445927] (-) TimerEvent: {}
+[89.547105] (-) TimerEvent: {}
+[89.648239] (-) TimerEvent: {}
+[89.749389] (-) TimerEvent: {}
+[89.850640] (-) TimerEvent: {}
+[89.952061] (-) TimerEvent: {}
+[90.053226] (-) TimerEvent: {}
+[90.092335] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffffa2ebd510>) ParallelStatus: {'processing': ('dnn_node',)}
+[90.153498] (-) TimerEvent: {}
+[90.254721] (-) TimerEvent: {}
+[90.355977] (-) TimerEvent: {}
+[90.457269] (-) TimerEvent: {}
+[90.558589] (-) TimerEvent: {}
+[90.659871] (-) TimerEvent: {}
+[90.761153] (-) TimerEvent: {}
+[90.862328] (-) TimerEvent: {}
+[90.955552] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_stdc_output_parser.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint hobot::dnn_node::parser_stdc::LoadConfig(const Document&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[90.956751] (dnn_node) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/src/output_parser/segmentation/ptq_stdc_output_parser.cpp:172:43:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdocument\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[90.957730] (dnn_node) StderrLine: {'line': b'  172 | int LoadConfig(\x1b[01;35m\x1b[Kconst rapidjson::Document &document\x1b[m\x1b[K) {\n'}
+[90.958587] (dnn_node) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[90.962541] (-) TimerEvent: {}
+[91.063708] (-) TimerEvent: {}
+[91.164901] (-) TimerEvent: {}
+[91.266035] (-) TimerEvent: {}
+[91.367199] (-) TimerEvent: {}
+[91.468347] (-) TimerEvent: {}
+[91.569526] (-) TimerEvent: {}
+[91.670715] (-) TimerEvent: {}
+[91.771913] (-) TimerEvent: {}
+[91.873040] (-) TimerEvent: {}
+[91.974240] (-) TimerEvent: {}
+[92.075420] (-) TimerEvent: {}
+[92.176562] (-) TimerEvent: {}
+[92.277673] (-) TimerEvent: {}
+[92.378859] (-) TimerEvent: {}
+[92.480037] (-) TimerEvent: {}
+[92.581197] (-) TimerEvent: {}
+[92.682397] (-) TimerEvent: {}
+[92.783545] (-) TimerEvent: {}
+[92.884686] (-) TimerEvent: {}
+[92.985831] (-) TimerEvent: {}
+[93.086999] (-) TimerEvent: {}
+[93.188181] (-) TimerEvent: {}
+[93.289304] (-) TimerEvent: {}
+[93.390453] (-) TimerEvent: {}
+[93.491628] (-) TimerEvent: {}
+[93.592786] (-) TimerEvent: {}
+[93.693983] (-) TimerEvent: {}
+[93.795208] (-) TimerEvent: {}
+[93.896390] (-) TimerEvent: {}
+[93.997698] (-) TimerEvent: {}
+[94.098944] (-) TimerEvent: {}
+[94.200248] (-) TimerEvent: {}
+[94.301589] (-) TimerEvent: {}
+[94.402935] (-) TimerEvent: {}
+[94.504219] (-) TimerEvent: {}
+[94.605567] (-) TimerEvent: {}
+[94.706868] (-) TimerEvent: {}
+[94.811603] (-) TimerEvent: {}
+[94.912787] (-) TimerEvent: {}
+[95.013973] (-) TimerEvent: {}
+[95.115068] (-) TimerEvent: {}
+[95.216216] (-) TimerEvent: {}
+[95.319169] (-) TimerEvent: {}
+[95.421614] (-) TimerEvent: {}
+[95.528103] (-) TimerEvent: {}
+[95.631624] (-) TimerEvent: {}
+[95.741594] (-) TimerEvent: {}
+[95.851581] (-) TimerEvent: {}
+[95.961602] (-) TimerEvent: {}
+[96.071596] (-) TimerEvent: {}
+[96.172803] (-) TimerEvent: {}
+[96.277054] (-) TimerEvent: {}
+[96.381618] (-) TimerEvent: {}
+[96.482886] (-) TimerEvent: {}
+[96.583982] (-) TimerEvent: {}
+[96.685092] (-) TimerEvent: {}
+[96.786193] (-) TimerEvent: {}
+[96.887281] (-) TimerEvent: {}
+[96.988385] (-) TimerEvent: {}
+[97.089490] (-) TimerEvent: {}
+[97.190660] (-) TimerEvent: {}
+[97.291908] (-) TimerEvent: {}
+[97.351022] (dnn_node) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX shared library libdnn_node.so\x1b[0m\n'}
+[97.392156] (-) TimerEvent: {}
+[97.493224] (-) TimerEvent: {}
+[97.594289] (-) TimerEvent: {}
+[97.695389] (-) TimerEvent: {}
+[97.796543] (-) TimerEvent: {}
+[97.897650] (-) TimerEvent: {}
+[97.998846] (-) TimerEvent: {}
+[98.099919] (-) TimerEvent: {}
+[98.201086] (-) TimerEvent: {}
+[98.302379] (-) TimerEvent: {}
+[98.403646] (-) TimerEvent: {}
+[98.504966] (-) TimerEvent: {}
+[98.606298] (-) TimerEvent: {}
+[98.707421] (-) TimerEvent: {}
+[98.808571] (-) TimerEvent: {}
+[98.917479] (-) TimerEvent: {}
+[99.018554] (-) TimerEvent: {}
+[99.119688] (-) TimerEvent: {}
+[99.220937] (-) TimerEvent: {}
+[99.322088] (-) TimerEvent: {}
+[99.423276] (-) TimerEvent: {}
+[99.524373] (-) TimerEvent: {}
+[99.625624] (-) TimerEvent: {}
+[99.726896] (-) TimerEvent: {}
+[99.827992] (-) TimerEvent: {}
+[99.929132] (-) TimerEvent: {}
+[100.030275] (-) TimerEvent: {}
+[100.131504] (-) TimerEvent: {}
+[100.232754] (-) TimerEvent: {}
+[100.333928] (-) TimerEvent: {}
+[100.435029] (-) TimerEvent: {}
+[100.536201] (-) TimerEvent: {}
+[100.637263] (-) TimerEvent: {}
+[100.738329] (-) TimerEvent: {}
+[100.839393] (-) TimerEvent: {}
+[100.940521] (-) TimerEvent: {}
+[101.041670] (-) TimerEvent: {}
+[101.142727] (-) TimerEvent: {}
+[101.243786] (-) TimerEvent: {}
+[101.344911] (-) TimerEvent: {}
+[101.446058] (-) TimerEvent: {}
+[101.547160] (-) TimerEvent: {}
+[101.648231] (-) TimerEvent: {}
+[101.749325] (-) TimerEvent: {}
+[101.850441] (-) TimerEvent: {}
+[101.951542] (-) TimerEvent: {}
+[102.052674] (-) TimerEvent: {}
+[102.153766] (-) TimerEvent: {}
+[102.254823] (-) TimerEvent: {}
+[102.356052] (-) TimerEvent: {}
+[102.381110] (dnn_node) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[102.419089] (dnn_node) StdoutLine: {'line': b'[ 93%] Built target dnn_node\n'}
+[102.456309] (-) TimerEvent: {}
+[102.557378] (-) TimerEvent: {}
+[102.658463] (-) TimerEvent: {}
+[102.759590] (-) TimerEvent: {}
+[102.813514] (dnn_node) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target dnn_node-gtest\x1b[0m\n'}
+[102.859792] (-) TimerEvent: {}
+[102.960864] (-) TimerEvent: {}
+[102.976584] (dnn_node) StderrLine: {'line': b"gmake[2]: Warning: File '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node/test/test.cpp' has modification time 813753340 s in the future\n"}
+[103.015567] (dnn_node) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding CXX object test/CMakeFiles/dnn_node-gtest.dir/test.cpp.o\x1b[0m\n'}
+[103.061088] (-) TimerEvent: {}
+[103.162167] (-) TimerEvent: {}
+[103.263255] (-) TimerEvent: {}
+[103.364367] (-) TimerEvent: {}
+[103.465545] (-) TimerEvent: {}
+[103.566627] (-) TimerEvent: {}
+[103.667749] (-) TimerEvent: {}
+[103.768819] (-) TimerEvent: {}
+[103.869879] (-) TimerEvent: {}
+[103.970912] (-) TimerEvent: {}
+[104.072086] (-) TimerEvent: {}
+[104.173258] (-) TimerEvent: {}
+[104.274326] (-) TimerEvent: {}
+[104.375410] (-) TimerEvent: {}
+[104.476508] (-) TimerEvent: {}
+[104.577674] (-) TimerEvent: {}
+[104.678773] (-) TimerEvent: {}
+[104.779883] (-) TimerEvent: {}
+[104.881083] (-) TimerEvent: {}
+[104.982332] (-) TimerEvent: {}
+[105.083511] (-) TimerEvent: {}
+[105.184654] (-) TimerEvent: {}
+[105.285766] (-) TimerEvent: {}
+[105.386903] (-) TimerEvent: {}
+[105.488019] (-) TimerEvent: {}
+[105.589128] (-) TimerEvent: {}
+[105.690257] (-) TimerEvent: {}
+[105.791456] (-) TimerEvent: {}
+[105.892562] (-) TimerEvent: {}
+[105.993685] (-) TimerEvent: {}
+[106.094794] (-) TimerEvent: {}
+[106.195899] (-) TimerEvent: {}
+[106.297005] (-) TimerEvent: {}
+[106.398154] (-) TimerEvent: {}
+[106.499276] (-) TimerEvent: {}
+[106.600374] (-) TimerEvent: {}
+[106.701487] (-) TimerEvent: {}
+[106.802589] (-) TimerEvent: {}
+[106.903698] (-) TimerEvent: {}
+[107.004780] (-) TimerEvent: {}
+[107.105899] (-) TimerEvent: {}
+[107.207025] (-) TimerEvent: {}
+[107.308108] (-) TimerEvent: {}
+[107.409200] (-) TimerEvent: {}
+[107.510367] (-) TimerEvent: {}
+[107.611532] (-) TimerEvent: {}
+[107.712645] (-) TimerEvent: {}
+[107.813768] (-) TimerEvent: {}
+[107.914888] (-) TimerEvent: {}
+[108.015997] (-) TimerEvent: {}
+[108.117137] (-) TimerEvent: {}
+[108.218268] (-) TimerEvent: {}
+[108.319365] (-) TimerEvent: {}
+[108.420462] (-) TimerEvent: {}
+[108.521548] (-) TimerEvent: {}
+[108.622683] (-) TimerEvent: {}
+[108.723859] (-) TimerEvent: {}
+[108.824969] (-) TimerEvent: {}
+[108.926079] (-) TimerEvent: {}
+[109.027200] (-) TimerEvent: {}
+[109.128341] (-) TimerEvent: {}
+[109.229431] (-) TimerEvent: {}
+[109.330537] (-) TimerEvent: {}
+[109.431668] (-) TimerEvent: {}
+[109.532747] (-) TimerEvent: {}
+[109.633874] (-) TimerEvent: {}
+[109.735007] (-) TimerEvent: {}
+[109.836142] (-) TimerEvent: {}
+[109.937283] (-) TimerEvent: {}
+[110.038384] (-) TimerEvent: {}
+[110.139440] (-) TimerEvent: {}
+[110.240554] (-) TimerEvent: {}
+[110.341696] (-) TimerEvent: {}
+[110.442785] (-) TimerEvent: {}
+[110.543877] (-) TimerEvent: {}
+[110.644975] (-) TimerEvent: {}
+[110.746065] (-) TimerEvent: {}
+[110.847156] (-) TimerEvent: {}
+[110.948266] (-) TimerEvent: {}
+[111.049391] (-) TimerEvent: {}
+[111.150519] (-) TimerEvent: {}
+[111.251668] (-) TimerEvent: {}
+[111.352777] (-) TimerEvent: {}
+[111.453898] (-) TimerEvent: {}
+[111.555026] (-) TimerEvent: {}
+[111.656148] (-) TimerEvent: {}
+[111.757250] (-) TimerEvent: {}
+[111.858376] (-) TimerEvent: {}
+[111.959481] (-) TimerEvent: {}
+[112.060608] (-) TimerEvent: {}
+[112.161716] (-) TimerEvent: {}
+[112.262801] (-) TimerEvent: {}
+[112.363917] (-) TimerEvent: {}
+[112.465063] (-) TimerEvent: {}
+[112.566174] (-) TimerEvent: {}
+[112.667288] (-) TimerEvent: {}
+[112.768442] (-) TimerEvent: {}
+[112.869679] (-) TimerEvent: {}
+[112.970796] (-) TimerEvent: {}
+[113.071927] (-) TimerEvent: {}
+[113.173044] (-) TimerEvent: {}
+[113.274182] (-) TimerEvent: {}
+[113.375305] (-) TimerEvent: {}
+[113.476409] (-) TimerEvent: {}
+[113.577526] (-) TimerEvent: {}
+[113.678652] (-) TimerEvent: {}
+[113.779858] (-) TimerEvent: {}
+[113.881036] (-) TimerEvent: {}
+[113.982261] (-) TimerEvent: {}
+[114.083443] (-) TimerEvent: {}
+[114.184625] (-) TimerEvent: {}
+[114.285786] (-) TimerEvent: {}
+[114.386931] (-) TimerEvent: {}
+[114.488100] (-) TimerEvent: {}
+[114.589377] (-) TimerEvent: {}
+[114.690518] (-) TimerEvent: {}
+[114.791706] (-) TimerEvent: {}
+[114.892946] (-) TimerEvent: {}
+[114.994260] (-) TimerEvent: {}
+[115.095710] (-) TimerEvent: {}
+[115.196813] (-) TimerEvent: {}
+[115.297939] (-) TimerEvent: {}
+[115.399091] (-) TimerEvent: {}
+[115.500175] (-) TimerEvent: {}
+[115.601351] (-) TimerEvent: {}
+[115.702608] (-) TimerEvent: {}
+[115.803735] (-) TimerEvent: {}
+[115.904869] (-) TimerEvent: {}
+[116.005999] (-) TimerEvent: {}
+[116.107133] (-) TimerEvent: {}
+[116.208238] (-) TimerEvent: {}
+[116.309374] (-) TimerEvent: {}
+[116.410484] (-) TimerEvent: {}
+[116.511666] (-) TimerEvent: {}
+[116.612791] (-) TimerEvent: {}
+[116.713916] (-) TimerEvent: {}
+[116.815046] (-) TimerEvent: {}
+[116.916163] (-) TimerEvent: {}
+[117.017251] (-) TimerEvent: {}
+[117.118387] (-) TimerEvent: {}
+[117.219537] (-) TimerEvent: {}
+[117.320649] (-) TimerEvent: {}
+[117.421900] (-) TimerEvent: {}
+[117.523021] (-) TimerEvent: {}
+[117.624168] (-) TimerEvent: {}
+[117.725333] (-) TimerEvent: {}
+[117.826493] (-) TimerEvent: {}
+[117.927616] (-) TimerEvent: {}
+[118.028797] (-) TimerEvent: {}
+[118.129910] (-) TimerEvent: {}
+[118.231031] (-) TimerEvent: {}
+[118.332248] (-) TimerEvent: {}
+[118.433424] (-) TimerEvent: {}
+[118.534551] (-) TimerEvent: {}
+[118.635725] (-) TimerEvent: {}
+[118.736851] (-) TimerEvent: {}
+[118.837975] (-) TimerEvent: {}
+[118.939252] (-) TimerEvent: {}
+[119.040363] (-) TimerEvent: {}
+[119.141572] (-) TimerEvent: {}
+[119.242683] (-) TimerEvent: {}
+[119.343772] (-) TimerEvent: {}
+[119.444879] (-) TimerEvent: {}
+[119.545961] (-) TimerEvent: {}
+[119.647104] (-) TimerEvent: {}
+[119.748217] (-) TimerEvent: {}
+[119.849361] (-) TimerEvent: {}
+[119.950602] (-) TimerEvent: {}
+[120.051770] (-) TimerEvent: {}
+[120.122290] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffffa2ebd510>) ParallelStatus: {'processing': ('dnn_node',)}
+[120.152028] (-) TimerEvent: {}
+[120.253117] (-) TimerEvent: {}
+[120.354223] (-) TimerEvent: {}
+[120.455308] (-) TimerEvent: {}
+[120.556427] (-) TimerEvent: {}
+[120.657549] (-) TimerEvent: {}
+[120.758675] (-) TimerEvent: {}
+[120.859786] (-) TimerEvent: {}
+[120.960909] (-) TimerEvent: {}
+[121.062078] (-) TimerEvent: {}
+[121.163197] (-) TimerEvent: {}
+[121.264266] (-) TimerEvent: {}
+[121.365450] (-) TimerEvent: {}
+[121.466604] (-) TimerEvent: {}
+[121.567691] (-) TimerEvent: {}
+[121.668839] (-) TimerEvent: {}
+[121.769919] (-) TimerEvent: {}
+[121.871075] (-) TimerEvent: {}
+[121.972343] (-) TimerEvent: {}
+[122.073503] (-) TimerEvent: {}
+[122.174721] (-) TimerEvent: {}
+[122.276093] (-) TimerEvent: {}
+[122.377303] (-) TimerEvent: {}
+[122.478694] (-) TimerEvent: {}
+[122.579855] (-) TimerEvent: {}
+[122.681051] (-) TimerEvent: {}
+[122.782194] (-) TimerEvent: {}
+[122.883311] (-) TimerEvent: {}
+[122.984378] (-) TimerEvent: {}
+[123.085540] (-) TimerEvent: {}
+[123.186748] (-) TimerEvent: {}
+[123.287839] (-) TimerEvent: {}
+[123.389045] (-) TimerEvent: {}
+[123.490253] (-) TimerEvent: {}
+[123.591464] (-) TimerEvent: {}
+[123.692568] (-) TimerEvent: {}
+[123.793744] (-) TimerEvent: {}
+[123.894974] (-) TimerEvent: {}
+[123.996062] (-) TimerEvent: {}
+[124.097220] (-) TimerEvent: {}
+[124.198382] (-) TimerEvent: {}
+[124.299497] (-) TimerEvent: {}
+[124.400691] (-) TimerEvent: {}
+[124.501903] (-) TimerEvent: {}
+[124.603130] (-) TimerEvent: {}
+[124.704344] (-) TimerEvent: {}
+[124.805561] (-) TimerEvent: {}
+[124.906778] (-) TimerEvent: {}
+[125.007957] (-) TimerEvent: {}
+[125.109120] (-) TimerEvent: {}
+[125.210319] (-) TimerEvent: {}
+[125.311533] (-) TimerEvent: {}
+[125.412712] (-) TimerEvent: {}
+[125.513884] (-) TimerEvent: {}
+[125.615055] (-) TimerEvent: {}
+[125.716226] (-) TimerEvent: {}
+[125.817395] (-) TimerEvent: {}
+[125.918585] (-) TimerEvent: {}
+[126.020045] (-) TimerEvent: {}
+[126.121216] (-) TimerEvent: {}
+[126.222448] (-) TimerEvent: {}
+[126.323650] (-) TimerEvent: {}
+[126.424852] (-) TimerEvent: {}
+[126.526055] (-) TimerEvent: {}
+[126.627303] (-) TimerEvent: {}
+[126.728463] (-) TimerEvent: {}
+[126.829626] (-) TimerEvent: {}
+[126.930875] (-) TimerEvent: {}
+[127.032238] (-) TimerEvent: {}
+[127.133446] (-) TimerEvent: {}
+[127.234605] (-) TimerEvent: {}
+[127.335834] (-) TimerEvent: {}
+[127.437077] (-) TimerEvent: {}
+[127.538264] (-) TimerEvent: {}
+[127.639469] (-) TimerEvent: {}
+[127.740684] (-) TimerEvent: {}
+[127.841948] (-) TimerEvent: {}
+[127.943108] (-) TimerEvent: {}
+[128.044250] (-) TimerEvent: {}
+[128.145382] (-) TimerEvent: {}
+[128.246519] (-) TimerEvent: {}
+[128.347687] (-) TimerEvent: {}
+[128.448863] (-) TimerEvent: {}
+[128.550022] (-) TimerEvent: {}
+[128.651262] (-) TimerEvent: {}
+[128.752488] (-) TimerEvent: {}
+[128.853600] (-) TimerEvent: {}
+[128.954731] (-) TimerEvent: {}
+[129.055867] (-) TimerEvent: {}
+[129.157041] (-) TimerEvent: {}
+[129.258175] (-) TimerEvent: {}
+[129.359305] (-) TimerEvent: {}
+[129.460477] (-) TimerEvent: {}
+[129.561700] (-) TimerEvent: {}
+[129.662798] (-) TimerEvent: {}
+[129.763910] (-) TimerEvent: {}
+[129.865022] (-) TimerEvent: {}
+[129.966174] (-) TimerEvent: {}
+[130.067303] (-) TimerEvent: {}
+[130.168408] (-) TimerEvent: {}
+[130.269579] (-) TimerEvent: {}
+[130.370750] (-) TimerEvent: {}
+[130.471899] (-) TimerEvent: {}
+[130.573045] (-) TimerEvent: {}
+[130.674178] (-) TimerEvent: {}
+[130.775321] (-) TimerEvent: {}
+[130.876425] (-) TimerEvent: {}
+[130.977514] (-) TimerEvent: {}
+[131.078576] (-) TimerEvent: {}
+[131.179635] (-) TimerEvent: {}
+[131.280746] (-) TimerEvent: {}
+[131.381947] (-) TimerEvent: {}
+[131.483025] (-) TimerEvent: {}
+[131.584146] (-) TimerEvent: {}
+[131.685252] (-) TimerEvent: {}
+[131.786342] (-) TimerEvent: {}
+[131.887455] (-) TimerEvent: {}
+[131.988521] (-) TimerEvent: {}
+[132.089604] (-) TimerEvent: {}
+[132.139956] (dnn_node) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable dnn_node-gtest\x1b[0m\n'}
+[132.189863] (-) TimerEvent: {}
+[132.290994] (-) TimerEvent: {}
+[132.392211] (-) TimerEvent: {}
+[132.493351] (-) TimerEvent: {}
+[132.594444] (-) TimerEvent: {}
+[132.695582] (-) TimerEvent: {}
+[132.796796] (-) TimerEvent: {}
+[132.898153] (-) TimerEvent: {}
+[132.999419] (-) TimerEvent: {}
+[133.100778] (-) TimerEvent: {}
+[133.202220] (-) TimerEvent: {}
+[133.303416] (-) TimerEvent: {}
+[133.404573] (-) TimerEvent: {}
+[133.505697] (-) TimerEvent: {}
+[133.606873] (-) TimerEvent: {}
+[133.708112] (-) TimerEvent: {}
+[133.809321] (-) TimerEvent: {}
+[133.910568] (-) TimerEvent: {}
+[134.011808] (-) TimerEvent: {}
+[134.091868] (dnn_node) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[134.112069] (-) TimerEvent: {}
+[134.124627] (dnn_node) StdoutLine: {'line': b'[100%] Built target dnn_node-gtest\n'}
+[134.179702] (dnn_node) CommandEnded: {'returncode': 0}
+[134.194007] (dnn_node) JobProgress: {'identifier': 'dnn_node', 'progress': 'install'}
+[134.212347] (-) TimerEvent: {}
+[134.257177] (dnn_node) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node'], 'cwd': '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('CONDA_PROMPT_MODIFIER', '(rdkx5_yolo)'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.127.100 53866 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('CONDA_SHLVL', '2'), ('OLDPWD', '/home/sunrise/work_space_yolo/test_scripts'), ('TERM_PROGRAM_VERSION', '1.98.2'), ('NVM_NODEJS_ORG_MIRROR', 'https://npmmirror.com/mirrors/node'), ('NVM_BIN', '/home/sunrise/.nvm/versions/node/v22.15.0/bin'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-814f2f64-2581-4df2-ae91-774ff413151b.sock'), ('NVM_INC', '/home/sunrise/.nvm/versions/node/v22.15.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/sunrise/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-arm64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/sunrise/.nvm'), ('TROS_DISTRO', 'humble'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sunrise'), ('_', '/home/sunrise/miniconda3/envs/rdkx5_yolo/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '24390'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('GAZEBO_MODEL_PATH', ':/home/sunrise/workspace_hqr/turtlebot3_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/tros/humble/bin:/opt/ros/humble/bin:/home/sunrise/miniconda3/envs/rdkx5_yolo/bin:/home/sunrise/miniconda3/condabin:/home/sunrise/.nvm/versions/node/v22.15.0/bin:/home/sunrise/.vscode-server/cli/servers/Stable-ddc367ed5c8936efe395cffeec279b04ffd7db78/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sunrise/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-arm64/bundled/scripts/noConfigScripts:/home/sunrise/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/sunrise/.vscode-server/extensions/ms-python.debugpy-2025.14.1-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-5923367cb0a06e98.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/sunrise/.vscode-server/data/User/workspaceStorage/f201e9698a5105dc9e713eb362712dca/ms-python.python/pythonrc.py'), ('CONDA_PREFIX_1', '/home/sunrise/miniconda3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3f1b53eafd.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/opt/tros/humble:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sunrise/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'rdkx5_yolo'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node'), ('TURTLEBOT3_MODEL', 'burger'), ('CONDA_EXE', '/home/sunrise/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.127.100 53866 192.168.127.10 22'), ('NVM_CD_FLAGS', ''), ('PYTHONPATH', '/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/sunrise/miniconda3/envs/rdkx5_yolo'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[134.312600] (-) TimerEvent: {}
+[134.388715] (dnn_node) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[134.409388] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/libdnn_node.so\n'}
+[134.412721] (-) TimerEvent: {}
+[134.457700] (dnn_node) StdoutLine: {'line': b'-- Set runtime path of "/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/libdnn_node.so" to ""\n'}
+[134.458900] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h\n'}
+[134.459570] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h\n'}
+[134.460189] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/image_proc.h\n'}
+[134.460784] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser/\n'}
+[134.461533] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection\n'}
+[134.463427] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo5_output_parser.h\n'}
+[134.464908] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/fcos_output_parser.h\n'}
+[134.465714] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo10_output_parser.h\n'}
+[134.466519] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_efficientdet_output_parser.h\n'}
+[134.467504] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_ssd_output_parser.h\n'}
+[134.468263] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolov5x_output_parser.h\n'}
+[134.468994] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/fasterrcnn_output_parser.h\n'}
+[134.470052] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/nms.h\n'}
+[134.471326] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo2_output_parser.h\n'}
+[134.472121] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo3_darknet_output_parser.h\n'}
+[134.472986] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//detection/ptq_yolo8_output_parser.h\n'}
+[134.473924] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//classification\n'}
+[134.474689] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//classification/ptq_classification_output_parser.h\n'}
+[134.475709] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//utils.h\n'}
+[134.476588] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation\n'}
+[134.477552] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation/ptq_yolo8_seg_output_parser.h\n'}
+[134.478387] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation/ptq_unet_output_parser.h\n'}
+[134.479636] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//segmentation/ptq_stdc_output_parser.h\n'}
+[134.480493] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/util/output_parser//perception_common.h\n'}
+[134.481488] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn/\n'}
+[134.482421] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//model_roi_infer_task.h\n'}
+[134.483545] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//model.h\n'}
+[134.484628] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//input_process.h\n'}
+[134.485403] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//data_structure.h\n'}
+[134.486293] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//task.h\n'}
+[134.487053] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//common.h\n'}
+[134.487831] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/easy_dnn//model_infer_task.h\n'}
+[134.488567] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/libdnn_node.so\n'}
+[134.489293] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/library_path.sh\n'}
+[134.490017] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/library_path.dsv\n'}
+[134.490753] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/ament_index/resource_index/package_run_dependencies/dnn_node\n'}
+[134.491556] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/ament_index/resource_index/parent_prefix_path/dnn_node\n'}
+[134.492315] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/ament_prefix_path.sh\n'}
+[134.493052] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/ament_prefix_path.dsv\n'}
+[134.493773] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/path.sh\n'}
+[134.494492] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/environment/path.dsv\n'}
+[134.495216] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.bash\n'}
+[134.495932] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.sh\n'}
+[134.496653] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.zsh\n'}
+[134.497375] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/local_setup.dsv\n'}
+[134.498224] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.dsv\n'}
+[134.498948] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/ament_index/resource_index/packages/dnn_node\n'}
+[134.499678] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeExport.cmake\n'}
+[134.500434] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeExport-noconfig.cmake\n'}
+[134.501148] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[134.501833] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[134.502424] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[134.503011] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeConfig.cmake\n'}
+[134.503596] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake/dnn_nodeConfig-version.cmake\n'}
+[134.504618] (dnn_node) StdoutLine: {'line': b'-- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.xml\n'}
+[134.506594] (dnn_node) StdoutLine: {'line': b'-- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/dnn_node/dnn_node-gtest\n'}
+[134.509476] (dnn_node) StdoutLine: {'line': b'-- Set runtime path of "/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/dnn_node/dnn_node-gtest" to ""\n'}
+[134.510574] (dnn_node) CommandEnded: {'returncode': 0}
+[134.513814] (-) TimerEvent: {}
+[134.614649] (-) TimerEvent: {}
+[134.716775] (-) TimerEvent: {}
+[134.758221] (dnn_node) JobEnded: {'identifier': 'dnn_node', 'rc': 0}
+[134.764483] (-) EventReactorShutdown: {}

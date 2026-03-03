@@ -1,0 +1,228 @@
+-- The C compiler identification is GNU 11.2.0
+-- The CXX compiler identification is GNU 11.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+-- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/sunrise/work_space_yolo/hobot_websocket/include;/home/sunrise/work_space_yolo/hobot_websocket/include/websocket;/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf;/home/sunrise/work_space_yolo/hobot_websocket/include/utils;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/sunrise/work_space_yolo/hobot_websocket/build/websocket
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+-- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/sunrise/work_space_yolo/hobot_websocket/include;/home/sunrise/work_space_yolo/hobot_websocket/include/websocket;/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf;/home/sunrise/work_space_yolo/hobot_websocket/include/utils;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/sunrise/work_space_yolo/hobot_websocket/build/websocket
+[ 28%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/websocket/websocket.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/protobuf/x3.pb.cc.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/server/uws_server.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/utils/threads/threadpool.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/main.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/utils/time_helper.cpp.o[0m
+[100%] [32m[1mLinking CXX executable websocket[0m
+[100%] Built target websocket
+-- Install configuration: ""
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/websocket
+-- Set runtime path of "/home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/websocket" to ""
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/nginx.conf.default
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi.conf.default
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi_params
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/nginx.conf
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/win-utf
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/uwsgi_params
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/scgi_params.default
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/mime.types
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/koi-utf
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi_params.default
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/uwsgi_params.default
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/scgi_params
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/mime.types.default
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/koi-win
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi.conf
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/styles
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/styles/normalize.css
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/index.html
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/ajaxTransport.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/videoskeleton.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/data_box.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/yuv-canvas.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/canvas.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/config.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/protobuf.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/require.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/jquery-1.9.0.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/h-canvas.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/demo-bundled.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/helper.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/addGeometry-bk.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/addGeometry.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/PCDLoade-bk.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/three.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/TransformControls.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/MTLLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/dat.gui.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/FBXLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/OrbitControls.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/head.fbx
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/inflate.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/PCDLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/shader
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/shader/basic.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/shader/index.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/OBJLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/h-canvas-bk.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/three.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/keyevent.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/util.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/yuvcanvas.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/.DS_Store
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/reconnecting-websocket.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/protos
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/protos/x3.proto
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/checked.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/logo.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/menu.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/danger.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/noselect.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/close.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/disabled.png
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/data
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/data/data.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/main.css
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/index.html
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/main.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/render.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/ajaxTransport.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/videoskeleton.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/data_box.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/yuv-canvas.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/canvas.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/config.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/protobuf.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/require.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/opencv.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/jquery-1.9.0.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/h-canvas.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/demo-bundled.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/helper.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/addGeometry-bk.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/addGeometry.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/PCDLoade-bk.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/three.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/TransformControls.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/MTLLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/dat.gui.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/FBXLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/OrbitControls.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/head.fbx
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/inflate.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/PCDLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/shader
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/shader/basic.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/shader/index.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/OBJLoader.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/h-canvas-bk.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/main.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/three.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/keyevent.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/util.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/yuvcanvas.min.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/reconnecting-websocket.js
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/protos
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/protos/x3.proto
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/logs
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/logs/README.md
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/logs/README_cn.md
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/libuWS.so
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/sbin/nginx
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket//launch
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket//launch/websocket.launch.py
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket//launch/websocket_service.launch.py
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/ament_index/resource_index/package_run_dependencies/websocket
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/ament_index/resource_index/parent_prefix_path/websocket
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/ament_prefix_path.sh
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/ament_prefix_path.dsv
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/path.sh
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/path.dsv
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.bash
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.sh
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.zsh
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.dsv
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/package.dsv
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/ament_index/resource_index/packages/websocket
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/cmake/websocketConfig.cmake
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/cmake/websocketConfig-version.cmake
+-- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/package.xml

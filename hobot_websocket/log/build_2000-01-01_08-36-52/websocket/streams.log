@@ -1,0 +1,771 @@
+[0.054s] Invoking command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /home/sunrise/work_space_yolo/hobot_websocket -DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_websocket/install
+[0.362s] -- The C compiler identification is GNU 11.2.0
+[0.668s] -- The CXX compiler identification is GNU 11.2.0
+[0.700s] -- Detecting C compiler ABI info
+[1.056s] -- Detecting C compiler ABI info - done
+[1.105s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.105s] -- Detecting C compile features
+[1.107s] -- Detecting C compile features - done
+[1.123s] -- Detecting CXX compiler ABI info
+[1.536s] -- Detecting CXX compiler ABI info - done
+[1.585s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.586s] -- Detecting CXX compile features
+[1.588s] -- Detecting CXX compile features - done
+[1.598s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.531s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.070s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[3.253s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.277s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.318s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.382s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.466s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.688s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.700s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.124s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.263s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.454s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.492s] -- Looking for pthread.h
+[4.886s] -- Looking for pthread.h - found
+[4.888s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.282s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.288s] -- Found Threads: TRUE  
+[5.590s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[5.764s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[5.865s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[5.970s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[6.472s] -- Added test 'copyright' to check source files copyright and LICENSE
+[6.623s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.627s] -- Configured cppcheck include dirs: /home/sunrise/work_space_yolo/hobot_websocket/include;/home/sunrise/work_space_yolo/hobot_websocket/include/websocket;/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf;/home/sunrise/work_space_yolo/hobot_websocket/include/utils;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include
+[6.628s] -- Configured cppcheck exclude dirs and/or files: 
+[6.780s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[6.780s] -- Configured cpplint exclude dirs and/or files: 
+[6.801s] -- Added test 'flake8' to check Python code syntax and style conventions
+[6.853s] -- Added test 'lint_cmake' to check CMake code style
+[6.874s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[7.026s] -- Added test 'uncrustify' to check C / C++ code style
+[7.027s] -- Configured uncrustify additional arguments: 
+[7.047s] -- Added test 'xmllint' to check XML markup files
+[7.054s] -- Configuring done
+[7.121s] -- Generating done
+[7.147s] -- Build files have been written to: /home/sunrise/work_space_yolo/hobot_websocket/build/websocket
+[7.215s] Invoked command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /home/sunrise/work_space_yolo/hobot_websocket -DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_websocket/install
+[7.228s] Invoking command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_websocket/build/websocket -- -j8 -l8
+[7.345s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.182s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[8.323s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.338s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.370s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.425s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.494s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.686s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[8.687s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[9.156s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.433s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[9.600s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[9.697s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[9.771s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[10.188s] -- Added test 'copyright' to check source files copyright and LICENSE
+[10.354s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[10.358s] -- Configured cppcheck include dirs: /home/sunrise/work_space_yolo/hobot_websocket/include;/home/sunrise/work_space_yolo/hobot_websocket/include/websocket;/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf;/home/sunrise/work_space_yolo/hobot_websocket/include/utils;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include;/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include
+[10.358s] -- Configured cppcheck exclude dirs and/or files: 
+[10.525s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[10.526s] -- Configured cpplint exclude dirs and/or files: 
+[10.547s] -- Added test 'flake8' to check Python code syntax and style conventions
+[10.590s] -- Added test 'lint_cmake' to check CMake code style
+[10.612s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[10.779s] -- Added test 'uncrustify' to check C / C++ code style
+[10.780s] -- Configured uncrustify additional arguments: 
+[10.802s] -- Added test 'xmllint' to check XML markup files
+[10.805s] -- Configuring done
+[10.870s] -- Generating done
+[10.896s] -- Build files have been written to: /home/sunrise/work_space_yolo/hobot_websocket/build/websocket
+[11.060s] gmake[2]: Warning: File '../../src/main.cpp' has modification time 3485 s in the future
+[11.100s] [ 28%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/websocket/websocket.cpp.o[0m
+[11.105s] [ 57%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/protobuf/x3.pb.cc.o[0m
+[11.111s] [ 57%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/server/uws_server.cpp.o[0m
+[11.116s] [ 71%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/utils/threads/threadpool.cpp.o[0m
+[11.122s] [ 28%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/main.cpp.o[0m
+[11.128s] [ 85%] [32mBuilding CXX object CMakeFiles/websocket.dir/src/utils/time_helper.cpp.o[0m
+[15.792s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Backend.h:14[m[K,
+[15.793s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:69[m[K,
+[15.794s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocketProtocol.h:5[m[K,
+[15.795s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocket.h:4[m[K,
+[15.796s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:4[m[K,
+[15.796s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[15.797s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[15.798s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[15.800s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:15[m[K:
+[15.801s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Epoll.h:[m[K In constructor ‘[01m[KuS::Loop::Loop(bool)[m[K’:
+[15.802s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Epoll.h:48:15:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KdefaultLoop[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[15.802s]    48 |     Loop([01;35m[Kbool defaultLoop[m[K) {
+[15.803s]       |          [01;35m[K~~~~~^~~~~~~~~~~[m[K
+[16.208s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocketProtocol.h:5[m[K,
+[16.209s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocket.h:4[m[K,
+[16.210s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:4[m[K,
+[16.210s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[16.211s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[16.212s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[16.213s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:15[m[K:
+[16.213s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:[m[K In static member function ‘[01m[Kstatic int uS::TLS::Context::passwordCallback(char*, int, int, void*)[m[K’:
+[16.214s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:164:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krwflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[16.215s]   164 |     static int passwordCallback(char *buf, int size, [01;35m[Kint rwflag[m[K, void *u)
+[16.216s]       |                                                      [01;35m[K~~~~^~~~~~[m[K
+[16.672s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:5[m[K,
+[16.673s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[16.676s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[16.677s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[16.678s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:15[m[K:
+[16.679s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::write(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::NoopTransformer::estimate(const char*, size_t)[m[K’:
+[16.680s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:175:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[16.681s]   175 |             static size_t estimate([01;35m[Kconst char *data[m[K, size_t length) {
+[16.682s]       |                                    [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[16.683s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::write(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::NoopTransformer::transform(const char*, char*, size_t, int)[m[K’:
+[16.683s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:179:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtransformData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[16.684s]   179 |             static size_t transform(const char *src, char *dst, size_t length, [01;35m[Kint transformData[m[K) {
+[16.685s]       |                                                                                [01;35m[K~~~~^~~~~~~~~~~~~[m[K
+[16.686s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::end(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::HttpTransformer::estimate(const char*, size_t)[m[K’:
+[16.687s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:201:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[16.688s]   201 |             static size_t estimate([01;35m[Kconst char *data[m[K, size_t length) {
+[16.688s]       |                                    [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[18.258s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_field.h:60[m[K,
+[18.259s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/implicit_weak_message.h:39[m[K,
+[18.260s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/generated_message_util.h:54[m[K,
+[18.262s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:26[m[K,
+[18.263s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/protobuf/x3.pb.cc:4[m[K:
+[18.265s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::FloatArray][m[K’:
+[18.266s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::FloatArray>::TypeHandler; typename TypeHandler::Type = x3::FloatArray][m[K’
+[18.267s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::FloatArray][m[K’
+[18.268s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:6120:22:[m[K   required from here
+[18.269s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.270s]   752 |   static inline GenericType* NewFromPrototype([01;35m[Kconst GenericType* prototype[m[K,
+[18.270s]       |                                               [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[18.271s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Point][m[K’:
+[18.272s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Point>::TypeHandler; typename TypeHandler::Type = x3::Point][m[K’
+[18.273s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Point][m[K’
+[18.274s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:6278:22:[m[K   required from here
+[18.274s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.275s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Image][m[K’:
+[18.276s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Image>::TypeHandler; typename TypeHandler::Type = x3::Image][m[K’
+[18.277s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Image][m[K’
+[18.277s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7330:20:[m[K   required from here
+[18.278s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.279s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Target][m[K’:
+[18.280s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Target>::TypeHandler; typename TypeHandler::Type = x3::Target][m[K’
+[18.281s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Target][m[K’
+[18.281s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7370:27:[m[K   required from here
+[18.282s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.283s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Box][m[K’:
+[18.284s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Box>::TypeHandler; typename TypeHandler::Type = x3::Box][m[K’
+[18.284s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Box][m[K’
+[18.285s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7410:21:[m[K   required from here
+[18.286s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.286s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Attributes][m[K’:
+[18.287s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Attributes>::TypeHandler; typename TypeHandler::Type = x3::Attributes][m[K’
+[18.288s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Attributes][m[K’
+[18.289s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7450:26:[m[K   required from here
+[18.290s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.290s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Points][m[K’:
+[18.291s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Points>::TypeHandler; typename TypeHandler::Type = x3::Points][m[K’
+[18.292s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Points][m[K’
+[18.293s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7490:22:[m[K   required from here
+[18.293s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.294s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::FloatMatrix][m[K’:
+[18.295s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::FloatMatrix>::TypeHandler; typename TypeHandler::Type = x3::FloatMatrix][m[K’
+[18.296s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::FloatMatrix][m[K’
+[18.297s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7570:29:[m[K   required from here
+[18.297s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.298s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::CharArray][m[K’:
+[18.299s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::CharArray>::TypeHandler; typename TypeHandler::Type = x3::CharArray][m[K’
+[18.300s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::CharArray][m[K’
+[18.301s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7610:27:[m[K   required from here
+[18.302s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.302s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Capture][m[K’:
+[18.303s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Capture>::TypeHandler; typename TypeHandler::Type = x3::Capture][m[K’
+[18.304s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Capture][m[K’
+[18.305s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8172:24:[m[K   required from here
+[18.306s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.306s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::DBResult][m[K’:
+[18.307s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::DBResult>::TypeHandler; typename TypeHandler::Type = x3::DBResult][m[K’
+[18.308s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::DBResult][m[K’
+[18.309s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8212:26:[m[K   required from here
+[18.309s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.310s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::CaptureTarget][m[K’:
+[18.311s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::CaptureTarget>::TypeHandler; typename TypeHandler::Type = x3::CaptureTarget][m[K’
+[18.312s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::CaptureTarget][m[K’
+[18.313s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8256:23:[m[K   required from here
+[18.313s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.314s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Threshold][m[K’:
+[18.315s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Threshold>::TypeHandler; typename TypeHandler::Type = x3::Threshold][m[K’
+[18.315s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Threshold][m[K’
+[18.316s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9086:25:[m[K   required from here
+[18.317s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.318s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Mode][m[K’:
+[18.318s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Mode>::TypeHandler; typename TypeHandler::Type = x3::Mode][m[K’
+[18.319s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Mode][m[K’
+[18.320s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9126:20:[m[K   required from here
+[18.321s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.322s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Config][m[K’:
+[18.322s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Config>::TypeHandler; typename TypeHandler::Type = x3::Config][m[K’
+[18.323s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Config][m[K’
+[18.324s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9926:22:[m[K   required from here
+[18.325s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.325s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Version][m[K’:
+[18.326s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Version>::TypeHandler; typename TypeHandler::Type = x3::Version][m[K’
+[18.327s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Version][m[K’
+[18.328s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9966:23:[m[K   required from here
+[18.329s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.329s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Capability][m[K’:
+[18.330s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Capability>::TypeHandler; typename TypeHandler::Type = x3::Capability][m[K’
+[18.331s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Capability][m[K’
+[18.332s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:10006:26:[m[K   required from here
+[18.333s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.548s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:[m[K In constructor ‘[01m[Kwebsocket::UwsServer::UwsServer(const string&)[m[K’:
+[28.550s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:40:41:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kconfig_file[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.550s]    40 | UwsServer::UwsServer([01;35m[Kconst std::string &config_file[m[K) : connetion_(nullptr),
+[28.551s]       |                      [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[28.557s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:[m[K In lambda function:
+[28.558s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:49:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.558s]    49 |       [this, port](uWS::WebSocket<uWS::SERVER> *ws, [01;35m[KuWS::HttpRequest req[m[K) {
+[28.559s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~^~~[m[K
+[28.573s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[28.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[28.574s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[28.575s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[28.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[28.576s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[28.577s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[28.578s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[28.579s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[28.580s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[28.581s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[28.582s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:22[m[K:
+[28.582s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:[m[K In lambda function:
+[28.583s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:57:50:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[28.584s]    57 |     RCLCPP_INFO(rclcpp::get_logger("websocket"), [01;35m[K"UwsServer onMessage length: %d"[m[K, [32m[Klength[m[K);
+[28.584s]       |                                                  [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~[m[K
+[28.585s]       |                                                                                    [32m[K|[m[K
+[28.585s]       |                                                                                    [32m[Ksize_t {aka long unsigned int}[m[K
+[28.586s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:57:80:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[28.586s]    57 |     RCLCPP_INFO(rclcpp::get_logger("websocket"), "UwsServer onMessage length: [01;36m[K%d[m[K", length);
+[28.587s]       |                                                                               [01;36m[K~^[m[K
+[28.588s]       |                                                                                [01;36m[K|[m[K
+[28.588s]       |                                                                                [01;36m[Kint[m[K
+[28.589s]       |                                                                               [32m[K%ld[m[K
+[28.590s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:55:63:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kws[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.590s]    55 |   hub.onMessage([this, cb_onmsg]([01;35m[KuWS::WebSocket<uWS::SERVER> *ws[m[K, char *message,
+[28.591s]       |                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[28.596s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:[m[K In lambda function:
+[28.597s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:68:65:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kws[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.597s]    68 |   hub.onDisconnection([this, port]([01;35m[KuWS::WebSocket<uWS::SERVER> *ws[m[K, int code,
+[28.598s]       |                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[28.599s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:68:73:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.599s]    68 |   hub.onDisconnection([this, port](uWS::WebSocket<uWS::SERVER> *ws, [01;35m[Kint code[m[K,
+[28.600s]       |                                                                     [01;35m[K~~~~^~~~[m[K
+[28.601s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:69:36:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmessage[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.601s]    69 |                              [01;35m[Kchar *message[m[K, size_t length) {
+[28.602s]       |                              [01;35m[K~~~~~~^~~~~~~[m[K
+[28.602s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:69:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Klength[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.603s]    69 |                              char *message, [01;35m[Ksize_t length[m[K) {
+[28.604s]       |                                             [01;35m[K~~~~~~~^~~~~~[m[K
+[28.622s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[28.623s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[28.623s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[28.624s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[28.625s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[28.625s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[28.626s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[28.626s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[28.627s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[28.627s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[28.628s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[28.629s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:22[m[K:
+[28.629s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:[m[K In member function ‘[01m[Kint websocket::UwsServer::Send(const string&)[m[K’:
+[28.630s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:85:51:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[28.630s]    85 |     RCLCPP_DEBUG(rclcpp::get_logger("websocket"), [01;35m[K"UwsServer send protocol size = %d"[m[K, [32m[Kprotocol.size()[m[K);
+[28.631s]       |                                                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~[m[K
+[28.632s]       |                                                                                                     [32m[K|[m[K
+[28.632s]       |                                                                                                     [32m[Kstd::__cxx11::basic_string<char>::size_type {aka long unsigned int}[m[K
+[28.633s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/server/uws_server.cpp:85:84:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[28.633s]    85 |     RCLCPP_DEBUG(rclcpp::get_logger("websocket"), "UwsServer send protocol size = [01;36m[K%d[m[K", protocol.size());
+[28.634s]       |                                                                                   [01;36m[K~^[m[K
+[28.635s]       |                                                                                    [01;36m[K|[m[K
+[28.635s]       |                                                                                    [01;36m[Kint[m[K
+[28.636s]       |                                                                                   [32m[K%ld[m[K
+[29.590s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Backend.h:14[m[K,
+[29.592s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:69[m[K,
+[29.593s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocketProtocol.h:5[m[K,
+[29.593s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocket.h:4[m[K,
+[29.594s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:4[m[K,
+[29.595s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[29.595s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[29.596s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[29.597s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:31[m[K,
+[29.598s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/main.cpp:16[m[K:
+[29.598s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Epoll.h:[m[K In constructor ‘[01m[KuS::Loop::Loop(bool)[m[K’:
+[29.599s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Epoll.h:48:15:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KdefaultLoop[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.600s]    48 |     Loop([01;35m[Kbool defaultLoop[m[K) {
+[29.600s]       |          [01;35m[K~~~~~^~~~~~~~~~~[m[K
+[29.974s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocketProtocol.h:5[m[K,
+[29.975s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocket.h:4[m[K,
+[29.976s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:4[m[K,
+[29.977s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[29.977s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[29.978s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[29.979s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:31[m[K,
+[29.980s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/main.cpp:16[m[K:
+[29.980s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:[m[K In static member function ‘[01m[Kstatic int uS::TLS::Context::passwordCallback(char*, int, int, void*)[m[K’:
+[29.981s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:164:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krwflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.982s]   164 | tic int passwordCallback(char *buf, int size, [01;35m[Kint rwflag[m[K, void *u)
+[29.983s]       |                                               [01;35m[K~~~~^~~~~~[m[K
+[29.983s] 
+[30.085s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:5[m[K,
+[30.086s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[30.087s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[30.088s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[30.089s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:31[m[K,
+[30.089s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/main.cpp:16[m[K:
+[30.090s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::write(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::NoopTransformer::estimate(const char*, size_t)[m[K’:
+[30.091s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:175:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[30.092s]   175 |             static size_t estimate([01;35m[Kconst char *data[m[K, size_t length) {
+[30.092s]       |                                    [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[30.093s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::write(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::NoopTransformer::transform(const char*, char*, size_t, int)[m[K’:
+[30.094s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:179:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtransformData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[30.095s]   179 | rm(const char *src, char *dst, size_t length, [01;35m[Kint transformData[m[K) {
+[30.096s]       |                                               [01;35m[K~~~~^~~~~~~~~~~~~[m[K
+[30.097s] 
+[30.097s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::end(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::HttpTransformer::estimate(const char*, size_t)[m[K’:
+[30.098s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:201:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[30.099s]   201 |             static size_t estimate([01;35m[Kconst char *data[m[K, size_t length) {
+[30.100s]       |                                    [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[33.465s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_field.h:60[m[K,
+[33.466s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/implicit_weak_message.h:39[m[K,
+[33.467s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/generated_message_util.h:54[m[K,
+[33.469s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:26[m[K,
+[33.470s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:26[m[K,
+[33.471s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/main.cpp:16[m[K:
+[33.472s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::FloatArray][m[K’:
+[33.473s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::FloatArray>::TypeHandler; typename TypeHandler::Type = x3::FloatArray][m[K’
+[33.473s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::FloatArray][m[K’
+[33.474s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:6120:22:[m[K   required from here
+[33.474s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.475s]   752 | e GenericType* NewFromPrototype([01;35m[Kconst GenericType* prototype[m[K,
+[33.475s]       |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[33.476s] 
+[33.476s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Point][m[K’:
+[33.477s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Point>::TypeHandler; typename TypeHandler::Type = x3::Point][m[K’
+[33.478s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Point][m[K’
+[33.478s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:6278:22:[m[K   required from here
+[33.479s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.479s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Image][m[K’:
+[33.480s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Image>::TypeHandler; typename TypeHandler::Type = x3::Image][m[K’
+[33.480s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Image][m[K’
+[33.481s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7330:20:[m[K   required from here
+[33.481s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.482s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Target][m[K’:
+[33.483s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Target>::TypeHandler; typename TypeHandler::Type = x3::Target][m[K’
+[33.483s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Target][m[K’
+[33.484s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7370:27:[m[K   required from here
+[33.484s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.485s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Box][m[K’:
+[33.485s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Box>::TypeHandler; typename TypeHandler::Type = x3::Box][m[K’
+[33.486s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Box][m[K’
+[33.486s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7410:21:[m[K   required from here
+[33.487s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.488s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Attributes][m[K’:
+[33.488s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Attributes>::TypeHandler; typename TypeHandler::Type = x3::Attributes][m[K’
+[33.489s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Attributes][m[K’
+[33.489s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7450:26:[m[K   required from here
+[33.490s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.490s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Points][m[K’:
+[33.491s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Points>::TypeHandler; typename TypeHandler::Type = x3::Points][m[K’
+[33.492s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Points][m[K’
+[33.492s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7490:22:[m[K   required from here
+[33.493s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.493s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::FloatMatrix][m[K’:
+[33.494s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::FloatMatrix>::TypeHandler; typename TypeHandler::Type = x3::FloatMatrix][m[K’
+[33.495s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::FloatMatrix][m[K’
+[33.495s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7570:29:[m[K   required from here
+[33.496s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.496s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::CharArray][m[K’:
+[33.497s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::CharArray>::TypeHandler; typename TypeHandler::Type = x3::CharArray][m[K’
+[33.498s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::CharArray][m[K’
+[33.498s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7610:27:[m[K   required from here
+[33.499s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.500s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Capture][m[K’:
+[33.500s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Capture>::TypeHandler; typename TypeHandler::Type = x3::Capture][m[K’
+[33.501s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Capture][m[K’
+[33.501s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8172:24:[m[K   required from here
+[33.502s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.503s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::DBResult][m[K’:
+[33.503s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::DBResult>::TypeHandler; typename TypeHandler::Type = x3::DBResult][m[K’
+[33.504s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::DBResult][m[K’
+[33.504s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8212:26:[m[K   required from here
+[33.505s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.506s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::CaptureTarget][m[K’:
+[33.506s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::CaptureTarget>::TypeHandler; typename TypeHandler::Type = x3::CaptureTarget][m[K’
+[33.507s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::CaptureTarget][m[K’
+[33.507s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8256:23:[m[K   required from here
+[33.508s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.508s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Threshold][m[K’:
+[33.509s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Threshold>::TypeHandler; typename TypeHandler::Type = x3::Threshold][m[K’
+[33.510s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Threshold][m[K’
+[33.510s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9086:25:[m[K   required from here
+[33.511s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.511s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Mode][m[K’:
+[33.512s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Mode>::TypeHandler; typename TypeHandler::Type = x3::Mode][m[K’
+[33.512s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Mode][m[K’
+[33.513s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9126:20:[m[K   required from here
+[33.514s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.514s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Config][m[K’:
+[33.515s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Config>::TypeHandler; typename TypeHandler::Type = x3::Config][m[K’
+[33.515s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Config][m[K’
+[33.516s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9926:22:[m[K   required from here
+[33.517s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.517s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Version][m[K’:
+[33.518s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Version>::TypeHandler; typename TypeHandler::Type = x3::Version][m[K’
+[33.518s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Version][m[K’
+[33.519s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9966:23:[m[K   required from here
+[33.520s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[33.520s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Capability][m[K’:
+[33.521s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Capability>::TypeHandler; typename TypeHandler::Type = x3::Capability][m[K’
+[33.522s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Capability][m[K’
+[33.522s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:10006:26:[m[K   required from here
+[33.523s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[34.796s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Backend.h:14[m[K,
+[34.797s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:69[m[K,
+[34.797s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocketProtocol.h:5[m[K,
+[34.798s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocket.h:4[m[K,
+[34.798s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:4[m[K,
+[34.799s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[34.800s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[34.800s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[34.801s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:31[m[K,
+[34.801s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:19[m[K:
+[34.802s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Epoll.h:[m[K In constructor ‘[01m[KuS::Loop::Loop(bool)[m[K’:
+[34.802s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Epoll.h:48:15:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KdefaultLoop[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[34.803s]    48 |     Loop([01;35m[Kbool defaultLoop[m[K) {
+[34.803s]       |          [01;35m[K~~~~~^~~~~~~~~~~[m[K
+[35.202s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocketProtocol.h:5[m[K,
+[35.203s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/WebSocket.h:4[m[K,
+[35.204s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:4[m[K,
+[35.204s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[35.205s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[35.205s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[35.206s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:31[m[K,
+[35.206s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:19[m[K:
+[35.207s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:[m[K In static member function ‘[01m[Kstatic int uS::TLS::Context::passwordCallback(char*, int, int, void*)[m[K’:
+[35.208s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Networking.h:164:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krwflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.208s]   164 |     static int passwordCallback(char *buf, int size, [01;35m[Kint rwflag[m[K, void *u)
+[35.209s]       |                                                      [01;35m[K~~~~^~~~~~[m[K
+[35.270s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Group.h:5[m[K,
+[35.271s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/Hub.h:4[m[K,
+[35.271s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/uWS.h:4[m[K,
+[35.272s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/server/uws_server.h:20[m[K,
+[35.273s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:31[m[K,
+[35.273s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:19[m[K:
+[35.274s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::write(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::NoopTransformer::estimate(const char*, size_t)[m[K’:
+[35.274s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:175:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.275s]   175 |             static size_t estimate([01;35m[Kconst char *data[m[K, size_t length) {
+[35.275s]       |                                    [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[35.276s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::write(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::NoopTransformer::transform(const char*, char*, size_t, int)[m[K’:
+[35.276s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:179:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtransformData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.277s]   179 |             static size_t transform(const char *src, char *dst, size_t length, [01;35m[Kint transformData[m[K) {
+[35.277s]       |                                                                                [01;35m[K~~~~^~~~~~~~~~~~~[m[K
+[35.278s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:[m[K In static member function ‘[01m[Kstatic size_t uWS::HttpResponse::end(const char*, size_t, void (*)(void*, void*, bool, void*), void*)::HttpTransformer::estimate(const char*, size_t)[m[K’:
+[35.278s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/uWebSockets/include/uWS/HTTPSocket.h:201:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.279s]   201 |             static size_t estimate([01;35m[Kconst char *data[m[K, size_t length) {
+[35.279s]       |                                    [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[37.167s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[37.167s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[37.168s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[37.169s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[37.170s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[37.170s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[37.171s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[37.171s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[37.172s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[37.172s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[37.172s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[37.173s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:27[m[K,
+[37.173s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:19[m[K:
+[37.174s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:[m[K In member function ‘[01m[Kvoid websocket::Websocket::MessageProcess()[m[K’:
+[37.174s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:751:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::priority_queue<std::shared_ptr<ai_msgs::msg::PerceptionTargets_<std::allocator<void> > >, std::vector<std::shared_ptr<ai_msgs::msg::PerceptionTargets_<std::allocator<void> > > >, websocket::compare_msg>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[37.175s]   751 |                   [01;35m[K"web socket has cache smart message num > 20, size %d"[m[K,
+[37.175s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[37.176s]   752 |                   [32m[Kx3_smart_msg_.size()[m[K);
+[37.176s]       |                   [32m[K~~~~~~~~~~~~~~~~~~~~[m[K
+[37.177s]       |                                     [32m[K|[m[K
+[37.177s]       |                                     [32m[Kstd::priority_queue<std::shared_ptr<ai_msgs::msg::PerceptionTargets_<std::allocator<void> > >, std::vector<std::shared_ptr<ai_msgs::msg::PerceptionTargets_<std::allocator<void> > > >, websocket::compare_msg>::size_type {aka long unsigned int}[m[K
+[37.178s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:751:71:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[37.179s]   751 |                   "web socket has cache smart message num > 20, size [01;36m[K%d[m[K",
+[37.179s]       |                                                                      [01;36m[K~^[m[K
+[37.180s]       |                                                                       [01;36m[K|[m[K
+[37.180s]       |                                                                       [01;36m[Kint[m[K
+[37.181s]       |                                                                      [32m[K%ld[m[K
+[37.181s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[37.182s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[37.182s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[37.183s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[37.183s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[37.184s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[37.184s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[37.185s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[37.185s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[37.186s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[37.186s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[37.187s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:27[m[K,
+[37.187s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:19[m[K:
+[37.188s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:756:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::priority_queue<std::shared_ptr<sensor_msgs::msg::CompressedImage_<std::allocator<void> > >, std::vector<std::shared_ptr<sensor_msgs::msg::CompressedImage_<std::allocator<void> > > >, websocket::compare_frame>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[37.188s]   756 |                   [01;35m[K"web socket has cache image num > 20, size %d"[m[K,
+[37.189s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[37.189s]   757 |                   [32m[Kx3_frames_.size()[m[K);
+[37.190s]       |                   [32m[K~~~~~~~~~~~~~~~~~[m[K
+[37.190s]       |                                  [32m[K|[m[K
+[37.191s]       |                                  [32m[Kstd::priority_queue<std::shared_ptr<sensor_msgs::msg::CompressedImage_<std::allocator<void> > >, std::vector<std::shared_ptr<sensor_msgs::msg::CompressedImage_<std::allocator<void> > > >, websocket::compare_frame>::size_type {aka long unsigned int}[m[K
+[37.191s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:756:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[37.192s]   756 |                   "web socket has cache image num > 20, size [01;36m[K%d[m[K",
+[37.192s]       |                                                              [01;36m[K~^[m[K
+[37.193s]       |                                                               [01;36m[K|[m[K
+[37.193s]       |                                                               [01;36m[Kint[m[K
+[37.194s]       |                                                              [32m[K%ld[m[K
+[39.466s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_field.h:60[m[K,
+[39.467s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/implicit_weak_message.h:39[m[K,
+[39.469s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/generated_message_util.h:54[m[K,
+[39.470s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:26[m[K,
+[39.471s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/websocket/websocket.h:26[m[K,
+[39.472s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_websocket/src/websocket/websocket.cpp:19[m[K:
+[39.473s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::FloatArray][m[K’:
+[39.473s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::FloatArray>::TypeHandler; typename TypeHandler::Type = x3::FloatArray][m[K’
+[39.474s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::FloatArray][m[K’
+[39.475s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:6120:22:[m[K   required from here
+[39.475s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.476s]   752 |   static inline GenericType* NewFromPrototype([01;35m[Kconst GenericType* prototype[m[K,
+[39.476s]       |                                               [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[39.477s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Point][m[K’:
+[39.477s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Point>::TypeHandler; typename TypeHandler::Type = x3::Point][m[K’
+[39.478s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Point][m[K’
+[39.478s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:6278:22:[m[K   required from here
+[39.479s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.479s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Image][m[K’:
+[39.480s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Image>::TypeHandler; typename TypeHandler::Type = x3::Image][m[K’
+[39.480s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Image][m[K’
+[39.481s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7330:20:[m[K   required from here
+[39.482s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.482s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Target][m[K’:
+[39.483s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Target>::TypeHandler; typename TypeHandler::Type = x3::Target][m[K’
+[39.483s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Target][m[K’
+[39.484s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7370:27:[m[K   required from here
+[39.485s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.485s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Box][m[K’:
+[39.486s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Box>::TypeHandler; typename TypeHandler::Type = x3::Box][m[K’
+[39.486s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Box][m[K’
+[39.487s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7410:21:[m[K   required from here
+[39.487s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.488s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Attributes][m[K’:
+[39.488s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Attributes>::TypeHandler; typename TypeHandler::Type = x3::Attributes][m[K’
+[39.489s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Attributes][m[K’
+[39.489s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7450:26:[m[K   required from here
+[39.490s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.491s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Points][m[K’:
+[39.492s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Points>::TypeHandler; typename TypeHandler::Type = x3::Points][m[K’
+[39.492s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Points][m[K’
+[39.493s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7490:22:[m[K   required from here
+[39.493s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.494s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::FloatMatrix][m[K’:
+[39.495s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::FloatMatrix>::TypeHandler; typename TypeHandler::Type = x3::FloatMatrix][m[K’
+[39.495s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::FloatMatrix][m[K’
+[39.496s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7570:29:[m[K   required from here
+[39.496s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.497s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::CharArray][m[K’:
+[39.497s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::CharArray>::TypeHandler; typename TypeHandler::Type = x3::CharArray][m[K’
+[39.498s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::CharArray][m[K’
+[39.498s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:7610:27:[m[K   required from here
+[39.499s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.499s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Capture][m[K’:
+[39.500s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Capture>::TypeHandler; typename TypeHandler::Type = x3::Capture][m[K’
+[39.501s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Capture][m[K’
+[39.501s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8172:24:[m[K   required from here
+[39.502s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.502s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::DBResult][m[K’:
+[39.503s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::DBResult>::TypeHandler; typename TypeHandler::Type = x3::DBResult][m[K’
+[39.503s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::DBResult][m[K’
+[39.504s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8212:26:[m[K   required from here
+[39.504s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.505s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::CaptureTarget][m[K’:
+[39.505s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::CaptureTarget>::TypeHandler; typename TypeHandler::Type = x3::CaptureTarget][m[K’
+[39.506s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::CaptureTarget][m[K’
+[39.506s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:8256:23:[m[K   required from here
+[39.507s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.507s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Threshold][m[K’:
+[39.508s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Threshold>::TypeHandler; typename TypeHandler::Type = x3::Threshold][m[K’
+[39.508s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Threshold][m[K’
+[39.509s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9086:25:[m[K   required from here
+[39.509s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.510s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Mode][m[K’:
+[39.510s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Mode>::TypeHandler; typename TypeHandler::Type = x3::Mode][m[K’
+[39.511s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Mode][m[K’
+[39.512s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9126:20:[m[K   required from here
+[39.512s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.513s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Config][m[K’:
+[39.513s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Config>::TypeHandler; typename TypeHandler::Type = x3::Config][m[K’
+[39.514s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Config][m[K’
+[39.515s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9926:22:[m[K   required from here
+[39.515s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.516s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Version][m[K’:
+[39.517s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Version>::TypeHandler; typename TypeHandler::Type = x3::Version][m[K’
+[39.517s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Version][m[K’
+[39.518s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:9966:23:[m[K   required from here
+[39.518s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[39.519s] /home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h: In instantiation of ‘[01m[Kstatic GenericType* google::protobuf::internal::GenericTypeHandler<Type>::NewFromPrototype(const GenericType*, google::protobuf::Arena*) [with GenericType = x3::Capability][m[K’:
+[39.520s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:216:38:[m[K   required from ‘[01m[Ktypename TypeHandler::Type* google::protobuf::internal::RepeatedPtrFieldBase::Add(const typename TypeHandler::Type*) [with TypeHandler = google::protobuf::RepeatedPtrField<x3::Capability>::TypeHandler; typename TypeHandler::Type = x3::Capability][m[K’
+[39.521s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:1248:48:[m[K   required from ‘[01m[KElement* google::protobuf::RepeatedPtrField<T>::Add() [with Element = x3::Capability][m[K’
+[39.521s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/include/protobuf/proto/x3.pb.h:10006:26:[m[K   required from here
+[39.522s] [01m[K/home/sunrise/work_space_yolo/hobot_websocket/third_party/aarch64/protobuf/include/google/protobuf/repeated_ptr_field.h:752:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprototype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[114.962s] [100%] [32m[1mLinking CXX executable websocket[0m
+[124.124s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[124.164s] [100%] Built target websocket
+[124.216s] Invoked command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_websocket/build/websocket -- -j8 -l8
+[124.264s] Invoking command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_websocket/build/websocket
+[124.297s] -- Install configuration: ""
+[124.298s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/websocket
+[124.392s] -- Set runtime path of "/home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/websocket" to ""
+[124.393s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf
+[124.393s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/nginx.conf.default
+[124.394s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi.conf.default
+[124.394s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi_params
+[124.395s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/nginx.conf
+[124.396s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/win-utf
+[124.396s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/uwsgi_params
+[124.397s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/scgi_params.default
+[124.397s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/mime.types
+[124.398s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/koi-utf
+[124.398s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi_params.default
+[124.399s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/uwsgi_params.default
+[124.400s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/scgi_params
+[124.400s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/mime.types.default
+[124.401s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/koi-win
+[124.401s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/conf/fastcgi.conf
+[124.402s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html
+[124.403s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/styles
+[124.403s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/styles/normalize.css
+[124.404s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/index.html
+[124.404s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils
+[124.405s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/ajaxTransport.js
+[124.405s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/videoskeleton.js
+[124.406s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/data_box.js
+[124.406s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/yuv-canvas.js
+[124.407s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/canvas.js
+[124.408s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/config.js
+[124.408s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/protobuf.js
+[124.409s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/require.js
+[124.409s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/jquery-1.9.0.js
+[124.410s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/h-canvas.js
+[124.411s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/demo-bundled.js
+[124.411s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/helper.js
+[124.412s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs
+[124.413s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/addGeometry-bk.js
+[124.413s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/addGeometry.js
+[124.414s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/PCDLoade-bk.js
+[124.414s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/three.min.js
+[124.418s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/TransformControls.js
+[124.419s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/MTLLoader.js
+[124.420s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/dat.gui.min.js
+[124.420s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/FBXLoader.js
+[124.421s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/OrbitControls.js
+[124.422s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/head.fbx
+[124.422s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/inflate.min.js
+[124.423s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/PCDLoader.js
+[124.424s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/shader
+[124.424s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/shader/basic.js
+[124.425s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/shader/index.js
+[124.425s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/threejs/OBJLoader.js
+[124.426s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/h-canvas-bk.js
+[124.426s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/three.js
+[124.433s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/keyevent.js
+[124.433s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/util.js
+[124.434s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/yuvcanvas.min.js
+[124.435s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/.DS_Store
+[124.435s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/utils/reconnecting-websocket.js
+[124.436s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/protos
+[124.436s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/protos/x3.proto
+[124.437s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets
+[124.437s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images
+[124.438s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/checked.png
+[124.439s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/logo.png
+[124.439s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/menu.png
+[124.440s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/danger.png
+[124.440s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/noselect.png
+[124.441s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/close.png
+[124.441s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/images/disabled.png
+[124.442s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/data
+[124.442s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/assets/data/data.js
+[124.521s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS
+[124.522s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/main.css
+[124.523s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/index.html
+[124.523s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/main.js
+[124.524s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/html/TogetheROS/render.js
+[124.525s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3
+[124.525s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils
+[124.526s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/ajaxTransport.js
+[124.526s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/videoskeleton.js
+[124.527s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/data_box.js
+[124.528s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/yuv-canvas.js
+[124.528s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/canvas.js
+[124.529s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/config.js
+[124.530s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/protobuf.js
+[124.530s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/require.js
+[124.531s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/opencv.js
+[124.607s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/jquery-1.9.0.js
+[124.609s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/h-canvas.js
+[124.610s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/demo-bundled.js
+[124.610s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/helper.js
+[124.611s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs
+[124.611s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/addGeometry-bk.js
+[124.612s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/addGeometry.js
+[124.612s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/PCDLoade-bk.js
+[124.613s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/three.min.js
+[124.617s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/TransformControls.js
+[124.617s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/MTLLoader.js
+[124.618s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/dat.gui.min.js
+[124.619s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/FBXLoader.js
+[124.620s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/OrbitControls.js
+[124.620s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/head.fbx
+[124.621s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/inflate.min.js
+[124.622s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/PCDLoader.js
+[124.623s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/shader
+[124.623s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/shader/basic.js
+[124.624s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/shader/index.js
+[124.624s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/threejs/OBJLoader.js
+[124.625s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/h-canvas-bk.js
+[124.625s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/main.js
+[124.626s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/three.js
+[124.632s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/keyevent.js
+[124.633s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/util.js
+[124.633s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/yuvcanvas.min.js
+[124.634s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/utils/reconnecting-websocket.js
+[124.635s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/protos
+[124.635s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/x3/protos/x3.proto
+[124.636s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/logs
+[124.636s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/logs/README.md
+[124.637s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/logs/README_cn.md
+[124.637s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/libuWS.so
+[124.639s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/lib/websocket/webservice/sbin/nginx
+[124.669s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket//launch
+[124.669s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket//launch/websocket.launch.py
+[124.670s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket//launch/websocket_service.launch.py
+[124.670s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/ament_index/resource_index/package_run_dependencies/websocket
+[124.671s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/ament_index/resource_index/parent_prefix_path/websocket
+[124.672s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/ament_prefix_path.sh
+[124.673s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/ament_prefix_path.dsv
+[124.673s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/path.sh
+[124.674s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/environment/path.dsv
+[124.675s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.bash
+[124.675s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.sh
+[124.676s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.zsh
+[124.676s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/local_setup.dsv
+[124.677s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/package.dsv
+[124.678s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/ament_index/resource_index/packages/websocket
+[124.678s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/cmake/websocketConfig.cmake
+[124.679s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/cmake/websocketConfig-version.cmake
+[124.680s] -- Installing: /home/sunrise/work_space_yolo/hobot_websocket/install/share/websocket/package.xml
+[124.689s] Invoked command in '/home/sunrise/work_space_yolo/hobot_websocket/build/websocket' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_websocket/build/websocket

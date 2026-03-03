@@ -1,0 +1,10 @@
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/uninstall.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/websocket_uninstall.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/websocket.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/test.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/edit_cache.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/rebuild_cache.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/list_install_components.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/install.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/install/local.dir
+/home/sunrise/work_space_yolo/hobot_websocket/build/websocket/CMakeFiles/install/strip.dir

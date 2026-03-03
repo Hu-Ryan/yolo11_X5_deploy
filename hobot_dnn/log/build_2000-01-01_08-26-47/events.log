@@ -1,0 +1,149 @@
+[0.000000] (-) TimerEvent: {}
+[0.001930] (-) JobUnselected: {'identifier': 'dnn_benchmark_example'}
+[0.002653] (-) JobUnselected: {'identifier': 'dnn_node_example'}
+[0.004077] (-) JobUnselected: {'identifier': 'dnn_node_sample'}
+[0.004343] (dnn_node) JobQueued: {'identifier': 'dnn_node', 'dependencies': OrderedDict()}
+[0.004574] (dnn_node) JobStarted: {'identifier': 'dnn_node'}
+[0.045026] (dnn_node) JobProgress: {'identifier': 'dnn_node', 'progress': 'cmake'}
+[0.047254] (dnn_node) Command: {'cmd': ['/usr/bin/cmake', '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node', '-DPLATFORM_X5=ON', '-DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node'], 'cwd': '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US.UTF-8'), ('USER', 'sunrise'), ('SSH_CLIENT', '192.168.127.100 61276 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/sunrise/.cursor-server/bin/linux-arm64/7d96c2a03bb088ad367615e9da1a3fe20fbbc6a0/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('BROWSER', '/home/sunrise/.cursor-server/bin/linux-arm64/7d96c2a03bb088ad367615e9da1a3fe20fbbc6a0/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/sunrise'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/sunrise/work_space_yolo/hobot_websocket'), ('TERM_PROGRAM_VERSION', '2.5.26'), ('NVM_NODEJS_ORG_MIRROR', 'https://npmmirror.com/mirrors/node'), ('NVM_BIN', '/home/sunrise/.nvm/versions/node/v22.15.0/bin'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-bec7c19b-be1e-4359-8c59-9412ef0c4c11.sock'), ('NVM_INC', '/home/sunrise/.nvm/versions/node/v22.15.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/sunrise/.cursor-server/bin/linux-arm64/7d96c2a03bb088ad367615e9da1a3fe20fbbc6a0/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/sunrise/.cursor-server/bin/linux-arm64/7d96c2a03bb088ad367615e9da1a3fe20fbbc6a0/node'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/sunrise/.nvm'), ('TROS_DISTRO', 'humble'), ('ROS_DISTRO', 'humble'), ('OVSX_REGISTRY_URL', 'https://open-vsx.org'), ('LOGNAME', 'sunrise'), ('_', '/home/sunrise/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '7'), ('GAZEBO_MODEL_PATH', ':/home/sunrise/workspace_hqr/turtlebot3_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models:/home/sunrise/workspace_hqr/turtlebot3_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/tros/humble/bin:/home/sunrise/.cursor-server/bin/linux-arm64/7d96c2a03bb088ad367615e9da1a3fe20fbbc6a0/bin/remote-cli:/home/sunrise/.local/bin:/opt/ros/humble/bin:/home/sunrise/miniconda3/bin:/home/sunrise/miniconda3/condabin:/home/sunrise/.nvm/versions/node/v22.15.0/bin:/usr/hobot/bin:/home/sunrise/.cursor-server/bin/linux-arm64/7d96c2a03bb088ad367615e9da1a3fe20fbbc6a0/bin/remote-cli:/home/sunrise/.local/bin:/usr/hobot/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4bf1a28c34.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/opt/tros/humble:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sunrise/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'base'), ('VSCODE_GIT_IPC_AUTH_TOKEN', '176457b320719e2da5f3c5f125a4ce20d596c48c3fba2178a0f762367a6f83ba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node'), ('TURTLEBOT3_MODEL', 'burger'), ('CONDA_EXE', '/home/sunrise/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.127.100 61276 192.168.127.10 22'), ('NVM_CD_FLAGS', ''), ('PYTHONPATH', '/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/sunrise/miniconda3'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[0.098772] (-) TimerEvent: {}
+[0.199650] (-) TimerEvent: {}
+[0.300590] (-) TimerEvent: {}
+[0.364619] (dnn_node) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[0.400804] (-) TimerEvent: {}
+[0.501746] (-) TimerEvent: {}
+[0.602729] (-) TimerEvent: {}
+[0.676727] (dnn_node) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[0.702933] (-) TimerEvent: {}
+[0.714892] (dnn_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.803225] (-) TimerEvent: {}
+[0.904448] (-) TimerEvent: {}
+[1.005432] (-) TimerEvent: {}
+[1.093145] (dnn_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.105609] (-) TimerEvent: {}
+[1.161286] (dnn_node) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.162327] (dnn_node) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.164283] (dnn_node) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.179108] (dnn_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.205843] (-) TimerEvent: {}
+[1.306791] (-) TimerEvent: {}
+[1.407707] (-) TimerEvent: {}
+[1.508659] (-) TimerEvent: {}
+[1.582886] (dnn_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.608873] (-) TimerEvent: {}
+[1.641159] (dnn_node) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.642667] (dnn_node) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.645703] (dnn_node) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.655681] (dnn_node) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.709085] (-) TimerEvent: {}
+[1.809998] (-) TimerEvent: {}
+[1.910892] (-) TimerEvent: {}
+[2.011846] (-) TimerEvent: {}
+[2.112762] (-) TimerEvent: {}
+[2.213691] (-) TimerEvent: {}
+[2.314638] (-) TimerEvent: {}
+[2.415531] (-) TimerEvent: {}
+[2.516438] (-) TimerEvent: {}
+[2.617341] (-) TimerEvent: {}
+[2.718224] (-) TimerEvent: {}
+[2.819179] (-) TimerEvent: {}
+[2.920136] (-) TimerEvent: {}
+[3.021028] (-) TimerEvent: {}
+[3.121927] (-) TimerEvent: {}
+[3.222826] (-) TimerEvent: {}
+[3.323745] (-) TimerEvent: {}
+[3.424644] (-) TimerEvent: {}
+[3.525536] (-) TimerEvent: {}
+[3.626444] (-) TimerEvent: {}
+[3.727340] (-) TimerEvent: {}
+[3.828218] (-) TimerEvent: {}
+[3.929090] (-) TimerEvent: {}
+[4.030025] (-) TimerEvent: {}
+[4.130857] (-) TimerEvent: {}
+[4.231709] (-) TimerEvent: {}
+[4.289134] (dnn_node) StdoutLine: {'line': b'-- Found Python3: /home/sunrise/miniconda3/bin/python3 (found version "3.10.16") found components: Interpreter \n'}
+[4.331927] (-) TimerEvent: {}
+[4.432849] (-) TimerEvent: {}
+[4.533723] (-) TimerEvent: {}
+[4.634557] (-) TimerEvent: {}
+[4.735414] (-) TimerEvent: {}
+[4.836289] (-) TimerEvent: {}
+[4.936784] (dnn_node) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[4.937637] (-) TimerEvent: {}
+[5.038386] (-) TimerEvent: {}
+[5.122346] (dnn_node) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[5.138509] (-) TimerEvent: {}
+[5.145652] (dnn_node) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[5.186319] (dnn_node) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[5.238754] (-) TimerEvent: {}
+[5.251172] (dnn_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.335496] (dnn_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.338841] (-) TimerEvent: {}
+[5.439581] (-) TimerEvent: {}
+[5.540442] (-) TimerEvent: {}
+[5.556048] (dnn_node) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[5.567024] (dnn_node) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[5.640647] (-) TimerEvent: {}
+[5.741512] (-) TimerEvent: {}
+[5.842400] (-) TimerEvent: {}
+[5.943406] (-) TimerEvent: {}
+[5.996997] (dnn_node) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[6.043579] (-) TimerEvent: {}
+[6.132592] (dnn_node) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[6.143704] (-) TimerEvent: {}
+[6.244477] (-) TimerEvent: {}
+[6.324347] (dnn_node) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[6.344642] (-) TimerEvent: {}
+[6.359172] (dnn_node) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[6.444891] (-) TimerEvent: {}
+[6.545858] (-) TimerEvent: {}
+[6.646831] (-) TimerEvent: {}
+[6.747746] (-) TimerEvent: {}
+[6.761648] (dnn_node) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[6.763521] (dnn_node) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[6.847981] (-) TimerEvent: {}
+[6.948907] (-) TimerEvent: {}
+[7.049881] (-) TimerEvent: {}
+[7.141606] (dnn_node) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[7.147612] (dnn_node) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[7.149989] (-) TimerEvent: {}
+[7.250760] (-) TimerEvent: {}
+[7.351669] (-) TimerEvent: {}
+[7.452665] (-) TimerEvent: {}
+[7.489564] (dnn_node) StdoutLine: {'line': b'-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") \n'}
+[7.490837] (dnn_node) StderrLine: {'line': b'\x1b[0mbuild platform X5\x1b[0m\n'}
+[7.491700] (dnn_node) StderrLine: {'line': b'\x1b[0mPREFIX_PATH is libdnn\x1b[0m\n'}
+[7.492348] (dnn_node) StderrLine: {'line': b'\x1b[0mSYS_ROOT is \x1b[0m\n'}
+[7.517893] (dnn_node) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[7.526797] (dnn_node) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[7.548109] (dnn_node) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[7.552830] (-) TimerEvent: {}
+[7.653768] (-) TimerEvent: {}
+[7.744385] (dnn_node) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[7.745573] (dnn_node) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>\n'}
+[7.746262] (dnn_node) StderrLine: {'line': b'    from catkin_pkg.package import parse_package_string\n'}
+[7.746866] (dnn_node) StderrLine: {'line': b'  File "/home/sunrise/.local/lib/python3.10/site-packages/catkin_pkg/package.py", line 44, in <module>\n'}
+[7.747426] (dnn_node) StderrLine: {'line': b'    from catkin_pkg.condition import evaluate_condition\n'}
+[7.747954] (dnn_node) StderrLine: {'line': b'  File "/home/sunrise/.local/lib/python3.10/site-packages/catkin_pkg/condition.py", line 17, in <module>\n'}
+[7.748470] (dnn_node) StderrLine: {'line': b'    import pyparsing as pp\n'}
+[7.748962] (dnn_node) StderrLine: {'line': b"ModuleNotFoundError: No module named 'pyparsing'\n"}
+[7.753925] (-) TimerEvent: {}
+[7.785117] (dnn_node) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[7.786013] (dnn_node) StderrLine: {'line': b'  execute_process(/home/sunrise/miniconda3/bin/python3\n'}
+[7.786726] (dnn_node) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[7.787281] (dnn_node) StderrLine: {'line': b'  /home/sunrise/work_space_yolo/hobot_dnn/dnn_node/package.xml\n'}
+[7.787770] (dnn_node) StderrLine: {'line': b'  /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node/ament_cmake_core/package.cmake)\n'}
+[7.788217] (dnn_node) StderrLine: {'line': b'  returned error code 1\n'}
+[7.788655] (dnn_node) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[7.789082] (dnn_node) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[7.789550] (dnn_node) StderrLine: {'line': b'  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[7.790034] (dnn_node) StderrLine: {'line': b'  CMakeLists.txt:343 (ament_lint_auto_find_test_dependencies)\n'}
+[7.790455] (dnn_node) StderrLine: {'line': b'\n'}
+[7.790867] (dnn_node) StderrLine: {'line': b'\x1b[0m\n'}
+[7.791280] (dnn_node) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[7.791726] (dnn_node) StdoutLine: {'line': b'See also "/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node/CMakeFiles/CMakeOutput.log".\n'}
+[7.854144] (-) TimerEvent: {}
+[7.862311] (dnn_node) CommandEnded: {'returncode': 1}
+[7.957213] (-) TimerEvent: {}
+[7.969489] (dnn_node) JobEnded: {'identifier': 'dnn_node', 'rc': 1}
+[7.982155] (-) EventReactorShutdown: {}

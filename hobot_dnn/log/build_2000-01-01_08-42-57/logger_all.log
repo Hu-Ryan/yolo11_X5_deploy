@@ -1,0 +1,184 @@
+[1.417s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/home/sunrise/miniconda3/envs/rdkx5_yolo/bin/colcon', 'build', '--packages-select', 'dnn_node', '--cmake-args', '-DPLATFORM_X5=ON'][0m
+[1.418s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['dnn_node'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DPLATFORM_X5=ON'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffa2e7bdc0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffa2e7b8e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffa2e7b8e0>>)[0m
+[1.738s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[1.739s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[1.739s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[1.739s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[1.740s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[1.740s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[1.740s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/sunrise/work_space_yolo/hobot_dnn'
+[1.741s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.742s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[1.742s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[1.743s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[1.743s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[1.743s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[1.744s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[1.744s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[1.744s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[1.975s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[1.975s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[1.976s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[1.976s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[1.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[1.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.978s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[1.979s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[1.979s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extensions ['ignore', 'ignore_ament_install']
+[1.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'ignore'
+[1.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'ignore_ament_install'
+[1.981s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extensions ['colcon_pkg']
+[1.981s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'colcon_pkg'
+[1.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extensions ['colcon_meta']
+[1.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'colcon_meta'
+[1.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extensions ['ros']
+[1.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'ros'
+[1.983s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extensions ['cmake', 'python']
+[1.983s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'cmake'
+[1.984s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'python'
+[1.984s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extensions ['python_setup_py']
+[1.984s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(config) by extension 'python_setup_py'
+[1.985s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extensions ['ignore', 'ignore_ament_install']
+[1.986s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extension 'ignore'
+[1.986s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extension 'ignore_ament_install'
+[1.986s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extensions ['colcon_pkg']
+[1.987s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extension 'colcon_pkg'
+[1.987s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extensions ['colcon_meta']
+[1.987s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extension 'colcon_meta'
+[1.988s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extensions ['ros']
+[1.988s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_benchmark_example) by extension 'ros'
+[2.007s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'dnn_benchmark_example' with type 'ros.ament_cmake' and name 'dnn_benchmark_example'[0m
+[2.008s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extensions ['ignore', 'ignore_ament_install']
+[2.009s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extension 'ignore'
+[2.009s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extension 'ignore_ament_install'
+[2.010s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extensions ['colcon_pkg']
+[2.010s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extension 'colcon_pkg'
+[2.011s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extensions ['colcon_meta']
+[2.011s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extension 'colcon_meta'
+[2.011s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extensions ['ros']
+[2.011s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node) by extension 'ros'
+[2.067s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'dnn_node' with type 'ros.ament_cmake' and name 'dnn_node'[0m
+[2.068s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extensions ['ignore', 'ignore_ament_install']
+[2.070s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extension 'ignore'
+[2.071s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extension 'ignore_ament_install'
+[2.071s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extensions ['colcon_pkg']
+[2.072s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extension 'colcon_pkg'
+[2.072s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extensions ['colcon_meta']
+[2.072s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extension 'colcon_meta'
+[2.073s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extensions ['ros']
+[2.073s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_example) by extension 'ros'
+[2.084s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'dnn_node_example' with type 'ros.ament_cmake' and name 'dnn_node_example'[0m
+[2.085s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extensions ['ignore', 'ignore_ament_install']
+[2.086s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'ignore'
+[2.086s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'ignore_ament_install'
+[2.087s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extensions ['colcon_pkg']
+[2.087s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'colcon_pkg'
+[2.087s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extensions ['colcon_meta']
+[2.087s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'colcon_meta'
+[2.088s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extensions ['ros']
+[2.088s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'ros'
+[2.090s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mFailed to parse potential ROS package manifest in'dnn_node_sample': Error(s) in package 'dnn_node_sample/package.xml':
+The manifest contains invalid XML:
+no element found: line 1, column 0[0m
+[2.090s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extensions ['cmake', 'python']
+[2.090s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'cmake'
+[2.103s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(dnn_node_sample) by extension 'python'
+[2.104s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'dnn_node_sample' with type 'cmake' and name 'dnn_node_sample'[0m
+[2.105s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.106s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[2.106s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[2.107s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.107s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[2.108s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[2.108s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[2.108s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[2.109s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[2.109s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[2.109s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[2.245s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'dnn_benchmark_example' in 'dnn_benchmark_example'
+[2.246s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'dnn_node_example' in 'dnn_node_example'
+[2.246s] [34mcolcon.colcon_core.package_selection[0m [1;30mINFO[0m Skipping not selected package 'dnn_node_sample' in 'dnn_node_sample'
+[2.250s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'cmake_args' from command line to '['-DPLATFORM_X5=ON']'
+[2.250s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'cmake_target' from command line to 'None'
+[2.250s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.251s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'cmake_clean_cache' from command line to 'False'
+[2.251s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'cmake_clean_first' from command line to 'False'
+[2.251s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'cmake_force_configure' from command line to 'False'
+[2.251s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'ament_cmake_args' from command line to 'None'
+[2.252s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'catkin_cmake_args' from command line to 'None'
+[2.252s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'dnn_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.252s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'dnn_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DPLATFORM_X5=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node', 'merge_install': False, 'path': '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node', 'symlink_install': False, 'test_result_base': None}[0m
+[2.253s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[2.260s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[2.262s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node' with build type 'ament_cmake'
+[2.264s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node'
+[2.278s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.279s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.280s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[2.333s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node -- -j8 -l8[0m
+[136.447s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node -- -j8 -l8[0m
+[136.522s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node[0m
+[136.766s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(dnn_node)
+[136.772s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node' returned '0': CMAKE_PREFIX_PATH=/opt/tros/humble:/opt/ros/humble CONDA_PROMPT_MODIFIER=(rdkx5_yolo) /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node[0m
+[136.799s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node' for CMake module files
+[136.804s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node' for CMake config files
+[136.808s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('dnn_node', 'cmake_prefix_path')
+[136.810s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/cmake_prefix_path.ps1'
+[136.818s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/cmake_prefix_path.dsv'
+[136.824s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/cmake_prefix_path.sh'
+[136.835s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib'
+[136.836s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('dnn_node', 'ld_library_path_lib')
+[136.838s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/ld_library_path_lib.ps1'
+[136.843s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/ld_library_path_lib.dsv'
+[136.848s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/ld_library_path_lib.sh'
+[136.853s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/bin'
+[136.853s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/pkgconfig/dnn_node.pc'
+[136.864s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/python3.10/site-packages'
+[136.867s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/bin'
+[136.870s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.ps1'
+[136.886s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.dsv'
+[136.894s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.sh'
+[136.905s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.bash'
+[136.920s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.zsh'
+[136.930s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/colcon-core/packages/dnn_node)
+[136.934s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(dnn_node)
+[136.936s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node' for CMake module files
+[136.941s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node' for CMake config files
+[136.943s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('dnn_node', 'cmake_prefix_path')
+[136.945s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/cmake_prefix_path.ps1'
+[136.950s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/cmake_prefix_path.dsv'
+[136.954s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/cmake_prefix_path.sh'
+[136.960s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib'
+[136.961s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('dnn_node', 'ld_library_path_lib')
+[136.963s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/ld_library_path_lib.ps1'
+[136.967s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/ld_library_path_lib.dsv'
+[136.972s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/hook/ld_library_path_lib.sh'
+[136.977s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/bin'
+[136.978s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/pkgconfig/dnn_node.pc'
+[136.980s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib/python3.10/site-packages'
+[136.983s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/bin'
+[136.986s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.ps1'
+[136.992s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.dsv'
+[136.999s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.sh'
+[137.004s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.bash'
+[137.010s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/package.zsh'
+[137.015s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/colcon-core/packages/dnn_node)
+[137.017s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[137.019s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[137.020s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[137.021s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[137.039s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.notify2': 'notify2' not found
+[137.041s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[137.042s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[137.043s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[137.043s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[137.045s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/sunrise/work_space_yolo/hobot_dnn/install/local_setup.ps1'
+[137.064s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/sunrise/work_space_yolo/hobot_dnn/install/_local_setup_util_ps1.py'
+[137.091s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/sunrise/work_space_yolo/hobot_dnn/install/setup.ps1'
+[137.115s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/sunrise/work_space_yolo/hobot_dnn/install/local_setup.sh'
+[137.124s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/sunrise/work_space_yolo/hobot_dnn/install/_local_setup_util_sh.py'
+[137.132s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/sunrise/work_space_yolo/hobot_dnn/install/setup.sh'
+[137.149s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/sunrise/work_space_yolo/hobot_dnn/install/local_setup.bash'
+[137.157s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/sunrise/work_space_yolo/hobot_dnn/install/setup.bash'
+[137.168s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/sunrise/work_space_yolo/hobot_dnn/install/local_setup.zsh'
+[137.176s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/sunrise/work_space_yolo/hobot_dnn/install/setup.zsh'

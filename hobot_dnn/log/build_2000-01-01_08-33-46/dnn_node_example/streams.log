@@ -1,0 +1,506 @@
+[0.092s] Invoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example': AMENT_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake /home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example -DPLATFORM_X5=ON -DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example
+[3.539s] -- The C compiler identification is GNU 11.2.0
+[3.990s] -- The CXX compiler identification is GNU 11.2.0
+[4.089s] -- Detecting C compiler ABI info
+[4.620s] -- Detecting C compiler ABI info - done
+[4.695s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.709s] -- Detecting C compile features
+[4.711s] -- Detecting C compile features - done
+[4.759s] -- Detecting CXX compiler ABI info
+[5.210s] -- Detecting CXX compiler ABI info - done
+[5.268s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.269s] -- Detecting CXX compile features
+[5.272s] -- Detecting CXX compile features - done
+[5.408s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[6.536s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[7.425s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[7.879s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[7.966s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.171s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.461s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.666s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.280s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[9.309s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[10.028s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[10.212s] -- Found FastRTPS: /opt/ros/humble/include  
+[10.412s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.552s] -- Looking for pthread.h
+[10.967s] -- Looking for pthread.h - found
+[10.969s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.411s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.416s] -- Found Threads: TRUE  
+[12.132s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[12.491s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[12.672s] -- Found dnn_node: 2.5.7 (/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake)
+[12.760s] -- Found hobot_cv: 2.3.0 (/opt/tros/humble/share/hobot_cv/cmake)
+[12.817s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[12.975s] -- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") 
+[12.998s] -- Found rclcpp_components: 16.0.12 (/opt/ros/humble/share/rclcpp_components/cmake)
+[13.281s] [0musing shared mem[0m
+[13.290s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[13.460s] [0mbuild platform X5[0m
+[13.461s] [0mPREFIX_PATH is x5[0m
+[13.461s] [0mSYS_ROOT is [0m
+[13.929s] -- Configuring done
+[14.053s] -- Generating done
+[14.090s] -- Build files have been written to: /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example
+[14.168s] Invoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example' returned '0': AMENT_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake /home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example -DPLATFORM_X5=ON -DCMAKE_INSTALL_PREFIX=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example
+[14.195s] Invoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example': AMENT_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example -- -j8 -l8
+[14.316s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[15.129s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[15.270s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[15.285s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[15.316s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[15.371s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[15.442s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[15.623s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[15.630s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[16.112s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[16.392s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[16.558s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[16.656s] -- Found dnn_node: 2.5.7 (/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/share/dnn_node/cmake)
+[16.665s] -- Found hobot_cv: 2.3.0 (/opt/tros/humble/share/hobot_cv/cmake)
+[16.673s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[16.750s] -- Found rclcpp_components: 16.0.12 (/opt/ros/humble/share/rclcpp_components/cmake)
+[16.852s] [0musing shared mem[0m
+[16.853s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[16.918s] [0mbuild platform X5[0m
+[16.918s] [0mPREFIX_PATH is x5[0m
+[16.919s] [0mSYS_ROOT is [0m
+[17.356s] -- Configuring done
+[17.468s] -- Generating done
+[17.505s] -- Build files have been written to: /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example
+[17.673s] gmake[2]: Warning: File '/opt/ros/humble/lib/libcomponent_manager.so' has modification time 796256109 s in the future
+[17.673s] gmake[2]: Warning: File '/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp' has modification time 813929573 s in the future
+[17.707s] [ 66%] [32mBuilding CXX object CMakeFiles/example.dir/rclcpp_components/node_main_example.cpp.o[0m
+[17.708s] [ 66%] [32mBuilding CXX object CMakeFiles/dnn_node_example_component.dir/src/image_utils.cpp.o[0m
+[17.709s] [ 66%] [32mBuilding CXX object CMakeFiles/dnn_node_example_component.dir/src/dnn_example_node.cpp.o[0m
+[17.710s] [ 66%] [32mBuilding CXX object CMakeFiles/dnn_node_example_component.dir/src/post_process/post_process_unet.cpp.o[0m
+[37.354s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[37.354s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[37.355s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[37.356s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[37.357s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[37.357s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[37.358s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[37.359s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[37.360s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[37.360s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[37.362s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[37.363s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[37.363s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/image_utils.h:23[m[K,
+[37.364s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:15[m[K:
+[37.365s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:[m[K In static member function ‘[01m[Kstatic int ImageUtils::Render(const std::shared_ptr<hobot::easy_dnn::NV12PyramidInput>&, const UniquePtr&, int, int, const std::map<std::__cxx11::basic_string<char>, int>&)[m[K’:
+[37.365s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:65:15:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::vector<ai_msgs::msg::Target_<std::allocator<void> >, std::allocator<ai_msgs::msg::Target_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[37.366s]    65 |               [01;35m[K"target size: %d"[m[K,
+[37.367s]       |               [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[37.367s]    66 |               [32m[Kai_msg->targets.size()[m[K);
+[37.368s]       |               [32m[K~~~~~~~~~~~~~~~~~~~~~~[m[K
+[37.369s]       |                                   [32m[K|[m[K
+[37.369s]       |                                   [32m[Kstd::vector<ai_msgs::msg::Target_<std::allocator<void> >, std::allocator<ai_msgs::msg::Target_<std::allocator<void> > > >::size_type {aka long unsigned int}[m[K
+[37.370s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:65:30:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[37.370s]    65 |               "target size: [01;36m[K%d[m[K",
+[37.372s]       |                             [01;36m[K~^[m[K
+[37.372s]       |                              [01;36m[K|[m[K
+[37.373s]       |                              [01;36m[Kint[m[K
+[37.373s]       |                             [32m[K%ld[m[K
+[37.374s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[37.375s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[37.375s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[37.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[37.377s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[37.377s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[37.378s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[37.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[37.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[37.380s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[37.380s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[37.381s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[37.382s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/image_utils.h:23[m[K,
+[37.382s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:15[m[K:
+[37.383s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:70:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kstd::vector<ai_msgs::msg::Roi_<std::allocator<void> >, std::allocator<ai_msgs::msg::Roi_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[37.383s]    70 |                 [01;35m[K"target type: %s, rois.size: %d"[m[K,
+[37.384s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[37.384s]    71 |                 target.type.c_str(),
+[37.385s]    72 |                 [32m[Ktarget.rois.size()[m[K);
+[37.386s]       |                 [32m[K~~~~~~~~~~~~~~~~~~[m[K
+[37.386s]       |                                 [32m[K|[m[K
+[37.387s]       |                                 [32m[Kstd::vector<ai_msgs::msg::Roi_<std::allocator<void> >, std::allocator<ai_msgs::msg::Roi_<std::allocator<void> > > >::size_type {aka long unsigned int}[m[K
+[37.387s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/image_utils.cpp:70:47:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[37.388s]    70 |                 "target type: %s, rois.size: [01;36m[K%d[m[K",
+[37.388s]       |                                              [01;36m[K~^[m[K
+[37.389s]       |                                               [01;36m[K|[m[K
+[37.389s]       |                                               [01;36m[Kint[m[K
+[37.390s]       |                                              [32m[K%ld[m[K
+[37.916s] [ 83%] [32m[1mLinking CXX executable example[0m
+[38.918s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[38.955s] [ 83%] Built target example
+[43.444s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:32[m[K,
+[43.445s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/post_process/post_process_unet.cpp:27[m[K:
+[43.446s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/image_utils.h:38:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbgr_putpalette[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[43.446s]    38 | static uint8_t [01;35m[Kbgr_putpalette[m[K[] = {
+[43.447s]       |                [01;35m[K^~~~~~~~~~~~~~[m[K
+[43.955s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[43.956s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[43.957s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[43.957s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[43.958s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[43.958s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[43.959s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[43.959s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[43.960s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[43.960s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[43.961s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[43.961s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[43.962s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[43.962s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[43.963s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[43.963s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:[m[K In member function ‘[01m[Kint DnnExampleNode::LoadConfig()[m[K’:
+[43.964s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:397:39:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[43.964s]   397 |       RCLCPP_WARN(this->get_logger(), [01;35m[K"Load [%d] class types from file [%s]"[m[K,
+[43.964s]       |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.965s]   398 |         [32m[Kperception_info_msg_->class_names.size()[m[K, cls_name_file.c_str());
+[43.965s]       |         [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.966s]       |                                               [32m[K|[m[K
+[43.966s]       |                                               [32m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >::size_type {aka long unsigned int}[m[K
+[43.967s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:397:47:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[43.967s]   397 |       RCLCPP_WARN(this->get_logger(), "Load [[01;36m[K%d[m[K] class types from file [%s]",
+[43.968s]       |                                              [01;36m[K~^[m[K
+[43.968s]       |                                               [01;36m[K|[m[K
+[43.968s]       |                                               [01;36m[Kint[m[K
+[43.969s]       |                                              [32m[K%ld[m[K
+[44.018s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.019s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.019s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.020s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.020s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.021s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.021s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.022s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.022s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.023s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.023s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.023s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.024s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.024s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.025s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.025s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:[m[K In member function ‘[01m[Kvirtual int DnnExampleNode::PostProcess(const std::shared_ptr<hobot::dnn_node::DnnNodeOutput>&)[m[K’:
+[44.026s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:539:40:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[KDnnParserType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.026s]   539 |       RCLCPP_ERROR(this->get_logger(), [01;35m[K"Inlvaid parser: %d"[m[K, [32m[Kparser[m[K);
+[44.027s]       |                                        [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~[m[K
+[44.027s]       |                                                              [32m[K|[m[K
+[44.027s]       |                                                              [32m[KDnnParserType[m[K
+[44.028s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:539:58:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.028s]   539 | CLCPP_ERROR(this->get_logger(), "Inlvaid parser: [01;36m[K%d[m[K", parser);
+[44.029s]       |                                                  [01;36m[K~^[m[K
+[44.029s]       |                                                   [01;36m[K|[m[K
+[44.030s]       |                                                   [01;36m[Kint[m[K
+[44.030s] 
+[44.111s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.112s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.112s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.113s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.113s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.116s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.116s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.117s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.117s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.118s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.118s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:569:15:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::vector<hobot::dnn_node::output_parser::Detection>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.119s]   569 |               [01;35m[K"out box size: %d"[m[K,
+[44.119s]       |               [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[44.119s]   570 |               [32m[Kdet_result->perception.det.size()[m[K);
+[44.120s]       |               [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.120s]       |                                              [32m[K|[m[K
+[44.121s]       |                                              [32m[Kstd::vector<hobot::dnn_node::output_parser::Detection>::size_type {aka long unsigned int}[m[K
+[44.121s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:569:31:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.122s]   569 |               "out box size: [01;36m[K%d[m[K",
+[44.122s]       |                              [01;36m[K~^[m[K
+[44.123s]       |                               [01;36m[K|[m[K
+[44.123s]       |                               [01;36m[Kint[m[K
+[44.123s]       |                              [32m[K%ld[m[K
+[44.157s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.158s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.159s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.159s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.159s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.160s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.160s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.161s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.161s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.162s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.162s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.163s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.163s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.163s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.164s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.164s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:616:15:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::vector<hobot::dnn_node::output_parser::Classification>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.165s]   616 |               [01;35m[K"out cls size: %d"[m[K,
+[44.165s]       |               [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[44.166s]   617 |               [32m[Kdet_result->perception.cls.size()[m[K);
+[44.166s]       |               [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.167s]       |                                              [32m[K|[m[K
+[44.167s]       |                                              [32m[Kstd::vector<hobot::dnn_node::output_parser::Classification>::size_type {aka long unsigned int}[m[K
+[44.167s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:616:31:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.168s]   616 |               "out cls size: [01;36m[K%d[m[K",
+[44.168s]       |                              [01;36m[K~^[m[K
+[44.169s]       |                               [01;36m[K|[m[K
+[44.170s]       |                               [01;36m[Kint[m[K
+[44.170s]       |                              [32m[K%ld[m[K
+[44.171s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.171s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.172s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.172s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.173s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.173s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.174s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.174s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.174s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.176s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.176s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.177s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.177s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.177s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:651:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::vector<float, std::allocator<float> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.178s]   651 |                 [01;35m[K"features size: %d, width: %d, height: %d, num_classes: %d, step: %d"[m[K,
+[44.178s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.179s]   652 |                 [32m[Kcapture.features.size()[m[K,
+[44.179s]       |                 [32m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.180s]       |                                      [32m[K|[m[K
+[44.180s]       |                                      [32m[Kstd::vector<float, std::allocator<float> >::size_type {aka long unsigned int}[m[K
+[44.181s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:651:34:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.181s]   651 |                 "features size: [01;36m[K%d[m[K, width: %d, height: %d, num_classes: %d, step: %d",
+[44.181s]       |                                 [01;36m[K~^[m[K
+[44.182s]       |                                  [01;36m[K|[m[K
+[44.182s]       |                                  [01;36m[Kint[m[K
+[44.183s]       |                                 [32m[K%ld[m[K
+[44.186s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:707:33:[m[K [01;35m[Kwarning: [m[Kcomparison of unsigned expression in ‘[01m[K< 0[m[K’ is always false [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits-Wtype-limits]8;;[m[K]
+[44.186s]   707 |           if ([01;35m[Kroi.rect.x_offset < 0[m[K) roi.rect.x_offset = 0;
+[44.187s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~^~~[m[K
+[44.187s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:708:33:[m[K [01;35m[Kwarning: [m[Kcomparison of unsigned expression in ‘[01m[K< 0[m[K’ is always false [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits-Wtype-limits]8;;[m[K]
+[44.188s]   708 |           if ([01;35m[Kroi.rect.y_offset < 0[m[K) roi.rect.y_offset = 0;
+[44.188s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~^~~[m[K
+[44.189s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:709:33:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksensor_msgs::msg::RegionOfInterest_<std::allocator<void> >::_x_offset_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[44.189s]   709 |           if ([01;35m[Kroi.rect.x_offset >= parser_output->img_w[m[K) roi.rect.x_offset = parser_output->img_w - 1;
+[44.190s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.190s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:710:33:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksensor_msgs::msg::RegionOfInterest_<std::allocator<void> >::_y_offset_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[44.191s]   710 |           if ([01;35m[Kroi.rect.y_offset >= parser_output->img_h[m[K) roi.rect.y_offset = parser_output->img_h - 1;
+[44.191s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.192s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:712:50:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksensor_msgs::msg::RegionOfInterest_<std::allocator<void> >::_x_offset_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[44.192s]   712 |           if ([01;35m[Kroi.rect.x_offset + roi.rect.width >= parser_output->img_w[m[K) {
+[44.193s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.193s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:715:51:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksensor_msgs::msg::RegionOfInterest_<std::allocator<void> >::_y_offset_type[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[44.193s]   715 |           if ([01;35m[Kroi.rect.y_offset + roi.rect.height >= parser_output->img_h[m[K) {
+[44.194s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.298s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:[m[K In member function ‘[01m[Kint DnnExampleNode::FeedFromLocal()[m[K’:
+[44.299s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:910:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} and ‘[01m[KhbDNNStatus[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[44.299s]   910 |   if (ret != 0 && [01;35m[Kret != HB_DNN_TASK_NUM_EXCEED_LIMIT[m[K) {
+[44.300s]       |                   [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.367s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.368s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.368s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.369s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.369s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.370s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.370s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.371s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.372s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.372s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.373s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.373s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.373s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.374s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.374s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.375s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:[m[K In member function ‘[01m[Kvoid DnnExampleNode::RosImgProcess(sensor_msgs::msg::Image_<std::allocator<void> >::ConstSharedPtr)[m[K’:
+[44.375s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:967:20:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Klong int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.376s]   967 |                    [01;35m[K"after cvtColorForDisplay cost ms: %d"[m[K,
+[44.376s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.377s]   968 |                    [32m[Kinterval[m[K);
+[44.377s]       |                    [32m[K~~~~~~~~[m[K
+[44.377s]       |                    [32m[K|[m[K
+[44.378s]       |                    [32m[Klong int[m[K
+[44.378s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:967:56:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.379s]   967 |                    "after cvtColorForDisplay cost ms: [01;36m[K%d[m[K",
+[44.379s]       |                                                       [01;36m[K~^[m[K
+[44.380s]       |                                                        [01;36m[K|[m[K
+[44.380s]       |                                                        [01;36m[Kint[m[K
+[44.381s]       |                                                       [32m[K%ld[m[K
+[44.382s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.382s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.382s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.383s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.384s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.385s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.385s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.386s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.386s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.386s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.387s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.387s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.388s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.388s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.389s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.389s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:991:20:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Klong int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.390s]   991 |                    [01;35m[K"after cvtColorForDisplay cost ms: %d"[m[K,
+[44.390s]       |                    [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.391s]   992 |                    [32m[Kinterval[m[K);
+[44.391s]       |                    [32m[K~~~~~~~~[m[K
+[44.392s]       |                    [32m[K|[m[K
+[44.392s]       |                    [32m[Klong int[m[K
+[44.393s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:991:56:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.393s]   991 |                    "after cvtColorForDisplay cost ms: [01;36m[K%d[m[K",
+[44.393s]       |                                                       [01;36m[K~^[m[K
+[44.394s]       |                                                        [01;36m[K|[m[K
+[44.394s]       |                                                        [01;36m[Kint[m[K
+[44.395s]       |                                                       [32m[K%ld[m[K
+[44.395s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.396s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.396s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.397s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.397s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.397s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.398s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.398s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.399s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.399s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.400s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.400s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.400s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.401s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.401s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.402s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:1054:18:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Klong int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.402s]  1054 |                  [01;35m[K"after GetNV12Pyramid cost ms: %d"[m[K,
+[44.403s]       |                  [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.403s]  1055 |                  [32m[Kinterval[m[K);
+[44.404s]       |                  [32m[K~~~~~~~~[m[K
+[44.404s]       |                  [32m[K|[m[K
+[44.405s]       |                  [32m[Klong int[m[K
+[44.405s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:1054:50:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.406s]  1054 |                  "after GetNV12Pyramid cost ms: [01;36m[K%d[m[K",
+[44.406s]       |                                                 [01;36m[K~^[m[K
+[44.407s]       |                                                  [01;36m[K|[m[K
+[44.407s]       |                                                  [01;36m[Kint[m[K
+[44.407s]       |                                                 [32m[K%ld[m[K
+[44.443s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.444s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.445s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.445s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.446s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.447s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.447s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.448s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.448s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.449s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.449s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.450s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.450s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.451s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.452s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.452s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:[m[K In member function ‘[01m[Kvoid DnnExampleNode::SharedMemImgProcess(hbm_img_msgs::msg::HbmMsg1080P_<std::allocator<void> >::ConstSharedPtr)[m[K’:
+[44.453s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:1192:18:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Klong int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.453s]  1192 |                  [01;35m[K"after GetNV12Pyramid cost ms: %d"[m[K,
+[44.454s]       |                  [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[44.454s]  1193 |                  [32m[Kinterval[m[K);
+[44.455s]       |                  [32m[K~~~~~~~~[m[K
+[44.455s]       |                  [32m[K|[m[K
+[44.456s]       |                  [32m[Klong int[m[K
+[44.456s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:1192:50:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.456s]  1192 |                  "after GetNV12Pyramid cost ms: [01;36m[K%d[m[K",
+[44.457s]       |                                                 [01;36m[K~^[m[K
+[44.457s]       |                                                  [01;36m[K|[m[K
+[44.458s]       |                                                  [01;36m[Kint[m[K
+[44.458s]       |                                                 [32m[K%ld[m[K
+[44.459s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[44.459s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[44.460s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[44.460s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[44.461s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[44.461s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[44.461s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[44.462s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[44.462s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[44.463s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[44.463s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[44.464s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node_data.h:23[m[K,
+[44.464s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/include/dnn_node/dnn_node.h:22[m[K,
+[44.465s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:23[m[K,
+[44.465s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[44.466s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:1228:29:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Klong int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[44.466s]  1228 |         this->get_logger(), [01;35m[K"after Predict cost ms: %d"[m[K, [32m[Kinterval[m[K);
+[44.467s]       |                             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~[m[K
+[44.467s]       |                                                          [32m[K|[m[K
+[44.468s]       |                                                          [32m[Klong int[m[K
+[44.468s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:1228:54:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[44.469s]  1228 |      this->get_logger(), "after Predict cost ms: [01;36m[K%d[m[K", interval);
+[44.469s]       |                                                  [01;36m[K~^[m[K
+[44.469s]       |                                                   [01;36m[K|[m[K
+[44.470s]       |                                                   [01;36m[Kint[m[K
+[44.470s]       |                                                  [32m[K%ld[m[K
+[68.862s] In file included from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/dnn_example_node.h:32[m[K,
+[68.862s]                  from [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/src/dnn_example_node.cpp:15[m[K:
+[68.863s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/image_utils.h:[m[K At global scope:
+[68.863s] [01m[K/home/sunrise/work_space_yolo/hobot_dnn/dnn_node_example/include/image_utils.h:38:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kbgr_putpalette[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[68.863s]    38 | static uint8_t [01;35m[Kbgr_putpalette[m[K[] = {
+[68.864s]       |                [01;35m[K^~~~~~~~~~~~~~[m[K
+[105.437s] [100%] [32m[1mLinking CXX shared library libdnn_node_example_component.so[0m
+[114.879s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[114.917s] [100%] Built target dnn_node_example_component
+[115.318s] Invoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example' returned '0': AMENT_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake --build /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example -- -j8 -l8
+[115.369s] Invoking command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example': AMENT_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example
+[115.404s] -- Install configuration: ""
+[115.411s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/example
+[115.414s] -- Set runtime path of "/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/example" to ""
+[115.415s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/libdnn_node_example_component.so
+[115.507s] -- Set runtime path of "/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/libdnn_node_example_component.so" to ""
+[115.513s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/launch
+[115.513s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/launch/dnn_node_example_mipi_component.launch.py
+[115.514s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/launch/dnn_node_example_feedback.launch.py
+[115.514s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/launch/dnn_node_example_feedback_h264.launch.py
+[115.515s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/launch/dnn_node_example.launch.py
+[115.515s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config/
+[115.516s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//mobilenetv2workconfig.json
+[115.520s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//efficientnet_lite0_workconfig.json
+[115.521s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov10workconfig.json
+[115.523s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//stdc_workconfig.json
+[115.525s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//mobilenet_unet_workconfig.json
+[115.528s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//fcosworkconfig.json
+[115.529s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov11workconfig.json
+[115.532s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov3workconfig.json
+[115.533s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov5workconfig.json
+[115.533s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//fcosb3workconfig.json
+[115.534s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov2workconfig.json
+[115.537s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//mobilenet_ssd_workconfig.json
+[115.537s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov8segworkconfig.json
+[115.538s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov12workconfig.json
+[115.541s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//yolov8workconfig.json
+[115.541s] -- Up-to-date: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config/
+[115.542s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//target.jpg
+[115.546s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//raw_unet.jpg
+[115.604s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//imagenet.list
+[115.606s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//target_class.jpg
+[115.610s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//960_544.nv12
+[115.672s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//coco.list
+[115.674s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/lib/dnn_node_example/config//test.jpg
+[115.773s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/ament_index/resource_index/package_run_dependencies/dnn_node_example
+[115.774s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/ament_index/resource_index/parent_prefix_path/dnn_node_example
+[115.776s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/environment/ament_prefix_path.sh
+[115.777s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/environment/ament_prefix_path.dsv
+[115.778s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/environment/path.sh
+[115.779s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/environment/path.dsv
+[115.781s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/local_setup.bash
+[115.782s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/local_setup.sh
+[115.783s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/local_setup.zsh
+[115.784s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/local_setup.dsv
+[115.785s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/package.dsv
+[115.786s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/ament_index/resource_index/packages/dnn_node_example
+[115.787s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/ament_index/resource_index/rclcpp_components/dnn_node_example
+[115.788s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/cmake/dnn_node_exampleConfig.cmake
+[115.788s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/cmake/dnn_node_exampleConfig-version.cmake
+[115.789s] -- Installing: /home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node_example/share/dnn_node_example/package.xml
+[115.799s] Invoked command in '/home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example' returned '0': AMENT_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/home/sunrise/work_space_yolo/hobot_dnn/install/dnn_node/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake --install /home/sunrise/work_space_yolo/hobot_dnn/build/dnn_node_example
